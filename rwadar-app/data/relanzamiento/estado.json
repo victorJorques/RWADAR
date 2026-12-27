@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "actualizadoEl": "2026-12-25",
+  "actualizadoEl": "2026-12-27",
   "publicacionSolicitada": true,
   "perfilPublicacion": "editorial-gratuito",
   "modeloComercial": "publicidad-en-app-pendiente",
@@ -11,10 +11,10 @@
     "cobros": false
   },
   "comisionVariableSobreInversion": false,
-  "nota": "Interfaz del 25/12/2026 (versión 22 del prototipo) y arreglo de la cabecera del móvil con la campana a la vista. Entrega 2026-12-24 sin cambios.",
+  "nota": "Ciclo del 27/12/2026: catálogo 2026-12-27 aplicado (revisión 5fd96d24, 94 ofertas y 188 plataformas), 15 noticias nuevas, una sola regla de vigencia en comparador, calculadora y fichas, y el total del mercado sin lecturas incompletas de CoinGecko.",
   "revisionAprobada": {
-    "commit": "0215b46fd447500137bf5dac5abd93cbd00f8e71",
-    "contenidoSha256": "sha256:f3773293fe755fb84203a1b94dcc99021375fe260642fc905b7e85adab3a65dc",
+    "commit": "9263efa1d49bdbbe48bbbdfb86321378a5fc1355",
+    "contenidoSha256": "sha256:3c1907522fe5ab3ca04e280434d9cc4208c6d44c6f247043921866d182ae8e6b",
     "alcanceSha256": "sha256:3b222495da245ad4c2cb649b79f0a870749fc40382b1035b37aa3a5554bb645b"
   },
   "controles": {

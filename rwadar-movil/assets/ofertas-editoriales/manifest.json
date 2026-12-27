@@ -107,6 +107,26 @@
       "revisadoEl": "2026-12-18"
     },
     {
+      "slug": "alterna-kasumigaseki-osaka-hotel-2027",
+      "categoria": "Inmobiliario",
+      "archivo": "oferta-alterna-kasumigaseki-osaka-hotel-2027.webp",
+      "ancho": 960,
+      "alto": 660,
+      "bytes": 58634,
+      "hashSha256": "4e9646156e3ad707ed830ed034469b0ea57ffdb7dc683ef3fb6733d009f90e68",
+      "alt": "Ilustración editorial de solar urbano vacío entre edificios en una ciudad japonesa; imagen genérica, no es el solar de la oferta, imagen generada con IA. Pasos: se abre el plazo en enero; el hotel paga por el suelo; se vende al final. No es una foto del activo real.",
+      "concepto": "solar urbano vacío entre edificios en una ciudad japonesa; imagen genérica, no es el solar de la oferta",
+      "pasos": [
+        "Se abre el plazo en enero",
+        "El hotel paga por el suelo",
+        "Se vende al final"
+      ],
+      "lugar": "Osaka · Japón",
+      "origen": "foto-generada",
+      "modelo": "RealVisXL V5.0 Lightning (SG161222)",
+      "revisadoEl": "2026-12-18"
+    },
+    {
       "slug": "amundi-core-stoxx-europe-600-tokenizada",
       "categoria": "Acciones y capital privado",
       "archivo": "oferta-amundi-core-stoxx-europe-600-tokenizada.webp",
@@ -567,6 +587,26 @@
       "revisadoEl": "2026-12-18"
     },
     {
+      "slug": "kraken-virgo-vrgoxpo",
+      "categoria": "Acciones y capital privado",
+      "archivo": "oferta-kraken-virgo-vrgoxpo.webp",
+      "ancho": 960,
+      "alto": 660,
+      "bytes": 52888,
+      "hashSha256": "2f8493106f117a74698bb825e397a06807ba4aa4a347f673d20148ce1a814920",
+      "alt": "Ilustración editorial de oficina de una empresa de tecnología financiera, de día; imagen genérica, no es la de la empresa, imagen generada con IA. Pasos: kraken abre la venta; pides tokens donde se admita; recibes lo que te asignen. No es una foto del activo real.",
+      "concepto": "oficina de una empresa de tecnología financiera, de día; imagen genérica, no es la de la empresa",
+      "pasos": [
+        "Kraken abre la venta",
+        "Pides tokens donde se admita",
+        "Recibes lo que te asignen"
+      ],
+      "lugar": "Bermudas",
+      "origen": "foto-generada",
+      "modelo": "RealVisXL V5.0 Lightning (SG161222)",
+      "revisadoEl": "2026-12-18"
+    },
+    {
       "slug": "kraken-xstocks",
       "categoria": "Acciones y capital privado",
       "archivo": "oferta-kraken-xstocks.webp",
@@ -807,6 +847,26 @@
       "revisadoEl": "2026-12-18"
     },
     {
+      "slug": "lofty-323-e-9th-st-davenport",
+      "categoria": "Inmobiliario",
+      "archivo": "oferta-lofty-323-e-9th-st-davenport.webp",
+      "ancho": 960,
+      "alto": 660,
+      "bytes": 76562,
+      "hashSha256": "eb27724eba5f13231eca42636cd0572127b4f84d4bba3ac31fd4a169e0da999d",
+      "alt": "Ilustración editorial de casa unifamiliar de madera con porche en el Medio Oeste de EE. UU.; imagen genérica, no es la casa de la ficha, imagen generada con IA. Pasos: compras participaciones; la casa se alquila; vendes a otro inversor. No es una foto del activo real.",
+      "concepto": "casa unifamiliar de madera con porche en el Medio Oeste de EE. UU.; imagen genérica, no es la casa de la ficha",
+      "pasos": [
+        "Compras participaciones",
+        "La casa se alquila",
+        "Vendes a otro inversor"
+      ],
+      "lugar": "Davenport · EE. UU.",
+      "origen": "foto-generada",
+      "modelo": "RealVisXL V5.0 Lightning (SG161222)",
+      "revisadoEl": "2026-12-18"
+    },
+    {
       "slug": "lofty-4506-s-fallwood-ct",
       "categoria": "Inmobiliario",
       "archivo": "oferta-lofty-4506-s-fallwood-ct.webp",
@@ -842,6 +902,46 @@
         "Vendes a otro inversor"
       ],
       "lugar": "Scottsdale · EE. UU.",
+      "origen": "foto-generada",
+      "modelo": "RealVisXL V5.0 Lightning (SG161222)",
+      "revisadoEl": "2026-12-18"
+    },
+    {
+      "slug": "lofty-724-3rd-ave-watervliet",
+      "categoria": "Inmobiliario",
+      "archivo": "oferta-lofty-724-3rd-ave-watervliet.webp",
+      "ancho": 960,
+      "alto": 660,
+      "bytes": 89492,
+      "hashSha256": "4fcda80c376f5923b3ef5fc6b243fae445538a17f9857a965d729b2761ca3386",
+      "alt": "Ilustración editorial de casa de tres viviendas, de madera, en una calle del estado de Nueva York; imagen genérica, no es la casa de la ficha, imagen generada con IA. Pasos: compras participaciones; la casa se alquila; vendes a otro inversor. No es una foto del activo real.",
+      "concepto": "casa de tres viviendas, de madera, en una calle del estado de Nueva York; imagen genérica, no es la casa de la ficha",
+      "pasos": [
+        "Compras participaciones",
+        "La casa se alquila",
+        "Vendes a otro inversor"
+      ],
+      "lugar": "Watervliet · EE. UU.",
+      "origen": "foto-generada",
+      "modelo": "RealVisXL V5.0 Lightning (SG161222)",
+      "revisadoEl": "2026-12-18"
+    },
+    {
+      "slug": "lofty-84-madison-ave-albany",
+      "categoria": "Inmobiliario",
+      "archivo": "oferta-lofty-84-madison-ave-albany.webp",
+      "ancho": 960,
+      "alto": 660,
+      "bytes": 114254,
+      "hashSha256": "8e57f7679a9f22966555795797bcfc2697c897dc100dee4127e09b7a0e4eeb96",
+      "alt": "Ilustración editorial de casas adosadas de ladrillo en una calle histórica del estado de Nueva York; imagen genérica, no es la casa de la ficha, imagen generada con IA. Pasos: compras participaciones; la casa se alquila; vendes a otro inversor. No es una foto del activo real.",
+      "concepto": "casas adosadas de ladrillo en una calle histórica del estado de Nueva York; imagen genérica, no es la casa de la ficha",
+      "pasos": [
+        "Compras participaciones",
+        "La casa se alquila",
+        "Vendes a otro inversor"
+      ],
+      "lugar": "Albany · EE. UU.",
       "origen": "foto-generada",
       "modelo": "RealVisXL V5.0 Lightning (SG161222)",
       "revisadoEl": "2026-12-18"
@@ -887,6 +987,26 @@
       "revisadoEl": "2026-12-18"
     },
     {
+      "slug": "lofty-tepuy-juan-dolio-102b",
+      "categoria": "Inmobiliario",
+      "archivo": "oferta-lofty-tepuy-juan-dolio-102b.webp",
+      "ancho": 960,
+      "alto": 660,
+      "bytes": 84510,
+      "hashSha256": "b3d8a9305243e5b50439ab3d08c75c0f5533d0812b336eb43266f572034e6b4c",
+      "alt": "Ilustración editorial de apartamentos bajos con piscina y palmeras en la costa caribeña; imagen genérica, no es el apartamento de la ficha, imagen generada con IA. Pasos: compras participaciones; el apartamento se alquila; vendes a otro inversor. No es una foto del activo real.",
+      "concepto": "apartamentos bajos con piscina y palmeras en la costa caribeña; imagen genérica, no es el apartamento de la ficha",
+      "pasos": [
+        "Compras participaciones",
+        "El apartamento se alquila",
+        "Vendes a otro inversor"
+      ],
+      "lugar": "Juan Dolio · Rep. Dominicana",
+      "origen": "foto-generada",
+      "modelo": "RealVisXL V5.0 Lightning (SG161222)",
+      "revisadoEl": "2026-12-18"
+    },
+    {
       "slug": "miller-f1-token",
       "categoria": "Materias primas",
       "archivo": "oferta-miller-f1-token.webp",
@@ -902,6 +1022,46 @@
         "Cobras al vencimiento"
       ],
       "lugar": "Paraguay",
+      "origen": "foto-generada",
+      "modelo": "RealVisXL V5.0 Lightning (SG161222)",
+      "revisadoEl": "2026-12-18"
+    },
+    {
+      "slug": "monetae-hencorp-opportunity-token",
+      "categoria": "Tesoro y fondos",
+      "archivo": "oferta-monetae-hencorp-opportunity-token.webp",
+      "ancho": 960,
+      "alto": 660,
+      "bytes": 60122,
+      "hashSha256": "c0cd1d3c0f29bc3d13937d6e62a6f090317d3e4f27d063f2a28abc7e3c99a5e0",
+      "alt": "Ilustración editorial de despacho de una gestora de fondos en una ciudad centroamericana, de día; imagen genérica, no es la oficina de la gestora, imagen generada con IA. Pasos: compras tokens del fondo; el valor cambia cada día; pides el rescate. No es una foto del activo real.",
+      "concepto": "despacho de una gestora de fondos en una ciudad centroamericana, de día; imagen genérica, no es la oficina de la gestora",
+      "pasos": [
+        "Compras tokens del fondo",
+        "El valor cambia cada día",
+        "Pides el rescate"
+      ],
+      "lugar": "El Salvador",
+      "origen": "foto-generada",
+      "modelo": "RealVisXL V5.0 Lightning (SG161222)",
+      "revisadoEl": "2026-12-18"
+    },
+    {
+      "slug": "monetae-lunker1i-aria-utila",
+      "categoria": "Inmobiliario",
+      "archivo": "oferta-monetae-lunker1i-aria-utila.webp",
+      "ancho": 960,
+      "alto": 660,
+      "bytes": 59800,
+      "hashSha256": "d9cb7ae4d5e1d38b9dac06e6fcdea1aae984cef44bfd24171bd91104384adcfa",
+      "alt": "Ilustración editorial de edificio residencial de cinco plantas en una ciudad centroamericana; imagen genérica, no es el edificio del proyecto, imagen generada con IA. Pasos: compras tokens de ingresos; se venden los apartamentos; cobras lo que sobre, si sobra. No es una foto del activo real.",
+      "concepto": "edificio residencial de cinco plantas en una ciudad centroamericana; imagen genérica, no es el edificio del proyecto",
+      "pasos": [
+        "Compras tokens de ingresos",
+        "Se venden los apartamentos",
+        "Cobras lo que sobre, si sobra"
+      ],
+      "lugar": "Santa Tecla · El Salvador",
       "origen": "foto-generada",
       "modelo": "RealVisXL V5.0 Lightning (SG161222)",
       "revisadoEl": "2026-12-18"
@@ -1227,6 +1387,46 @@
       "revisadoEl": "2026-12-18"
     },
     {
+      "slug": "spiko-cash-carry-eur",
+      "categoria": "Tesoro y fondos",
+      "archivo": "oferta-spiko-cash-carry-eur.webp",
+      "ancho": 960,
+      "alto": 660,
+      "bytes": 44120,
+      "hashSha256": "b71cd8d4667d402a24ca7b74dcf2e40c874eb06ed6ad085e1287678265e5173c",
+      "alt": "Ilustración editorial de mesa de reuniones junto a grandes ventanales con vistas a tejados de París; imagen genérica, no es la oficina de la gestora, imagen generada con IA. Pasos: abres cuenta con KYC; transfieres euros; pides el reembolso. No es una foto del activo real.",
+      "concepto": "mesa de reuniones junto a grandes ventanales con vistas a tejados de París; imagen genérica, no es la oficina de la gestora",
+      "pasos": [
+        "Abres cuenta con KYC",
+        "Transfieres euros",
+        "Pides el reembolso"
+      ],
+      "lugar": "París · Francia",
+      "origen": "foto-generada",
+      "modelo": "RealVisXL V5.0 Lightning (SG161222)",
+      "revisadoEl": "2026-12-18"
+    },
+    {
+      "slug": "spiko-cash-carry-usd",
+      "categoria": "Tesoro y fondos",
+      "archivo": "oferta-spiko-cash-carry-usd.webp",
+      "ancho": 960,
+      "alto": 660,
+      "bytes": 52932,
+      "hashSha256": "26e48968fd36b026392d34ae52de4fc82a7362e5311abac1b88a65f4bb091437",
+      "alt": "Ilustración editorial de sala de gestión de un despacho financiero de París, de día; imagen genérica, no es la oficina de la gestora, imagen generada con IA. Pasos: abres cuenta con KYC; transfieres dólares; pides el reembolso. No es una foto del activo real.",
+      "concepto": "sala de gestión de un despacho financiero de París, de día; imagen genérica, no es la oficina de la gestora",
+      "pasos": [
+        "Abres cuenta con KYC",
+        "Transfieres dólares",
+        "Pides el reembolso"
+      ],
+      "lugar": "París · Francia",
+      "origen": "foto-generada",
+      "modelo": "RealVisXL V5.0 Lightning (SG161222)",
+      "revisadoEl": "2026-12-18"
+    },
+    {
       "slug": "spiko-letras-del-tesoro-dolar",
       "categoria": "Tesoro y fondos",
       "archivo": "oferta-spiko-letras-del-tesoro-dolar.webp",
@@ -1367,6 +1567,26 @@
       "revisadoEl": "2026-12-18"
     },
     {
+      "slug": "stake-us-healthcare-assets-stk-gfh-hcf5",
+      "categoria": "Inmobiliario",
+      "archivo": "oferta-stake-us-healthcare-assets-stk-gfh-hcf5.webp",
+      "ancho": 960,
+      "alto": 660,
+      "bytes": 44402,
+      "hashSha256": "9af5273c470fb1e4585f45e0796dd08202448747a75f119e31aed708a7af7078",
+      "alt": "Ilustración editorial de edificio de consultas médicas de baja altura en EE. UU., de día; imagen genérica, no es uno de los cuatro inmuebles del fondo, imagen generada con IA. Pasos: abres cuenta en Stake; compras tokens del fondo; reparto de rentas, si lo hay. No es una foto del activo real.",
+      "concepto": "edificio de consultas médicas de baja altura en EE. UU., de día; imagen genérica, no es uno de los cuatro inmuebles del fondo",
+      "pasos": [
+        "Abres cuenta en Stake",
+        "Compras tokens del fondo",
+        "Reparto de rentas, si lo hay"
+      ],
+      "lugar": "Estados Unidos",
+      "origen": "foto-generada",
+      "modelo": "RealVisXL V5.0 Lightning (SG161222)",
+      "revisadoEl": "2026-12-18"
+    },
+    {
       "slug": "superstate-aprime",
       "categoria": "Crédito privado",
       "archivo": "oferta-superstate-aprime.webp",
@@ -1447,26 +1667,6 @@
       "revisadoEl": "2026-12-18"
     },
     {
-      "slug": "tohkn-mmlti1",
-      "categoria": "Crédito privado",
-      "archivo": "oferta-tohkn-mmlti1.webp",
-      "ancho": 960,
-      "alto": 660,
-      "bytes": 45436,
-      "hashSha256": "867dfc6bc32d3bc2af266738e249847f3dad1b9671dc1e6627df9108f49e3875",
-      "alt": "Ilustración editorial de una pequeña oficina de servicios financieros en una avenida de San Salvador, no la de la empresa, imagen generada con IA. Pasos: compras tokens de deuda; multiMoney paga interés mensual; recuperas el capital al final. No es una foto del activo real.",
-      "concepto": "una pequeña oficina de servicios financieros en una avenida de San Salvador, no la de la empresa",
-      "pasos": [
-        "Compras tokens de deuda",
-        "MultiMoney paga interés mensual",
-        "Recuperas el capital al final"
-      ],
-      "lugar": "El Salvador",
-      "origen": "foto-generada",
-      "modelo": "RealVisXL V5.0 Lightning (SG161222)",
-      "revisadoEl": "2026-12-18"
-    },
-    {
       "slug": "tohkn-rncrrev",
       "categoria": "Inmobiliario",
       "archivo": "oferta-tohkn-rncrrev.webp",
@@ -1482,6 +1682,46 @@
         "Cobras tu parte de las ventas"
       ],
       "lugar": "San Salvador · El Salvador",
+      "origen": "foto-generada",
+      "modelo": "RealVisXL V5.0 Lightning (SG161222)",
+      "revisadoEl": "2026-12-18"
+    },
+    {
+      "slug": "tohkn-sezaa-senderos-zacatecoluca",
+      "categoria": "Inmobiliario",
+      "archivo": "oferta-tohkn-sezaa-senderos-zacatecoluca.webp",
+      "ancho": 960,
+      "alto": 660,
+      "bytes": 85860,
+      "hashSha256": "5d7e94d40aa4a5412b69fd7ee23bc943c7efa0715a22faa2246059c5a4c41679",
+      "alt": "Ilustración editorial de fachada de una vivienda de una planta en un barrio centroamericano, de día; imagen genérica, no es una de las viviendas del proyecto, imagen generada con IA. Pasos: compras tokens del tramo A; se venden las viviendas; cobras de esas ventas. No es una foto del activo real.",
+      "concepto": "fachada de una vivienda de una planta en un barrio centroamericano, de día; imagen genérica, no es una de las viviendas del proyecto",
+      "pasos": [
+        "Compras tokens del tramo A",
+        "Se venden las viviendas",
+        "Cobras de esas ventas"
+      ],
+      "lugar": "Zacatecoluca · El Salvador",
+      "origen": "foto-generada",
+      "modelo": "RealVisXL V5.0 Lightning (SG161222)",
+      "revisadoEl": "2026-12-18"
+    },
+    {
+      "slug": "tohkn-sezab-senderos-zacatecoluca",
+      "categoria": "Inmobiliario",
+      "archivo": "oferta-tohkn-sezab-senderos-zacatecoluca.webp",
+      "ancho": 960,
+      "alto": 660,
+      "bytes": 67350,
+      "hashSha256": "5acb17ee7b39a46733217fd49b4a2b12d9f12a3c1663134c6c0fddfaeb040f84",
+      "alt": "Ilustración editorial de calle residencial con casas bajas y vegetación tropical en Centroamérica; imagen genérica, no es la urbanización del proyecto, imagen generada con IA. Pasos: compras tokens del tramo B; se venden las viviendas; cobras si supera el objetivo. No es una foto del activo real.",
+      "concepto": "calle residencial con casas bajas y vegetación tropical en Centroamérica; imagen genérica, no es la urbanización del proyecto",
+      "pasos": [
+        "Compras tokens del tramo B",
+        "Se venden las viviendas",
+        "Cobras si supera el objetivo"
+      ],
+      "lugar": "Zacatecoluca · El Salvador",
       "origen": "foto-generada",
       "modelo": "RealVisXL V5.0 Lightning (SG161222)",
       "revisadoEl": "2026-12-18"

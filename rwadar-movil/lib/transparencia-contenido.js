@@ -4,7 +4,7 @@
    Es una comprobación de la documentación, no una recomendación de inversión.
    Una oferta sin entrada, o cuya verificadaEl no coincida con la del catálogo, no
    enseña puntos fuertes ni entra en la Selección. */
-export const TRANSPARENCIA_REVISADA_EL = "2026-12-24";
+export const TRANSPARENCIA_REVISADA_EL = "2026-12-27";
 
 export const CRITERIOS_TRANSPARENCIA = [
   {
@@ -31,7 +31,7 @@ export const CRITERIOS_TRANSPARENCIA = [
 
 export const TRANSPARENCIA_POR_SLUG = {
   "aktionariat": {
-    "verificadaEl": "2026-12-16",
+    "verificadaEl": "2026-12-27",
     "anadidaEl": "2026-09-30",
     "supervisada": {
       "cumple": false,
@@ -40,7 +40,7 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "FINMA · Registro de entidades autorizadas (búsqueda «Aktionariat»: 0 resultados)",
         "url": "https://www.finma.ch/en/finma-public/authorised-institutions-individuals-and-products/"
       },
-      "consultadaEl": "2026-12-16"
+      "consultadaEl": "2026-12-27"
     },
     "documentoEspana": {
       "cumple": false,
@@ -49,7 +49,7 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "Aktionariat · Aviso legal (oferta en el EEE limitada a 100.000 € en total, sin folleto)",
         "url": "https://www.aktionariat.com/disclaimer"
       },
-      "consultadaEl": "2026-12-16"
+      "consultadaEl": "2026-12-27"
     },
     "minimoCorto": "500 CHF",
     "salidaCorta": "Venta a otros accionistas",
@@ -64,7 +64,7 @@ export const TRANSPARENCIA_POR_SLUG = {
     ]
   },
   "alterna-bono-digital-mitsui": {
-    "verificadaEl": "2026-12-16",
+    "verificadaEl": "2026-12-27",
     "anadidaEl": "2026-11-26",
     "supervisada": {
       "cumple": false,
@@ -73,7 +73,7 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "ALTERNA · Campaña del bono de Mitsui",
         "url": "https://alterna-z.com/news/campaign-d9m61f28l0ho9ibt4ae0"
       },
-      "consultadaEl": "2026-12-16"
+      "consultadaEl": "2026-12-27"
     },
     "documentoEspana": {
       "cumple": false,
@@ -82,10 +82,35 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "ALTERNA · Campaña del bono de Mitsui",
         "url": "https://alterna-z.com/news/campaign-d9m61f28l0ho9ibt4ae0"
       },
-      "consultadaEl": "2026-12-16"
+      "consultadaEl": "2026-12-27"
     },
     "minimoCorto": "100.000 JPY",
     "salidaCorta": "Al vencimiento (1 año)",
+    "puntos": []
+  },
+  "alterna-kasumigaseki-osaka-hotel-2027": {
+    "verificadaEl": "2026-12-27",
+    "anadidaEl": "2026-12-27",
+    "supervisada": {
+      "cumple": false,
+      "motivo": "La vende una entidad registrada en Japón; no consta autorización de un supervisor de la UE ni inscripción en la CNMV.",
+      "fuente": {
+        "titulo": "Mitsui & Co. Digital Asset Management · comunicado",
+        "url": "https://prtimes.com/main/html/rd/p/000000141.000056997.html"
+      },
+      "consultadaEl": "2026-12-27"
+    },
+    "documentoEspana": {
+      "cumple": false,
+      "motivo": "Documentos solo en japonés; no hay folleto ni KID europeos.",
+      "fuente": {
+        "titulo": "EDINET · registro de la emisión",
+        "url": "https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100ZQ1J.pdf"
+      },
+      "consultadaEl": "2026-12-27"
+    },
+    "minimoCorto": "100.000 JPY",
+    "salidaCorta": "Hacia enero de 2032",
     "puntos": []
   },
   "amundi-core-stoxx-europe-600-tokenizada": {
@@ -147,7 +172,7 @@ export const TRANSPARENCIA_POR_SLUG = {
     ]
   },
   "blackrock-hkd-digital-liquidity": {
-    "verificadaEl": "2026-12-16",
+    "verificadaEl": "2026-12-27",
     "anadidaEl": "2026-11-26",
     "supervisada": {
       "cumple": false,
@@ -156,7 +181,7 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "BlackRock Hong Kong · HKD Digital Liquidity Fund",
         "url": "https://www.blackrock.com/hk/en/investment-ideas/hkd-digital-liquidity-fund"
       },
-      "consultadaEl": "2026-12-16"
+      "consultadaEl": "2026-12-27"
     },
     "documentoEspana": {
       "cumple": false,
@@ -165,7 +190,7 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "BlackRock Hong Kong · HKD Digital Liquidity Fund",
         "url": "https://www.blackrock.com/hk/en/investment-ideas/hkd-digital-liquidity-fund"
       },
-      "consultadaEl": "2026-12-16"
+      "consultadaEl": "2026-12-27"
     },
     "minimoCorto": "10 HKD",
     "salidaCorta": "Por el distribuidor",
@@ -461,7 +486,7 @@ export const TRANSPARENCIA_POR_SLUG = {
     "puntos": []
   },
   "finexity-bono-2026-2030-serie-b": {
-    "verificadaEl": "2026-12-19",
+    "verificadaEl": "2026-12-27",
     "anadidaEl": "2026-11-26",
     "supervisada": {
       "cumple": false,
@@ -470,7 +495,7 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "FINEXITY · Hoja de términos del bono 2026/2030",
         "url": "https://content.finexity.com/hubfs/documents/finexity-group/FINEXITY-Group_Bond-2026-2030_Term-Sheet_EN.pdf"
       },
-      "consultadaEl": "2026-12-19"
+      "consultadaEl": "2026-12-27"
     },
     "documentoEspana": {
       "cumple": false,
@@ -479,7 +504,7 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "FINEXITY · Hoja de términos («Public offer in Germany only»)",
         "url": "https://content.finexity.com/hubfs/documents/finexity-group/FINEXITY-Group_Bond-2026-2030_Term-Sheet_EN.pdf"
       },
-      "consultadaEl": "2026-12-19"
+      "consultadaEl": "2026-12-27"
     },
     "minimoCorto": "1.000 €",
     "salidaCorta": "Al vencimiento (2030)",
@@ -560,7 +585,7 @@ export const TRANSPARENCIA_POR_SLUG = {
     ]
   },
   "franklin-fobxx-benji-us": {
-    "verificadaEl": "2026-12-20",
+    "verificadaEl": "2026-12-27",
     "anadidaEl": "2026-12-18",
     "supervisada": {
       "cumple": false,
@@ -569,7 +594,7 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "Franklin Templeton · folleto de FOBXX",
         "url": "https://www.franklintempleton.com/forms-literature/download-preview/9001-P"
       },
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-27"
     },
     "documentoEspana": {
       "cumple": false,
@@ -578,7 +603,7 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "Franklin Templeton · folleto de FOBXX",
         "url": "https://www.franklintempleton.com/forms-literature/download-preview/9001-P"
       },
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-27"
     },
     "minimoCorto": "20 USD (Stellar)",
     "salidaCorta": "Reembolso en la app",
@@ -593,7 +618,7 @@ export const TRANSPARENCIA_POR_SLUG = {
     ]
   },
   "franklin-onchain-euro-liquidity": {
-    "verificadaEl": "2026-12-16",
+    "verificadaEl": "2026-12-27",
     "anadidaEl": "2026-11-26",
     "supervisada": {
       "cumple": false,
@@ -602,7 +627,7 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "Franklin Templeton · Comunicado del 23/11/2026",
         "url": "https://www.ftinstitutionalemea.com/press-releases/franklin-templeton-launches-tokenised-euro-money-market-fund"
       },
-      "consultadaEl": "2026-12-16"
+      "consultadaEl": "2026-12-27"
     },
     "documentoEspana": {
       "cumple": false,
@@ -611,14 +636,14 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "Franklin Templeton · Comunicado del 23/11/2026",
         "url": "https://www.ftinstitutionalemea.com/press-releases/franklin-templeton-launches-tokenised-euro-money-market-fund"
       },
-      "consultadaEl": "2026-12-16"
+      "consultadaEl": "2026-12-27"
     },
     "minimoCorto": "Sin publicar",
     "salidaCorta": "Sin publicar",
     "puntos": []
   },
   "global-x-hscei-covered-call-m1": {
-    "verificadaEl": "2026-12-18",
+    "verificadaEl": "2026-12-27",
     "anadidaEl": "2026-12-18",
     "supervisada": {
       "cumple": false,
@@ -627,7 +652,7 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "Mirae Asset · documento de datos de la clase tokenizada M1",
         "url": "https://investments.miraeasset.com.hk/docs/ETF/eKFS-18-Global-X-HSCEI-Covered-Call-Active-ETF_tokenised-unlisted-class.pdf?v=1.5"
       },
-      "consultadaEl": "2026-12-18"
+      "consultadaEl": "2026-12-27"
     },
     "documentoEspana": {
       "cumple": false,
@@ -636,7 +661,7 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "Mirae Asset · documento de datos de la clase tokenizada M1",
         "url": "https://investments.miraeasset.com.hk/docs/ETF/eKFS-18-Global-X-HSCEI-Covered-Call-Active-ETF_tokenised-unlisted-class.pdf?v=1.5"
       },
-      "consultadaEl": "2026-12-18"
+      "consultadaEl": "2026-12-27"
     },
     "minimoCorto": "5.000 HKD o 5.000 USD",
     "salidaCorta": "Reembolso diario con el gestor",
@@ -651,7 +676,7 @@ export const TRANSPARENCIA_POR_SLUG = {
     ]
   },
   "groma-real-estate-trust": {
-    "verificadaEl": "2026-12-19",
+    "verificadaEl": "2026-12-27",
     "anadidaEl": "2026-11-26",
     "supervisada": {
       "cumple": false,
@@ -660,7 +685,7 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "Groma Real Estate Trust (Reg D 506(c) y Reg CF)",
         "url": "https://www.gromareit.com/"
       },
-      "consultadaEl": "2026-12-19"
+      "consultadaEl": "2026-12-27"
     },
     "documentoEspana": {
       "cumple": false,
@@ -669,14 +694,14 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "Groma Real Estate Trust",
         "url": "https://www.gromareit.com/"
       },
-      "consultadaEl": "2026-12-19"
+      "consultadaEl": "2026-12-27"
     },
     "minimoCorto": "Sin mínimo publicado",
     "salidaCorta": "Sin salida publicada",
     "puntos": []
   },
   "hashkey-grbenji": {
-    "verificadaEl": "2026-12-16",
+    "verificadaEl": "2026-12-27",
     "anadidaEl": "2026-12-09",
     "supervisada": {
       "cumple": false,
@@ -685,7 +710,7 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "HashKey · comunicado con Franklin Templeton (24/08/2026)",
         "url": "https://www.prnewswire.com/news-releases/hashkey-exchange-and-franklin-templeton-to-bring-onchain-us-government-liquidity-fund-to-asia-302859057.html"
       },
-      "consultadaEl": "2026-12-16"
+      "consultadaEl": "2026-12-27"
     },
     "documentoEspana": {
       "cumple": false,
@@ -694,7 +719,7 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "HashKey · comunicado con Franklin Templeton (24/08/2026)",
         "url": "https://www.prnewswire.com/news-releases/hashkey-exchange-and-franklin-templeton-to-bring-onchain-us-government-liquidity-fund-to-asia-302859057.html"
       },
-      "consultadaEl": "2026-12-16"
+      "consultadaEl": "2026-12-27"
     },
     "minimoCorto": "Sin leer",
     "salidaCorta": "Reembolso en HashKey Earn",
@@ -726,7 +751,7 @@ export const TRANSPARENCIA_POR_SLUG = {
     "puntos": []
   },
   "hsbc-hkd-money-fund-class-sd": {
-    "verificadaEl": "2026-12-16",
+    "verificadaEl": "2026-12-27",
     "anadidaEl": "2026-11-27",
     "supervisada": {
       "cumple": false,
@@ -735,7 +760,7 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "HSBC · anuncio del 19/11/2026",
         "url": "https://www.about.hsbc.com.hk/news-and-media/hsbc-redcoin-expands-into-wealth-with-tokenised-fund-access"
       },
-      "consultadaEl": "2026-12-16"
+      "consultadaEl": "2026-12-27"
     },
     "documentoEspana": {
       "cumple": false,
@@ -744,7 +769,7 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "HSBC · anuncio del 19/11/2026",
         "url": "https://www.about.hsbc.com.hk/news-and-media/hsbc-redcoin-expands-into-wealth-with-tokenised-fund-access"
       },
-      "consultadaEl": "2026-12-16"
+      "consultadaEl": "2026-12-27"
     },
     "minimoCorto": "100 HKD",
     "salidaCorta": "Según el folleto del fondo",
@@ -759,7 +784,7 @@ export const TRANSPARENCIA_POR_SLUG = {
     ]
   },
   "hwk-1365-zukunftsanleihe": {
-    "verificadaEl": "2026-12-16",
+    "verificadaEl": "2026-12-27",
     "anadidaEl": "2026-11-27",
     "supervisada": {
       "cumple": false,
@@ -768,7 +793,7 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "HWK 1365 · Die HWK 1365 Zukunftsanleihe",
         "url": "https://www.hwk1365.de/anleihe/"
       },
-      "consultadaEl": "2026-12-16"
+      "consultadaEl": "2026-12-27"
     },
     "documentoEspana": {
       "cumple": false,
@@ -777,14 +802,39 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "HWK 1365 SE · Wertpapier-Informationsblatt",
         "url": "https://www.hwk1365.de/wp-content/uploads/2026/11/HWK1365SE_Wertpapier-Informationsblatt.pdf"
       },
-      "consultadaEl": "2026-12-16"
+      "consultadaEl": "2026-12-27"
     },
     "minimoCorto": "1.000 €",
     "salidaCorta": "Al vencimiento (2031)",
     "puntos": []
   },
+  "kraken-virgo-vrgoxpo": {
+    "verificadaEl": "2026-12-27",
+    "anadidaEl": "2026-12-27",
+    "supervisada": {
+      "cumple": false,
+      "motivo": "El emisor tiene licencia de la autoridad monetaria de Bermudas; no consta autorización de un supervisor de la UE ni inscripción en la CNMV.",
+      "fuente": {
+        "titulo": "Payward Digital Solutions · documento de la oferta",
+        "url": "https://xstocks.fi/documents/xpo/virgo-offering-disclosure-document.pdf"
+      },
+      "consultadaEl": "2026-12-27"
+    },
+    "documentoEspana": {
+      "cumple": false,
+      "motivo": "El documento está en inglés y dice que no se ofrece en la UE.",
+      "fuente": {
+        "titulo": "Payward Digital Solutions · documento de la oferta",
+        "url": "https://xstocks.fi/documents/xpo/virgo-offering-disclosure-document.pdf"
+      },
+      "consultadaEl": "2026-12-27"
+    },
+    "minimoCorto": "Sin confirmar",
+    "salidaCorta": "Solo si encuentras comprador",
+    "puntos": []
+  },
   "kraken-xstocks": {
-    "verificadaEl": "2026-12-17",
+    "verificadaEl": "2026-12-27",
     "anadidaEl": "2026-11-03",
     "supervisada": {
       "cumple": true,
@@ -793,7 +843,7 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "CNMV · Payward Europe Digital Solutions (CY) Limited, ESI del EEE en libre prestación n.º 4474",
         "url": "https://www.cnmv.es/portal/Consultas/esi/esisextranjeraslp?tipo=CLP&numero=4474"
       },
-      "consultadaEl": "2026-12-17"
+      "consultadaEl": "2026-12-27"
     },
     "documentoEspana": {
       "cumple": false,
@@ -802,7 +852,7 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "Backed Assets (JE) · Condiciones finales n.º 159 (LITEx), apartado «Country(ies) of offer(s)»",
         "url": "https://cdn.prod.website-files.com/655f3efc4be468487052e35a/69c684c9cf6e1070cfdd8851_Backed%20Assets_Final%20Terms%20Nr%20159%20(LITEx)_20260326.pdf"
       },
-      "consultadaEl": "2026-12-17"
+      "consultadaEl": "2026-12-27"
     },
     "minimoCorto": "1 €",
     "salidaCorta": "Venta a Kraken (24/5 en EE. UU.)",
@@ -900,7 +950,7 @@ export const TRANSPARENCIA_POR_SLUG = {
     ]
   },
   "lofty-0-e-45th-st": {
-    "verificadaEl": "2026-12-24",
+    "verificadaEl": "2026-12-27",
     "anadidaEl": "2026-12-12",
     "supervisada": {
       "cumple": false,
@@ -909,7 +959,7 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "Lofty · aviso legal de la ficha («not a registered broker-dealer or investment advisor»)",
         "url": "https://www.lofty.ai/property_deal/0-E-45Th-St_Jacksonville-FL-32208"
       },
-      "consultadaEl": "2026-12-24"
+      "consultadaEl": "2026-12-27"
     },
     "documentoEspana": {
       "cumple": false,
@@ -918,9 +968,9 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "Lofty · Cómo funciona (participaciones de una LLC, sin folleto ni KID)",
         "url": "https://www.lofty.ai/how-it-works"
       },
-      "consultadaEl": "2026-12-24"
+      "consultadaEl": "2026-12-27"
     },
-    "minimoCorto": "Desde 51,25 USD la participación (24/12)",
+    "minimoCorto": "Desde 51,25 USD la participación (27/12)",
     "salidaCorta": "Reventa en Lofty, si hay comprador",
     "puntos": [
       {
@@ -933,7 +983,7 @@ export const TRANSPARENCIA_POR_SLUG = {
     ]
   },
   "lofty-1048-hilton-rd": {
-    "verificadaEl": "2026-12-24",
+    "verificadaEl": "2026-12-27",
     "anadidaEl": "2026-12-12",
     "supervisada": {
       "cumple": false,
@@ -942,7 +992,7 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "Lofty · aviso legal de la ficha («not a registered broker-dealer or investment advisor»)",
         "url": "https://www.lofty.ai/property_deal/1048-Hilton-Rd_Cinnaminson-NJ-08077"
       },
-      "consultadaEl": "2026-12-24"
+      "consultadaEl": "2026-12-27"
     },
     "documentoEspana": {
       "cumple": false,
@@ -951,9 +1001,9 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "Lofty · Cómo funciona (participaciones de una LLC, sin folleto ni KID)",
         "url": "https://www.lofty.ai/how-it-works"
       },
-      "consultadaEl": "2026-12-24"
+      "consultadaEl": "2026-12-27"
     },
-    "minimoCorto": "Desde 55,35 USD la participación (24/12)",
+    "minimoCorto": "Desde 55,35 USD la participación (27/12)",
     "salidaCorta": "Reventa en Lofty, si hay comprador",
     "puntos": [
       {
@@ -966,7 +1016,7 @@ export const TRANSPARENCIA_POR_SLUG = {
     ]
   },
   "lofty-1190-ridgetop-ave": {
-    "verificadaEl": "2026-12-24",
+    "verificadaEl": "2026-12-27",
     "anadidaEl": "2026-12-12",
     "supervisada": {
       "cumple": false,
@@ -975,7 +1025,7 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "Lofty · aviso legal de la ficha («not a registered broker-dealer or investment advisor»)",
         "url": "https://www.lofty.ai/property_deal/1190-Ridgetop-Ave_Las-Cruces-NM-88001"
       },
-      "consultadaEl": "2026-12-24"
+      "consultadaEl": "2026-12-27"
     },
     "documentoEspana": {
       "cumple": false,
@@ -984,9 +1034,9 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "Lofty · Cómo funciona (participaciones de una LLC, sin folleto ni KID)",
         "url": "https://www.lofty.ai/how-it-works"
       },
-      "consultadaEl": "2026-12-24"
+      "consultadaEl": "2026-12-27"
     },
-    "minimoCorto": "Desde 40,80 USD la participación (24/12)",
+    "minimoCorto": "Desde 40,64 USD la participación (27/12)",
     "salidaCorta": "Reventa en Lofty, si hay comprador",
     "puntos": [
       {
@@ -999,7 +1049,7 @@ export const TRANSPARENCIA_POR_SLUG = {
     ]
   },
   "lofty-1317-south-solano-dr": {
-    "verificadaEl": "2026-12-24",
+    "verificadaEl": "2026-12-27",
     "anadidaEl": "2026-12-12",
     "supervisada": {
       "cumple": false,
@@ -1008,7 +1058,7 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "Lofty · aviso legal de la ficha («not a registered broker-dealer or investment advisor»)",
         "url": "https://www.lofty.ai/property_deal/1317-South-Solano-Dr_Las-Cruces-NM-88001"
       },
-      "consultadaEl": "2026-12-24"
+      "consultadaEl": "2026-12-27"
     },
     "documentoEspana": {
       "cumple": false,
@@ -1017,9 +1067,9 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "Lofty · Cómo funciona (participaciones de una LLC, sin folleto ni KID)",
         "url": "https://www.lofty.ai/how-it-works"
       },
-      "consultadaEl": "2026-12-24"
+      "consultadaEl": "2026-12-27"
     },
-    "minimoCorto": "Desde 15,38 USD la participación (24/12)",
+    "minimoCorto": "Desde 16,40 USD la participación (27/12)",
     "salidaCorta": "Reventa en Lofty, si hay comprador",
     "puntos": [
       {
@@ -1032,7 +1082,7 @@ export const TRANSPARENCIA_POR_SLUG = {
     ]
   },
   "lofty-217-w-stone-st": {
-    "verificadaEl": "2026-12-24",
+    "verificadaEl": "2026-12-27",
     "anadidaEl": "2026-12-12",
     "supervisada": {
       "cumple": false,
@@ -1041,7 +1091,7 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "Lofty · aviso legal de la ficha («not a registered broker-dealer or investment advisor»)",
         "url": "https://www.lofty.ai/property_deal/217-W-Stone-St_Gibsonburg-OH-43431"
       },
-      "consultadaEl": "2026-12-24"
+      "consultadaEl": "2026-12-27"
     },
     "documentoEspana": {
       "cumple": false,
@@ -1050,9 +1100,9 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "Lofty · Cómo funciona (participaciones de una LLC, sin folleto ni KID)",
         "url": "https://www.lofty.ai/how-it-works"
       },
-      "consultadaEl": "2026-12-24"
+      "consultadaEl": "2026-12-27"
     },
-    "minimoCorto": "Desde 52,81 USD la participación (24/12)",
+    "minimoCorto": "Desde 57,95 USD la participación (27/12)",
     "salidaCorta": "Reventa en Lofty, si hay comprador",
     "puntos": [
       {
@@ -1065,7 +1115,7 @@ export const TRANSPARENCIA_POR_SLUG = {
     ]
   },
   "lofty-2208-murray-ave": {
-    "verificadaEl": "2026-12-24",
+    "verificadaEl": "2026-12-27",
     "anadidaEl": "2026-12-12",
     "supervisada": {
       "cumple": false,
@@ -1074,7 +1124,7 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "Lofty · aviso legal de la ficha («not a registered broker-dealer or investment advisor»)",
         "url": "https://www.lofty.ai/property_deal/2208-Murray-Ave_Atlantic-City-NJ-08401"
       },
-      "consultadaEl": "2026-12-24"
+      "consultadaEl": "2026-12-27"
     },
     "documentoEspana": {
       "cumple": false,
@@ -1083,9 +1133,9 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "Lofty · Cómo funciona (participaciones de una LLC, sin folleto ni KID)",
         "url": "https://www.lofty.ai/how-it-works"
       },
-      "consultadaEl": "2026-12-24"
+      "consultadaEl": "2026-12-27"
     },
-    "minimoCorto": "Desde 14,35 USD la participación (24/12)",
+    "minimoCorto": "Desde 15,03 USD la participación (27/12)",
     "salidaCorta": "Reventa en Lofty, si hay comprador",
     "puntos": [
       {
@@ -1098,7 +1148,7 @@ export const TRANSPARENCIA_POR_SLUG = {
     ]
   },
   "lofty-222-57th-st": {
-    "verificadaEl": "2026-12-24",
+    "verificadaEl": "2026-12-27",
     "anadidaEl": "2026-12-12",
     "supervisada": {
       "cumple": false,
@@ -1107,7 +1157,7 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "Lofty · aviso legal de la ficha («not a registered broker-dealer or investment advisor»)",
         "url": "https://www.lofty.ai/property_deal/222-57th-St_Pittsburgh-PA-15201"
       },
-      "consultadaEl": "2026-12-24"
+      "consultadaEl": "2026-12-27"
     },
     "documentoEspana": {
       "cumple": false,
@@ -1116,9 +1166,9 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "Lofty · Cómo funciona (participaciones de una LLC, sin folleto ni KID)",
         "url": "https://www.lofty.ai/how-it-works"
       },
-      "consultadaEl": "2026-12-24"
+      "consultadaEl": "2026-12-27"
     },
-    "minimoCorto": "Desde 47,15 USD la participación (24/12)",
+    "minimoCorto": "Desde 51,25 USD la participación (27/12)",
     "salidaCorta": "Reventa en Lofty, si hay comprador",
     "puntos": [
       {
@@ -1131,7 +1181,7 @@ export const TRANSPARENCIA_POR_SLUG = {
     ]
   },
   "lofty-29172-oakwood-st": {
-    "verificadaEl": "2026-12-24",
+    "verificadaEl": "2026-12-27",
     "anadidaEl": "2026-12-12",
     "supervisada": {
       "cumple": false,
@@ -1140,7 +1190,7 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "Lofty · aviso legal de la ficha («not a registered broker-dealer or investment advisor»)",
         "url": "https://www.lofty.ai/property_deal/29172-Oakwood-St_Inkster-MI-48141"
       },
-      "consultadaEl": "2026-12-24"
+      "consultadaEl": "2026-12-27"
     },
     "documentoEspana": {
       "cumple": false,
@@ -1149,9 +1199,9 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "Lofty · Cómo funciona (participaciones de una LLC, sin folleto ni KID)",
         "url": "https://www.lofty.ai/how-it-works"
       },
-      "consultadaEl": "2026-12-24"
+      "consultadaEl": "2026-12-27"
     },
-    "minimoCorto": "Desde 26,94 USD la participación (24/12)",
+    "minimoCorto": "Desde 26,94 USD la participación (27/12)",
     "salidaCorta": "Reventa en Lofty, si hay comprador",
     "puntos": [
       {
@@ -1163,17 +1213,17 @@ export const TRANSPARENCIA_POR_SLUG = {
       }
     ]
   },
-  "lofty-4506-s-fallwood-ct": {
-    "verificadaEl": "2026-12-24",
-    "anadidaEl": "2026-12-12",
+  "lofty-323-e-9th-st-davenport": {
+    "verificadaEl": "2026-12-27",
+    "anadidaEl": "2026-12-27",
     "supervisada": {
       "cumple": false,
       "motivo": "Lofty dice en su web que no es un bróker ni un asesor registrado; no tiene licencia de un supervisor del EEE ni está registrada en la CNMV.",
       "fuente": {
         "titulo": "Lofty · aviso legal de la ficha («not a registered broker-dealer or investment advisor»)",
-        "url": "https://www.lofty.ai/property_deal/4506-S-Fallwood-Ct_Columbia-MO-65203"
+        "url": "https://www.lofty.ai/property_deal/323-E-9th-St_Davenport-IA-52803"
       },
-      "consultadaEl": "2026-12-24"
+      "consultadaEl": "2026-12-27"
     },
     "documentoEspana": {
       "cumple": false,
@@ -1182,9 +1232,42 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "Lofty · Cómo funciona (participaciones de una LLC, sin folleto ni KID)",
         "url": "https://www.lofty.ai/how-it-works"
       },
-      "consultadaEl": "2026-12-24"
+      "consultadaEl": "2026-12-27"
     },
-    "minimoCorto": "Desde 45,92 USD la participación (24/12)",
+    "minimoCorto": "Desde 32,80 USD la participación (27/12)",
+    "salidaCorta": "Reventa en Lofty, si hay comprador",
+    "puntos": [
+      {
+        "texto": "Reventa entre inversores en Lofty",
+        "fuente": {
+          "titulo": "Fuente de la ficha · Lofty",
+          "url": "https://www.lofty.ai/property_deal/323-E-9th-St_Davenport-IA-52803"
+        }
+      }
+    ]
+  },
+  "lofty-4506-s-fallwood-ct": {
+    "verificadaEl": "2026-12-27",
+    "anadidaEl": "2026-12-12",
+    "supervisada": {
+      "cumple": false,
+      "motivo": "Lofty dice en su web que no es un bróker ni un asesor registrado; no tiene licencia de un supervisor del EEE ni está registrada en la CNMV.",
+      "fuente": {
+        "titulo": "Lofty · aviso legal de la ficha («not a registered broker-dealer or investment advisor»)",
+        "url": "https://www.lofty.ai/property_deal/4506-S-Fallwood-Ct_Columbia-MO-65203"
+      },
+      "consultadaEl": "2026-12-27"
+    },
+    "documentoEspana": {
+      "cumple": false,
+      "motivo": "No hay folleto ni KID: son participaciones de una sociedad de EE. UU. que se compran en el mercado de Lofty.",
+      "fuente": {
+        "titulo": "Lofty · Cómo funciona (participaciones de una LLC, sin folleto ni KID)",
+        "url": "https://www.lofty.ai/how-it-works"
+      },
+      "consultadaEl": "2026-12-27"
+    },
+    "minimoCorto": "Desde 45,16 USD la participación (27/12)",
     "salidaCorta": "Reventa en Lofty, si hay comprador",
     "puntos": [
       {
@@ -1197,7 +1280,7 @@ export const TRANSPARENCIA_POR_SLUG = {
     ]
   },
   "lofty-6601-e-hearn-rd": {
-    "verificadaEl": "2026-12-24",
+    "verificadaEl": "2026-12-27",
     "anadidaEl": "2026-12-12",
     "supervisada": {
       "cumple": false,
@@ -1206,7 +1289,7 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "Lofty · aviso legal de la ficha («not a registered broker-dealer or investment advisor»)",
         "url": "https://www.lofty.ai/property_deal/6601-E-Hearn-Rd_Scottsdale-AZ-85254"
       },
-      "consultadaEl": "2026-12-24"
+      "consultadaEl": "2026-12-27"
     },
     "documentoEspana": {
       "cumple": false,
@@ -1215,9 +1298,9 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "Lofty · Cómo funciona (participaciones de una LLC, sin folleto ni KID)",
         "url": "https://www.lofty.ai/how-it-works"
       },
-      "consultadaEl": "2026-12-24"
+      "consultadaEl": "2026-12-27"
     },
-    "minimoCorto": "Desde 35,36 USD la participación (24/12)",
+    "minimoCorto": "Desde 37,28 USD la participación (27/12)",
     "salidaCorta": "Reventa en Lofty, si hay comprador",
     "puntos": [
       {
@@ -1229,17 +1312,17 @@ export const TRANSPARENCIA_POR_SLUG = {
       }
     ]
   },
-  "lofty-86-madison-ave": {
-    "verificadaEl": "2026-12-24",
-    "anadidaEl": "2026-12-12",
+  "lofty-724-3rd-ave-watervliet": {
+    "verificadaEl": "2026-12-27",
+    "anadidaEl": "2026-12-27",
     "supervisada": {
       "cumple": false,
       "motivo": "Lofty dice en su web que no es un bróker ni un asesor registrado; no tiene licencia de un supervisor del EEE ni está registrada en la CNMV.",
       "fuente": {
         "titulo": "Lofty · aviso legal de la ficha («not a registered broker-dealer or investment advisor»)",
-        "url": "https://www.lofty.ai/property_deal/86-Madison-Ave_Albany-NY-12202"
+        "url": "https://www.lofty.ai/property_deal/724-3rd-Ave_Watervliet-NY-12189"
       },
-      "consultadaEl": "2026-12-24"
+      "consultadaEl": "2026-12-27"
     },
     "documentoEspana": {
       "cumple": false,
@@ -1248,9 +1331,75 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "Lofty · Cómo funciona (participaciones de una LLC, sin folleto ni KID)",
         "url": "https://www.lofty.ai/how-it-works"
       },
-      "consultadaEl": "2026-12-24"
+      "consultadaEl": "2026-12-27"
     },
-    "minimoCorto": "Desde 14,82 USD la participación (24/12)",
+    "minimoCorto": "Desde 21,92 USD la participación (27/12)",
+    "salidaCorta": "Reventa en Lofty, si hay comprador",
+    "puntos": [
+      {
+        "texto": "Reventa entre inversores en Lofty",
+        "fuente": {
+          "titulo": "Fuente de la ficha · Lofty",
+          "url": "https://www.lofty.ai/property_deal/724-3rd-Ave_Watervliet-NY-12189"
+        }
+      }
+    ]
+  },
+  "lofty-84-madison-ave-albany": {
+    "verificadaEl": "2026-12-27",
+    "anadidaEl": "2026-12-27",
+    "supervisada": {
+      "cumple": false,
+      "motivo": "Lofty dice en su web que no es un bróker ni un asesor registrado; no tiene licencia de un supervisor del EEE ni está registrada en la CNMV.",
+      "fuente": {
+        "titulo": "Lofty · aviso legal de la ficha («not a registered broker-dealer or investment advisor»)",
+        "url": "https://www.lofty.ai/property_deal/84-Madison-Ave_Albany-NY-12202"
+      },
+      "consultadaEl": "2026-12-27"
+    },
+    "documentoEspana": {
+      "cumple": false,
+      "motivo": "No hay folleto ni KID: son participaciones de una sociedad de EE. UU. que se compran en el mercado de Lofty.",
+      "fuente": {
+        "titulo": "Lofty · Cómo funciona (participaciones de una LLC, sin folleto ni KID)",
+        "url": "https://www.lofty.ai/how-it-works"
+      },
+      "consultadaEl": "2026-12-27"
+    },
+    "minimoCorto": "Desde 36,55 USD la participación (27/12)",
+    "salidaCorta": "Reventa en Lofty, si hay comprador",
+    "puntos": [
+      {
+        "texto": "Reventa entre inversores en Lofty",
+        "fuente": {
+          "titulo": "Fuente de la ficha · Lofty",
+          "url": "https://www.lofty.ai/property_deal/84-Madison-Ave_Albany-NY-12202"
+        }
+      }
+    ]
+  },
+  "lofty-86-madison-ave": {
+    "verificadaEl": "2026-12-27",
+    "anadidaEl": "2026-12-12",
+    "supervisada": {
+      "cumple": false,
+      "motivo": "Lofty dice en su web que no es un bróker ni un asesor registrado; no tiene licencia de un supervisor del EEE ni está registrada en la CNMV.",
+      "fuente": {
+        "titulo": "Lofty · aviso legal de la ficha («not a registered broker-dealer or investment advisor»)",
+        "url": "https://www.lofty.ai/property_deal/86-Madison-Ave_Albany-NY-12202"
+      },
+      "consultadaEl": "2026-12-27"
+    },
+    "documentoEspana": {
+      "cumple": false,
+      "motivo": "No hay folleto ni KID: son participaciones de una sociedad de EE. UU. que se compran en el mercado de Lofty.",
+      "fuente": {
+        "titulo": "Lofty · Cómo funciona (participaciones de una LLC, sin folleto ni KID)",
+        "url": "https://www.lofty.ai/how-it-works"
+      },
+      "consultadaEl": "2026-12-27"
+    },
+    "minimoCorto": "Desde 13,46 USD la participación (27/12)",
     "salidaCorta": "Reventa en Lofty, si hay comprador",
     "puntos": [
       {
@@ -1263,7 +1412,7 @@ export const TRANSPARENCIA_POR_SLUG = {
     ]
   },
   "lofty-9-country-club-ln-n": {
-    "verificadaEl": "2026-12-24",
+    "verificadaEl": "2026-12-27",
     "anadidaEl": "2026-12-12",
     "supervisada": {
       "cumple": false,
@@ -1272,7 +1421,7 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "Lofty · aviso legal de la ficha («not a registered broker-dealer or investment advisor»)",
         "url": "https://www.lofty.ai/property_deal/9-Country-Club-Ln-N_Briarcliff-Manor-NY-10510"
       },
-      "consultadaEl": "2026-12-24"
+      "consultadaEl": "2026-12-27"
     },
     "documentoEspana": {
       "cumple": false,
@@ -1281,9 +1430,9 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "Lofty · Cómo funciona (participaciones de una LLC, sin folleto ni KID)",
         "url": "https://www.lofty.ai/how-it-works"
       },
-      "consultadaEl": "2026-12-24"
+      "consultadaEl": "2026-12-27"
     },
-    "minimoCorto": "Desde 13,86 USD la participación (24/12)",
+    "minimoCorto": "Desde 16,40 USD la participación (27/12)",
     "salidaCorta": "Reventa en Lofty, si hay comprador",
     "puntos": [
       {
@@ -1291,6 +1440,39 @@ export const TRANSPARENCIA_POR_SLUG = {
         "fuente": {
           "titulo": "Fuente de la ficha · Lofty",
           "url": "https://www.lofty.ai/property_deal/9-Country-Club-Ln-N_Briarcliff-Manor-NY-10510"
+        }
+      }
+    ]
+  },
+  "lofty-tepuy-juan-dolio-102b": {
+    "verificadaEl": "2026-12-27",
+    "anadidaEl": "2026-12-27",
+    "supervisada": {
+      "cumple": false,
+      "motivo": "Lofty dice en su web que no es un bróker ni un asesor registrado; no tiene licencia de un supervisor del EEE ni está registrada en la CNMV.",
+      "fuente": {
+        "titulo": "Lofty · aviso legal de la ficha («not a registered broker-dealer or investment advisor»)",
+        "url": "https://www.lofty.ai/property_deal/Tepuy-Juan-Dolio-102-B_Juan-Dolio-San%20Pedro%20de%20Macor%C3%ADs-21000"
+      },
+      "consultadaEl": "2026-12-27"
+    },
+    "documentoEspana": {
+      "cumple": false,
+      "motivo": "No hay folleto ni KID: son participaciones de una sociedad de EE. UU. que se compran en el mercado de Lofty.",
+      "fuente": {
+        "titulo": "Lofty · Cómo funciona (participaciones de una LLC, sin folleto ni KID)",
+        "url": "https://www.lofty.ai/how-it-works"
+      },
+      "consultadaEl": "2026-12-27"
+    },
+    "minimoCorto": "Desde 45,10 USD la participación (27/12)",
+    "salidaCorta": "Reventa en Lofty, si hay comprador",
+    "puntos": [
+      {
+        "texto": "Reventa entre inversores en Lofty",
+        "fuente": {
+          "titulo": "Fuente de la ficha · Lofty",
+          "url": "https://www.lofty.ai/property_deal/Tepuy-Juan-Dolio-102-B_Juan-Dolio-San%20Pedro%20de%20Macor%C3%ADs-21000"
         }
       }
     ]
@@ -1319,6 +1501,72 @@ export const TRANSPARENCIA_POR_SLUG = {
     "minimoCorto": "500 €",
     "salidaCorta": "Al vencimiento (2036)",
     "puntos": []
+  },
+  "monetae-hencorp-opportunity-token": {
+    "verificadaEl": "2026-12-27",
+    "anadidaEl": "2026-12-27",
+    "supervisada": {
+      "cumple": false,
+      "motivo": "El token está registrado en la CNAD de El Salvador, que no lo avala; no consta autorización de un supervisor de la UE ni inscripción en la CNMV.",
+      "fuente": {
+        "titulo": "Monetae · Cuenta Plus",
+        "url": "https://monetae.io/cuenta-monetae-plus"
+      },
+      "consultadaEl": "2026-12-27"
+    },
+    "documentoEspana": {
+      "cumple": false,
+      "motivo": "Hay documento en castellano para El Salvador, pero no un folleto ni un KID europeos.",
+      "fuente": {
+        "titulo": "Monetae · Hencorp Opportunity",
+        "url": "https://intercom.help/monetae-25f214a4a3a6/en/articles/15266306-opportunity"
+      },
+      "consultadaEl": "2026-12-27"
+    },
+    "minimoCorto": "5 USD",
+    "salidaCorta": "Reembolso en 6 a 10 días hábiles",
+    "puntos": [
+      {
+        "texto": "Registro CNAD AD-00071",
+        "fuente": {
+          "titulo": "Monetae · Cuenta Plus",
+          "url": "https://monetae.io/cuenta-monetae-plus"
+        }
+      }
+    ]
+  },
+  "monetae-lunker1i-aria-utila": {
+    "verificadaEl": "2026-12-27",
+    "anadidaEl": "2026-12-27",
+    "supervisada": {
+      "cumple": false,
+      "motivo": "Registrada en la CNAD de El Salvador; no consta autorización de un supervisor de la UE ni inscripción en la CNMV.",
+      "fuente": {
+        "titulo": "Monetae · LUNKER1",
+        "url": "https://intercom.help/monetae-25f214a4a3a6/en/articles/19166454-lunker1"
+      },
+      "consultadaEl": "2026-12-27"
+    },
+    "documentoEspana": {
+      "cumple": false,
+      "motivo": "Hay documento en castellano para El Salvador, pero no un folleto ni un KID europeos.",
+      "fuente": {
+        "titulo": "Monetae · LUNKER1",
+        "url": "https://intercom.help/monetae-25f214a4a3a6/en/articles/19166454-lunker1"
+      },
+      "consultadaEl": "2026-12-27"
+    },
+    "minimoCorto": "1.000 USD",
+    "salidaCorta": "Al vender los apartamentos",
+    "puntos": [
+      {
+        "texto": "Registro CNAD AD-00275",
+        "fuente": {
+          "titulo": "Monetae · LUNKER1",
+          "url": "https://intercom.help/monetae-25f214a4a3a6/en/articles/19166454-lunker1"
+        }
+      }
+    ]
   },
   "mtbill": {
     "verificadaEl": "2026-11-26",
@@ -1500,7 +1748,7 @@ export const TRANSPARENCIA_POR_SLUG = {
     ]
   },
   "prosegur-digital-gold": {
-    "verificadaEl": "2026-12-16",
+    "verificadaEl": "2026-12-27",
     "anadidaEl": "2026-09-30",
     "supervisada": {
       "cumple": false,
@@ -1509,7 +1757,7 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "CNMV · Relación de proveedores de servicios de criptoactivos (Prosegur: custodia, recepción de órdenes y transferencia)",
         "url": "https://www.cnmv.es/Docportal/Proveedores-Servicios-Criptoactivos/Listado_ProveedoresCriptoactivos.pdf"
       },
-      "consultadaEl": "2026-12-16"
+      "consultadaEl": "2026-12-27"
     },
     "documentoEspana": {
       "cumple": false,
@@ -1518,7 +1766,7 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "Prosegur Gold · Términos y condiciones generales (01/11/2026)",
         "url": "https://app.prosegurdigitalgold.com/#/terms-service"
       },
-      "consultadaEl": "2026-12-16"
+      "consultadaEl": "2026-12-27"
     },
     "minimoCorto": "1 gramo de oro",
     "salidaCorta": "Recompra por Prosegur",
@@ -1606,7 +1854,7 @@ export const TRANSPARENCIA_POR_SLUG = {
     ]
   },
   "robinhood-classic-stock-tokens": {
-    "verificadaEl": "2026-12-16",
+    "verificadaEl": "2026-12-27",
     "anadidaEl": "2026-11-02",
     "supervisada": {
       "cumple": true,
@@ -1615,7 +1863,7 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "CNMV · Robinhood Europe, UAB, ESI del EEE en libre prestación n.º 5299",
         "url": "https://www.cnmv.es/portal/Consultas/esi/esisextranjeraslp?tipo=CLP&numero=5299"
       },
-      "consultadaEl": "2026-12-16"
+      "consultadaEl": "2026-12-27"
     },
     "documentoEspana": {
       "cumple": true,
@@ -1624,7 +1872,7 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "Robinhood Europe · Documento de datos fundamentales en español (derivado sobre acciones/ETP de EE. UU.)",
         "url": "https://cdn.robinhood.com/assets/robinhood/legal/stock_and_etf_tokens_kid_es.pdf"
       },
-      "consultadaEl": "2026-12-16"
+      "consultadaEl": "2026-12-27"
     },
     "minimoCorto": "1 €",
     "salidaCorta": "Cierre con Robinhood, 24/5",
@@ -1646,7 +1894,7 @@ export const TRANSPARENCIA_POR_SLUG = {
     ]
   },
   "schindlersx-silverbits-slvr": {
-    "verificadaEl": "2026-12-16",
+    "verificadaEl": "2026-12-27",
     "anadidaEl": "2026-11-28",
     "supervisada": {
       "cumple": false,
@@ -1655,7 +1903,7 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "SchindlersX · SilverBits SLVR",
         "url": "https://schindlersx.io/silverbits"
       },
-      "consultadaEl": "2026-12-16"
+      "consultadaEl": "2026-12-27"
     },
     "documentoEspana": {
       "cumple": false,
@@ -1664,7 +1912,7 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "SchindlersX · SilverBits SLVR",
         "url": "https://schindlersx.io/silverbits"
       },
-      "consultadaEl": "2026-12-16"
+      "consultadaEl": "2026-12-27"
     },
     "minimoCorto": "1 onza de plata",
     "salidaCorta": "Venta o canje por lingote",
@@ -1712,7 +1960,7 @@ export const TRANSPARENCIA_POR_SLUG = {
     ]
   },
   "securitize-buidl": {
-    "verificadaEl": "2026-12-16",
+    "verificadaEl": "2026-12-27",
     "anadidaEl": "2026-12-12",
     "supervisada": {
       "cumple": false,
@@ -1721,7 +1969,7 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "Securitize · BUIDL (aviso legal)",
         "url": "https://securitize.io/blackrock/buidl"
       },
-      "consultadaEl": "2026-12-16"
+      "consultadaEl": "2026-12-27"
     },
     "documentoEspana": {
       "cumple": false,
@@ -1730,7 +1978,7 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "Securitize · BUIDL",
         "url": "https://securitize.io/blackrock/buidl"
       },
-      "consultadaEl": "2026-12-16"
+      "consultadaEl": "2026-12-27"
     },
     "minimoCorto": "Sin mínimo publicado",
     "salidaCorta": "Sin publicar",
@@ -1745,7 +1993,7 @@ export const TRANSPARENCIA_POR_SLUG = {
     ]
   },
   "securitize-hinc": {
-    "verificadaEl": "2026-12-17",
+    "verificadaEl": "2026-12-27",
     "anadidaEl": "2026-11-26",
     "supervisada": {
       "cumple": false,
@@ -1754,7 +2002,7 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "Securitize · HINC",
         "url": "https://securitize.io/hinc"
       },
-      "consultadaEl": "2026-12-17"
+      "consultadaEl": "2026-12-27"
     },
     "documentoEspana": {
       "cumple": false,
@@ -1763,7 +2011,7 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "Securitize · HINC",
         "url": "https://securitize.io/hinc"
       },
-      "consultadaEl": "2026-12-17"
+      "consultadaEl": "2026-12-27"
     },
     "minimoCorto": "100.000 USD",
     "salidaCorta": "Reembolso diario",
@@ -1778,7 +2026,7 @@ export const TRANSPARENCIA_POR_SLUG = {
     ]
   },
   "securitize-hlscope": {
-    "verificadaEl": "2026-12-17",
+    "verificadaEl": "2026-12-27",
     "anadidaEl": "2026-12-17",
     "supervisada": {
       "cumple": false,
@@ -1787,7 +2035,7 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "Securitize · HLSCOPE",
         "url": "https://securitize.io/primary-market/hl-scope"
       },
-      "consultadaEl": "2026-12-17"
+      "consultadaEl": "2026-12-27"
     },
     "documentoEspana": {
       "cumple": false,
@@ -1796,7 +2044,7 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "Securitize · HLSCOPE",
         "url": "https://securitize.io/primary-market/hl-scope"
       },
-      "consultadaEl": "2026-12-17"
+      "consultadaEl": "2026-12-27"
     },
     "minimoCorto": "10.000 USD",
     "salidaCorta": "Reembolso mensual",
@@ -1811,7 +2059,7 @@ export const TRANSPARENCIA_POR_SLUG = {
     ]
   },
   "securitize-stac": {
-    "verificadaEl": "2026-12-17",
+    "verificadaEl": "2026-12-27",
     "anadidaEl": "2026-12-17",
     "supervisada": {
       "cumple": false,
@@ -1820,7 +2068,7 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "Securitize · STAC",
         "url": "https://securitize.io/primary-market/Securitize-BNY-CLO-Fund"
       },
-      "consultadaEl": "2026-12-17"
+      "consultadaEl": "2026-12-27"
     },
     "documentoEspana": {
       "cumple": false,
@@ -1829,7 +2077,7 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "Securitize · STAC",
         "url": "https://securitize.io/primary-market/Securitize-BNY-CLO-Fund"
       },
-      "consultadaEl": "2026-12-17"
+      "consultadaEl": "2026-12-27"
     },
     "minimoCorto": "100.000 USD",
     "salidaCorta": "Reembolso diario",
@@ -1876,8 +2124,74 @@ export const TRANSPARENCIA_POR_SLUG = {
       }
     ]
   },
+  "spiko-cash-carry-eur": {
+    "verificadaEl": "2026-12-27",
+    "anadidaEl": "2026-12-27",
+    "supervisada": {
+      "cumple": false,
+      "motivo": "La gestora está autorizada por la AMF, pero el fondo solo está registrado, no autorizado, y no se comercializa en España.",
+      "fuente": {
+        "titulo": "Spiko · folleto del Cash and Carry Fund",
+        "url": "https://cdn.spiko.finance/legal_docs/EN/Prospectus_SPKCC_EN.pdf"
+      },
+      "consultadaEl": "2026-12-27"
+    },
+    "documentoEspana": {
+      "cumple": false,
+      "motivo": "Tiene folleto y KID, pero solo se comercializa en Francia.",
+      "fuente": {
+        "titulo": "Spiko · documento de datos fundamentales",
+        "url": "https://cdn.spiko.finance/legal_docs/EN/KID_eurSPKCC_EN.pdf"
+      },
+      "consultadaEl": "2026-12-27"
+    },
+    "minimoCorto": "100.000 €",
+    "salidaCorta": "En 2 días hábiles",
+    "puntos": [
+      {
+        "texto": "Riesgo 2 de 7 según Spiko",
+        "fuente": {
+          "titulo": "Spiko · Cash & Carry",
+          "url": "https://www.spiko.io/es/spiko-cash-carry"
+        }
+      }
+    ]
+  },
+  "spiko-cash-carry-usd": {
+    "verificadaEl": "2026-12-27",
+    "anadidaEl": "2026-12-27",
+    "supervisada": {
+      "cumple": false,
+      "motivo": "La gestora está autorizada por la AMF, pero el fondo solo está registrado, no autorizado, y no se comercializa en España.",
+      "fuente": {
+        "titulo": "Spiko · folleto del Cash and Carry Fund",
+        "url": "https://cdn.spiko.finance/legal_docs/EN/Prospectus_SPKCC_EN.pdf"
+      },
+      "consultadaEl": "2026-12-27"
+    },
+    "documentoEspana": {
+      "cumple": false,
+      "motivo": "Tiene folleto y KID, pero solo se comercializa en Francia.",
+      "fuente": {
+        "titulo": "Spiko · documento de datos fundamentales",
+        "url": "https://cdn.spiko.finance/legal_docs/EN/KID_SPKCC_EN.pdf"
+      },
+      "consultadaEl": "2026-12-27"
+    },
+    "minimoCorto": "120.000 USD",
+    "salidaCorta": "En 2 días hábiles",
+    "puntos": [
+      {
+        "texto": "Riesgo 2 de 7 según Spiko",
+        "fuente": {
+          "titulo": "Spiko · Cash & Carry",
+          "url": "https://www.spiko.io/es/spiko-cash-carry"
+        }
+      }
+    ]
+  },
   "spiko-letras-del-tesoro-dolar": {
-    "verificadaEl": "2026-12-19",
+    "verificadaEl": "2026-12-27",
     "anadidaEl": "2026-11-02",
     "supervisada": {
       "cumple": true,
@@ -1886,7 +2200,7 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "CNMV · Spiko Finance SASU, ESI del EEE en libre prestación n.º 5325",
         "url": "https://www.cnmv.es/portal/consultas/esi/esisextranjeraslp?tipo=CLP&numero=5325&lang=es"
       },
-      "consultadaEl": "2026-12-19"
+      "consultadaEl": "2026-12-27"
     },
     "documentoEspana": {
       "cumple": true,
@@ -1895,7 +2209,7 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "Spiko US T-Bills Money Market Fund · Documento de datos fundamentales en español (01/09/2026)",
         "url": "https://cdn.spiko.finance/legal_docs/ES/KID_USTBL_ES.pdf"
       },
-      "consultadaEl": "2026-12-19"
+      "consultadaEl": "2026-12-27"
     },
     "minimoCorto": "1 USD",
     "salidaCorta": "Reembolso diario",
@@ -1917,7 +2231,7 @@ export const TRANSPARENCIA_POR_SLUG = {
     ]
   },
   "spiko-letras-del-tesoro-euro": {
-    "verificadaEl": "2026-12-20",
+    "verificadaEl": "2026-12-27",
     "anadidaEl": "2026-09-30",
     "supervisada": {
       "cumple": true,
@@ -1926,7 +2240,7 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "CNMV · Spiko Finance SASU, ESI del EEE en libre prestación n.º 5325",
         "url": "https://www.cnmv.es/portal/consultas/esi/esisextranjeraslp?tipo=CLP&numero=5325&lang=es"
       },
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-27"
     },
     "documentoEspana": {
       "cumple": true,
@@ -1935,7 +2249,7 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "Spiko EU T-Bills Money Market Fund · Documento de datos fundamentales en español (01/09/2026)",
         "url": "https://cdn.spiko.finance/legal_docs/ES/KID_EUTBL_ES.pdf"
       },
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-27"
     },
     "minimoCorto": "1 €",
     "salidaCorta": "Reembolso diario",
@@ -1957,7 +2271,7 @@ export const TRANSPARENCIA_POR_SLUG = {
     ]
   },
   "spiko-letras-del-tesoro-libra": {
-    "verificadaEl": "2026-12-19",
+    "verificadaEl": "2026-12-27",
     "anadidaEl": "2026-12-01",
     "supervisada": {
       "cumple": true,
@@ -1966,7 +2280,7 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "CNMV · Spiko Finance SASU, ESI del EEE en libre prestación n.º 5325",
         "url": "https://www.cnmv.es/portal/consultas/esi/esisextranjeraslp?tipo=CLP&numero=5325&lang=es"
       },
-      "consultadaEl": "2026-12-19"
+      "consultadaEl": "2026-12-27"
     },
     "documentoEspana": {
       "cumple": false,
@@ -1975,7 +2289,7 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "Spiko UK T-Bills Money Market Fund · Documento de datos fundamentales en español (01/09/2026)",
         "url": "https://cdn.spiko.finance/legal_docs/ES/KID_UKTBL_ES.pdf"
       },
-      "consultadaEl": "2026-12-19"
+      "consultadaEl": "2026-12-27"
     },
     "minimoCorto": "1 GBP",
     "salidaCorta": "Reembolso diario",
@@ -1997,7 +2311,7 @@ export const TRANSPARENCIA_POR_SLUG = {
     ]
   },
   "spiko-smart-cash-dolar": {
-    "verificadaEl": "2026-12-19",
+    "verificadaEl": "2026-12-27",
     "anadidaEl": "2026-12-09",
     "supervisada": {
       "cumple": true,
@@ -2006,7 +2320,7 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "CNMV · Spiko Finance SASU, ESI del EEE en libre prestación n.º 5325",
         "url": "https://www.cnmv.es/portal/consultas/esi/esisextranjeraslp?tipo=CLP&numero=5325&lang=es"
       },
-      "consultadaEl": "2026-12-19"
+      "consultadaEl": "2026-12-27"
     },
     "documentoEspana": {
       "cumple": false,
@@ -2015,7 +2329,7 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "CNMV · Spiko SICAV, IIC extranjera n.º 2380 (no muestra sus fondos ni sus clases)",
         "url": "https://www.cnmv.es/portal/consultas/iic/iicextranjera?nif=N0401205J&lang=es"
       },
-      "consultadaEl": "2026-12-19"
+      "consultadaEl": "2026-12-27"
     },
     "minimoCorto": "1 USD",
     "salidaCorta": "Reembolso diario, con límites",
@@ -2030,7 +2344,7 @@ export const TRANSPARENCIA_POR_SLUG = {
     ]
   },
   "spiko-smart-cash-euro": {
-    "verificadaEl": "2026-12-19",
+    "verificadaEl": "2026-12-27",
     "anadidaEl": "2026-11-03",
     "supervisada": {
       "cumple": true,
@@ -2039,7 +2353,7 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "CNMV · Spiko Finance SASU, ESI del EEE en libre prestación n.º 5325",
         "url": "https://www.cnmv.es/portal/consultas/esi/esisextranjeraslp?tipo=CLP&numero=5325&lang=es"
       },
-      "consultadaEl": "2026-12-19"
+      "consultadaEl": "2026-12-27"
     },
     "documentoEspana": {
       "cumple": false,
@@ -2048,7 +2362,7 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "CNMV · Spiko SICAV, IIC extranjera n.º 2380 (no muestra sus fondos uno a uno)",
         "url": "https://www.cnmv.es/portal/consultas/iic/iicextranjera?nif=N0401205J&lang=es"
       },
-      "consultadaEl": "2026-12-19"
+      "consultadaEl": "2026-12-27"
     },
     "minimoCorto": "1 €",
     "salidaCorta": "Reembolso diario, con límites",
@@ -2063,7 +2377,7 @@ export const TRANSPARENCIA_POR_SLUG = {
     ]
   },
   "spiko-smart-cash-franco-suizo": {
-    "verificadaEl": "2026-12-19",
+    "verificadaEl": "2026-12-27",
     "anadidaEl": "2026-12-09",
     "supervisada": {
       "cumple": true,
@@ -2072,7 +2386,7 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "CNMV · Spiko Finance SASU, ESI del EEE en libre prestación n.º 5325",
         "url": "https://www.cnmv.es/portal/consultas/esi/esisextranjeraslp?tipo=CLP&numero=5325&lang=es"
       },
-      "consultadaEl": "2026-12-19"
+      "consultadaEl": "2026-12-27"
     },
     "documentoEspana": {
       "cumple": false,
@@ -2081,7 +2395,7 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "CNMV · Spiko SICAV, IIC extranjera n.º 2380 (no muestra sus fondos ni sus clases)",
         "url": "https://www.cnmv.es/portal/consultas/iic/iicextranjera?nif=N0401205J&lang=es"
       },
-      "consultadaEl": "2026-12-19"
+      "consultadaEl": "2026-12-27"
     },
     "minimoCorto": "1 CHF",
     "salidaCorta": "Reembolso diario, con límites",
@@ -2096,7 +2410,7 @@ export const TRANSPARENCIA_POR_SLUG = {
     ]
   },
   "spiko-smart-cash-libra": {
-    "verificadaEl": "2026-12-19",
+    "verificadaEl": "2026-12-27",
     "anadidaEl": "2026-12-09",
     "supervisada": {
       "cumple": true,
@@ -2105,7 +2419,7 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "CNMV · Spiko Finance SASU, ESI del EEE en libre prestación n.º 5325",
         "url": "https://www.cnmv.es/portal/consultas/esi/esisextranjeraslp?tipo=CLP&numero=5325&lang=es"
       },
-      "consultadaEl": "2026-12-19"
+      "consultadaEl": "2026-12-27"
     },
     "documentoEspana": {
       "cumple": false,
@@ -2114,7 +2428,7 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "CNMV · Spiko SICAV, IIC extranjera n.º 2380 (no muestra sus fondos ni sus clases)",
         "url": "https://www.cnmv.es/portal/consultas/iic/iicextranjera?nif=N0401205J&lang=es"
       },
-      "consultadaEl": "2026-12-19"
+      "consultadaEl": "2026-12-27"
     },
     "minimoCorto": "1 GBP",
     "salidaCorta": "Reembolso diario, con límites",
@@ -2124,6 +2438,39 @@ export const TRANSPARENCIA_POR_SLUG = {
         "fuente": {
           "titulo": "CNMV · Spiko Finance SASU, ESI del EEE en libre prestación n.º 5325",
           "url": "https://www.cnmv.es/portal/consultas/esi/esisextranjeraslp?tipo=CLP&numero=5325&lang=es"
+        }
+      }
+    ]
+  },
+  "stake-us-healthcare-assets-stk-gfh-hcf5": {
+    "verificadaEl": "2026-12-27",
+    "anadidaEl": "2026-12-27",
+    "supervisada": {
+      "cumple": false,
+      "motivo": "La emite una sociedad con licencia de VARA (Dubái); no consta autorización de un supervisor de la UE ni inscripción en la CNMV.",
+      "fuente": {
+        "titulo": "VARA · registro de Stake RWA FZE",
+        "url": "https://www.vara.ae/en/licenses-and-register/public-register/stake-rwa-fze/"
+      },
+      "consultadaEl": "2026-12-27"
+    },
+    "documentoEspana": {
+      "cumple": false,
+      "motivo": "Hay folleto en inglés para Dubái; no hay KID europeo ni documento en castellano.",
+      "fuente": {
+        "titulo": "Stake · folleto del 24/12/2026",
+        "url": "https://cdn.getstake.com/whitepapers/us-healthcare-assets/whitepaper_en.pdf"
+      },
+      "consultadaEl": "2026-12-27"
+    },
+    "minimoCorto": "500 USD",
+    "salidaCorta": "Hacia 2030, sin salida anticipada",
+    "puntos": [
+      {
+        "texto": "Emisor con licencia de VARA (Dubái)",
+        "fuente": {
+          "titulo": "VARA · registro de Stake RWA FZE",
+          "url": "https://www.vara.ae/en/licenses-and-register/public-register/stake-rwa-fze/"
         }
       }
     ]
@@ -2162,7 +2509,7 @@ export const TRANSPARENCIA_POR_SLUG = {
     ]
   },
   "superstate-invesco-iroxx": {
-    "verificadaEl": "2026-12-17",
+    "verificadaEl": "2026-12-27",
     "anadidaEl": "2026-11-28",
     "supervisada": {
       "cumple": false,
@@ -2171,7 +2518,7 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "Superstate · IROXX",
         "url": "https://superstate.com/assets/iroxx"
       },
-      "consultadaEl": "2026-12-17"
+      "consultadaEl": "2026-12-27"
     },
     "documentoEspana": {
       "cumple": false,
@@ -2180,7 +2527,7 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "Superstate · IROXX",
         "url": "https://superstate.com/assets/iroxx"
       },
-      "consultadaEl": "2026-12-17"
+      "consultadaEl": "2026-12-27"
     },
     "minimoCorto": "1.000.000 USD",
     "salidaCorta": "Reembolso el mismo día",
@@ -2228,7 +2575,7 @@ export const TRANSPARENCIA_POR_SLUG = {
     ]
   },
   "tohkn-iber1": {
-    "verificadaEl": "2026-12-16",
+    "verificadaEl": "2026-12-27",
     "anadidaEl": "2026-11-26",
     "supervisada": {
       "cumple": false,
@@ -2237,7 +2584,7 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "TOHKN · Emisiones de activos digitales (MIO3, PSAD-0016, CNAD)",
         "url": "https://www.tohkn.com/en/issuances"
       },
-      "consultadaEl": "2026-12-16"
+      "consultadaEl": "2026-12-27"
     },
     "documentoEspana": {
       "cumple": false,
@@ -2246,10 +2593,10 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "TOHKN · Emisiones de activos digitales",
         "url": "https://www.tohkn.com/en/issuances"
       },
-      "consultadaEl": "2026-12-16"
+      "consultadaEl": "2026-12-27"
     },
     "minimoCorto": "100 USD",
-    "salidaCorta": "Al vencimiento (24 meses)",
+    "salidaCorta": "A los 24 meses, o tras 6 con preaviso",
     "puntos": [
       {
         "texto": "Interés fijo y pago mensual",
@@ -2260,41 +2607,8 @@ export const TRANSPARENCIA_POR_SLUG = {
       }
     ]
   },
-  "tohkn-mmlti1": {
-    "verificadaEl": "2026-12-16",
-    "anadidaEl": "2026-11-26",
-    "supervisada": {
-      "cumple": false,
-      "motivo": "La vende MIO3 (TOHKN), autorizada en El Salvador según su web, no por un supervisor de la UE ni inscrita en la CNMV.",
-      "fuente": {
-        "titulo": "TOHKN · Emisiones de activos digitales (MIO3, PSAD-0016, CNAD)",
-        "url": "https://www.tohkn.com/en/issuances"
-      },
-      "consultadaEl": "2026-12-16"
-    },
-    "documentoEspana": {
-      "cumple": false,
-      "motivo": "La documentación de MMLTI1 es salvadoreña (DIR y aviso de oferta pública ante la CNAD); no hay folleto ni KID europeos.",
-      "fuente": {
-        "titulo": "TOHKN · Emisiones de activos digitales",
-        "url": "https://www.tohkn.com/en/issuances"
-      },
-      "consultadaEl": "2026-12-16"
-    },
-    "minimoCorto": "100 USD",
-    "salidaCorta": "Al vencimiento (24 meses)",
-    "puntos": [
-      {
-        "texto": "Interés fijo y pago mensual",
-        "fuente": {
-          "titulo": "TOHKN · MMLTI1",
-          "url": "https://www.tohkn.com/en/issuances/mmlti1"
-        }
-      }
-    ]
-  },
   "tohkn-rncrrev": {
-    "verificadaEl": "2026-12-16",
+    "verificadaEl": "2026-12-27",
     "anadidaEl": "2026-11-26",
     "supervisada": {
       "cumple": false,
@@ -2303,7 +2617,7 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "TOHKN · Emisiones de activos digitales (MIO3, PSAD-0016, CNAD)",
         "url": "https://www.tohkn.com/en/issuances"
       },
-      "consultadaEl": "2026-12-16"
+      "consultadaEl": "2026-12-27"
     },
     "documentoEspana": {
       "cumple": false,
@@ -2312,14 +2626,80 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "TOHKN · Emisiones de activos digitales",
         "url": "https://www.tohkn.com/en/issuances"
       },
-      "consultadaEl": "2026-12-16"
+      "consultadaEl": "2026-12-27"
     },
     "minimoCorto": "100 USD",
     "salidaCorta": "Venta de las viviendas",
     "puntos": []
   },
+  "tohkn-sezaa-senderos-zacatecoluca": {
+    "verificadaEl": "2026-12-27",
+    "anadidaEl": "2026-12-27",
+    "supervisada": {
+      "cumple": false,
+      "motivo": "Registrada en la CNAD de El Salvador; no consta autorización de un supervisor de la UE ni inscripción en la CNMV.",
+      "fuente": {
+        "titulo": "TOHKN · ficha de Los Senderos",
+        "url": "https://www.tohkn.com/es/issuances/SEZA"
+      },
+      "consultadaEl": "2026-12-27"
+    },
+    "documentoEspana": {
+      "cumple": false,
+      "motivo": "Hay documento en castellano para El Salvador, pero no un folleto ni un KID europeos.",
+      "fuente": {
+        "titulo": "Los Senderos · documento de información relevante",
+        "url": "https://www.tohkn.com/assets/documents/issuances/los-senderos-zacatecoluca/dir-es-los-senderos-zacatecoluca.pdf"
+      },
+      "consultadaEl": "2026-12-27"
+    },
+    "minimoCorto": "1.000 USD",
+    "salidaCorta": "Al vender las viviendas",
+    "puntos": [
+      {
+        "texto": "Registro CNAD AD-00270",
+        "fuente": {
+          "titulo": "TOHKN · ficha de Los Senderos",
+          "url": "https://www.tohkn.com/es/issuances/SEZA"
+        }
+      }
+    ]
+  },
+  "tohkn-sezab-senderos-zacatecoluca": {
+    "verificadaEl": "2026-12-27",
+    "anadidaEl": "2026-12-27",
+    "supervisada": {
+      "cumple": false,
+      "motivo": "Registrada en la CNAD de El Salvador; no consta autorización de un supervisor de la UE ni inscripción en la CNMV.",
+      "fuente": {
+        "titulo": "TOHKN · ficha de Los Senderos",
+        "url": "https://www.tohkn.com/es/issuances/SEZA"
+      },
+      "consultadaEl": "2026-12-27"
+    },
+    "documentoEspana": {
+      "cumple": false,
+      "motivo": "Hay documento en castellano para El Salvador, pero no un folleto ni un KID europeos.",
+      "fuente": {
+        "titulo": "Los Senderos · documento de información relevante",
+        "url": "https://www.tohkn.com/assets/documents/issuances/los-senderos-zacatecoluca/dir-es-los-senderos-zacatecoluca.pdf"
+      },
+      "consultadaEl": "2026-12-27"
+    },
+    "minimoCorto": "1.000 USD",
+    "salidaCorta": "Al vender las viviendas",
+    "puntos": [
+      {
+        "texto": "Registro CNAD AD-00271",
+        "fuente": {
+          "titulo": "TOHKN · ficha de Los Senderos",
+          "url": "https://www.tohkn.com/es/issuances/SEZA"
+        }
+      }
+    ]
+  },
   "tohkn-us-public-markets": {
-    "verificadaEl": "2026-12-17",
+    "verificadaEl": "2026-12-27",
     "anadidaEl": "2026-12-17",
     "supervisada": {
       "cumple": false,
@@ -2328,7 +2708,7 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "TOHKN · Emisiones de activos digitales (MIO3, PSAD-0016, CNAD)",
         "url": "https://www.tohkn.com/en/issuances"
       },
-      "consultadaEl": "2026-12-17"
+      "consultadaEl": "2026-12-27"
     },
     "documentoEspana": {
       "cumple": false,
@@ -2337,7 +2717,7 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "TOHKN US Public Markets · términos del programa",
         "url": "https://www.tohkn.com/assets/documents/issuances/us-public-markets/terms-es-us-public-markets.pdf"
       },
-      "consultadaEl": "2026-12-17"
+      "consultadaEl": "2026-12-27"
     },
     "minimoCorto": "10 USD por orden",
     "salidaCorta": "Orden de venta en la app",
@@ -2352,7 +2732,7 @@ export const TRANSPARENCIA_POR_SLUG = {
     ]
   },
   "tokinvest-franklin-onchain-usd-sgbenji": {
-    "verificadaEl": "2026-12-16",
+    "verificadaEl": "2026-12-27",
     "anadidaEl": "2026-12-16",
     "supervisada": {
       "cumple": false,
@@ -2361,7 +2741,7 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "Tokinvest · Franklin Templeton",
         "url": "https://tokinvest.capital/case-studies/franklin-templeton"
       },
-      "consultadaEl": "2026-12-16"
+      "consultadaEl": "2026-12-27"
     },
     "documentoEspana": {
       "cumple": false,
@@ -2370,7 +2750,7 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "Tokinvest · Franklin Templeton",
         "url": "https://tokinvest.capital/case-studies/franklin-templeton"
       },
-      "consultadaEl": "2026-12-16"
+      "consultadaEl": "2026-12-27"
     },
     "minimoCorto": "100.000 USD",
     "salidaCorta": "Reembolso cada día hábil",
@@ -2385,7 +2765,7 @@ export const TRANSPARENCIA_POR_SLUG = {
     ]
   },
   "tokinvest-great-hampton-street": {
-    "verificadaEl": "2026-12-16",
+    "verificadaEl": "2026-12-27",
     "anadidaEl": "2026-11-27",
     "supervisada": {
       "cumple": false,
@@ -2394,7 +2774,7 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "Tokinvest · ficha del producto",
         "url": "https://tokinvest.capital/case-studies/great-hampton-street-works"
       },
-      "consultadaEl": "2026-12-16"
+      "consultadaEl": "2026-12-27"
     },
     "documentoEspana": {
       "cumple": false,
@@ -2403,7 +2783,7 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "Tokinvest · ficha del producto",
         "url": "https://tokinvest.capital/case-studies/great-hampton-street-works"
       },
-      "consultadaEl": "2026-12-16"
+      "consultadaEl": "2026-12-27"
     },
     "minimoCorto": "100.000 AED",
     "salidaCorta": "Venta del edificio (10 años)",
@@ -2418,7 +2798,7 @@ export const TRANSPARENCIA_POR_SLUG = {
     ]
   },
   "tokinvest-lingote-plata-record": {
-    "verificadaEl": "2026-12-16",
+    "verificadaEl": "2026-12-27",
     "anadidaEl": "2026-11-27",
     "supervisada": {
       "cumple": false,
@@ -2427,7 +2807,7 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "Tokinvest · ficha del producto",
         "url": "https://tokinvest.capital/case-studies/worlds-largest-silver-bar"
       },
-      "consultadaEl": "2026-12-16"
+      "consultadaEl": "2026-12-27"
     },
     "documentoEspana": {
       "cumple": false,
@@ -2436,7 +2816,7 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "Tokinvest · ficha del producto",
         "url": "https://tokinvest.capital/case-studies/worlds-largest-silver-bar"
       },
-      "consultadaEl": "2026-12-16"
+      "consultadaEl": "2026-12-27"
     },
     "minimoCorto": "1 kg de plata",
     "salidaCorta": "Venta del lingote (10 años)",
@@ -2451,7 +2831,7 @@ export const TRANSPARENCIA_POR_SLUG = {
     ]
   },
   "tokinvest-lynxcap-bono": {
-    "verificadaEl": "2026-12-16",
+    "verificadaEl": "2026-12-27",
     "anadidaEl": "2026-11-28",
     "supervisada": {
       "cumple": false,
@@ -2460,7 +2840,7 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "Tokinvest · LynxCap",
         "url": "https://tokinvest.capital/case-studies/lynxcap"
       },
-      "consultadaEl": "2026-12-16"
+      "consultadaEl": "2026-12-27"
     },
     "documentoEspana": {
       "cumple": false,
@@ -2469,7 +2849,7 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "Tokinvest · LynxCap",
         "url": "https://tokinvest.capital/case-studies/lynxcap"
       },
-      "consultadaEl": "2026-12-16"
+      "consultadaEl": "2026-12-27"
     },
     "minimoCorto": "10.000 €",
     "salidaCorta": "Al vencimiento (2030)",

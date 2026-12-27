@@ -143,7 +143,8 @@ for(const [nombre,contenido] of salidas){
       assert(titulos[0][1].includes('translate="no"'));
     }
     const titulo=contenido.match(/<title>(.*?)<\/title>/s)[1];
-    assert(titulo.length<=65,nombre+' título');
+    // Se cuenta lo que se lee en la pestaña: «&amp;» es una letra, no cinco (27/12/2026, Spiko Cash & Carry).
+    assert(titulo.replace(/&(?:amp|quot|lt|gt|#39);/g,'&').length<=65,nombre+' título');
     assert(contenido.match(/name="description" content="([^"]*)"/)[1].length<=200,nombre+' descripción escapada');
     assert(!/<style\b|\sstyle\s*=|\son\w+\s*=/i.test(contenido));
     for(const match of contenido.matchAll(/<script\b([^>]*)>([\s\S]*?)<\/script>/g)){

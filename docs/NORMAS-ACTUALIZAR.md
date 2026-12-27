@@ -86,6 +86,8 @@ Las palabras exactas de cada orden están en `CLAUDE.md`.
   ayer.
 - Tras publicar, se mira que el punto de hoy tenga sentido. El 14/12, CoinGecko dio una lectura incompleta que pintaba
   una caída falsa; `foto-diaria.mjs` ya la rechaza.
+- **Se mira también la cifra del total, no solo el gráfico** (27/12): CoinGecko dejó a cero el crédito privado y la portada marcaba 23.240 millones
+  en vez de 53.000. `/api/tokenizacion` ya rechaza esa lectura y enseña la última completa, con su fecha.
 - «Foto diaria» puede acabar en verde sin rehacer la serie de **/mercado/** («se acabó el tiempo para la serie diaria. Se
   conserva la anterior», 20/12). Se mira su registro; si pasa, se relanza y se vuelve a publicar la web.
 

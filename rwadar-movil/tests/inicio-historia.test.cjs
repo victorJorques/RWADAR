@@ -88,7 +88,8 @@ test('las cifras del catálogo no se escriben a mano y faltan si no hay catálog
   const src = fs.readFileSync(path.join(RAIZ, '..', 'rwadar-site', 'assets', 'catalogo-publico-20261022.js'), 'utf8');
   const { P, FUERA, EMI } = new Function(`${src};return {P,FUERA,EMI};`)();
   const lote = EMI[0].verificado_lote_el;
-  const ahora = new Date(`${lote}T12:00:00Z`);
+  // El día de la oferta releída más reciente, si es posterior al del radar (27/12/2026).
+  const ahora = new Date(`${[lote, ...EMI.map(o => o.verificadaEl)].map(f => String(f || '').slice(0, 10)).sort().at(-1)}T12:00:00Z`);
   const vivo = cifras.cifrasInicio({ ofertas: EMI, plataformas: P, descartadas: FUERA,
     fechaCatalogo: { fecha: lote, vigenciaDias: EMI[0].vigencia_lote_dias, caducado: false }, ahora });
   assert.equal(vivo.vigente, true);

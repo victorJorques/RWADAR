@@ -211,7 +211,9 @@ test('con onGuardar la tarjeta suma la estrella de guardar, aparte del botón qu
 test('las ofertas reales publicadas: la tarjeta lleva solo Mínimo y España, de la misma función que la ficha, que lo conserva todo', async () => {
   assert.ok(DOC_ACTUAL, `sin lectura en línea de la revisión ${REVISION_WEB}`);
   // El día del lote (01/12/2026: la primera oferta leída puede ser de antes del lote; «ahora» no puede ir antes del lote).
-  const revisadas = JSON.parse(fs.readFileSync(path.join(DOC_ACTUAL, 'ofertas-v2.json'), 'utf8'))[0].verificado_lote_el.slice(0, 10);
+  // Si solo se releen ofertas (27/12/2026: radar del 24/12, ofertas del 27/12), el día es el de la oferta más reciente.
+  const leidas = JSON.parse(fs.readFileSync(path.join(DOC_ACTUAL, 'ofertas-v2.json'), 'utf8'));
+  const revisadas = [leidas[0].verificado_lote_el, ...leidas.map(o => o.verificada_el)].map(f => String(f || '').slice(0, 10)).sort().at(-1);
   const dia = n => new Date(Date.parse(revisadas + 'T12:00:00Z') + n * 86400000);
   const ahora = dia(2);
   const revisadasES = revisadas.split('-').reverse().join('/');
