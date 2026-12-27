@@ -1,0 +1,28 @@
+{
+ "fecha": "2026-12-27",
+ "nota": "Barrido de la tarde: 57 fuentes, tres piezas fechadas hoy.",
+ "entra": [
+  "oro-token-xaut-paxg-navidad-2026-12-27",
+  "kraken-xstocks-chips-nvidia-amd-diciembre-2026-12-27",
+  "robinhood-chain-usar-prima-domingo-2026-12-27"
+ ],
+ "sale": [
+  "cnmv-circular-3-2026-infraestructuras-dlt",
+  "brasil-5614-activos-tokenizados-2026-12-20",
+  "econ-parlamento-europeo-umbral-dlt-300000-millones"
+ ],
+ "fuera": [
+  {
+   "tema": "OCC y el colchón de 12 meses de las monedas estables",
+   "motivo": "un medio la trae hoy, pero el boletín de la OCC es del 22/12/2026"
+  },
+  {
+   "tema": "Citadel contra el fin de la regla 611",
+   "motivo": "The Defiant responde 403; no se elude"
+  },
+  {
+   "tema": "JPYSC en Ethereum",
+   "motivo": "ya publicada esta mañana con el comunicado de SBI"
+  }
+ ]
+}
