@@ -6,6 +6,25 @@ herramienta sabe dónde está todo sin tener que adivinarlo.
 
 ---
 
+## 27 de diciembre de 2026 (144) · Claude · Ciclo del 27/12: 13 ofertas, 15 noticias y el total del mercado
+
+- **Catálogo:** entrega `2026-12-27` (revisión `5fd96d24…`, sobre `fed7eaee…`), PR #500. Entran 13 ofertas (Stake Healthcare, Spiko Cash & Carry en
+  dólares y en euros, Los Senderos A y B, LUNKER1I, Hencorp Opportunity; en camino, el suelo de Osaka de ALTERNA y Virgo xPO; en reventa, cuatro de
+  Lofty). Sale MMLTI1: su página dice «Placement status Closed». 46 fichas releídas. Quedan 94 ofertas (60/29/5) y 188 plataformas. **El radar no
+  cambia:** el documento no traía ninguna plataforma con fuente suficiente. Sin migración nueva.
+- **Vigencia:** el comparador, la calculadora y las páginas prepintadas enseñaban cifras de fichas vencidas. Ahora hay una sola regla en
+  `ficha-editorial` (`condicionesVigentes`, `sinCifrasEnLaBase`, `paraComparar`), con el día de España: lo vencido, o lo que la base da sin cifras, sale
+  como «por volver a comprobar». Los dos archivos (app y web) tienen que seguir iguales. El título de la ficha vencida no cambia.
+- **Mercado:** el 26 y el 27/12 CoinGecko deja a cero `tokenized-private-credit`, y el total en directo enseñaba 23.240 millones en vez de unos 53.000. La
+  foto diaria ya lo rechazaba; `/api/tokenizacion` no. Ahora usa la misma regla (`lecturaIncompleta`, `tokenizacion-servidor.mjs`) y enseña la última
+  foto completa (25/12) con su fecha. El gráfico por horas viene de otra lectura y sí llega a hoy. Cuando CoinGecko lo arregle, vuelve solo.
+- **Noticias:** 15 nuevas en `hoy` (5 fechadas el 27/12) y 7 escenas nuevas. Una escena nueva se apunta en tres sitios: `fotos.json`, `FOTOS_IA`
+  (app y web) y la tabla de `GUIA-TITULARES.md`.
+- **Escáner de secretos:** un texto entre comillas que acaba en `-token` o `-api` seguido de otro texto entre comillas salta como clave. No se toca el
+  escáner: se cambia el orden de la lista. En local, la versión tiene que ser la de la CI (8.30.1): la 8.21.2 no lo veía.
+- **Vencidas sin cifras (su web da 403):** Liqi, mTBILL, DBS y HashKey JX. **Vencen el 31/12:** EXIO USTNT, OSL Taikang (bloqueo por región) y Amundi
+  STOXX Europe 600 (502).
+
 ## 25 de diciembre de 2026 (143) · Claude · Versión 22 del prototipo, en la web y en la app
 
 - **Qué pidió Víctor:** pasó la versión 22 de su prototipo navegable y dijo «Actualiza Rwadar». No era el documento del día: no había
