@@ -11,10 +11,10 @@
     "cobros": false
   },
   "comisionVariableSobreInversion": false,
-  "nota": "Tarde del 28/12/2026: dos noticias más (la primera licencia de mercado cripto de Vietnam y el manual de la Hacienda británica sobre fondos en token) y notas del ciclo. Sin cambios en el catálogo ni en la app.",
+  "nota": "Inicio como en el vídeo de Víctor del 28/12: Reel de Instagram, logo de Hausera, filas cortas de noticias y radar, y retoques del documento V2 (foto y fecha de dos noticias, mapa del sitio). El catálogo no cambia: 100 ofertas y 188 plataformas.",
   "revisionAprobada": {
-    "commit": "1e05374cdbee3ef8b13307697aa895a716d417b5",
-    "contenidoSha256": "sha256:8c473c969edb86ce9f2998fad2ab86aeeee7175bf09d8c0f0633b3c8ea2424b3",
+    "commit": "e9e1a8365218e0a5b42f01007eca1bbf5cb3cec4",
+    "contenidoSha256": "sha256:c631bd2d283b45cc9c6d87a962ffa5e2c1edb7e924f2e055847f79f5c5602262",
     "alcanceSha256": "sha256:3b222495da245ad4c2cb649b79f0a870749fc40382b1035b37aa3a5554bb645b"
   },
   "controles": {
