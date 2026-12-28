@@ -34,11 +34,7 @@ export { enlaceCorto };
 /* ---------------------------------------------------------------------
    Inicio (23/12/2026), el de la web y el prototipo navegable de Víctor
    ---------------------------------------------------------------------
-   Desde el 25/12/2026, el orden de la versión 22 del prototipo: portada con
-   foto, lo último en tu país, categorías, briefing, tu semana, el radar por
-   anillos (RadarOfertas), las herramientas, el mercado, ofertas para ti,
-   noticias, Academy y redes. Detrás, lo que ya estaba: «Calcula tus
-   números», Aprende, colaborar y el pie legal.
+   Tras la portada van las herramientas, el radar y las redes. Las ventanas de ofertas cierran Inicio.
    Las pantallas se abren encima de Inicio, como las fichas (un Modal a
    pantalla completa; el botón atrás de Android vuelve a Inicio). El país se
    elige en la cabecera; las novedades de RWAdar están en Perfil.
@@ -82,9 +78,10 @@ export default function Inicio({
   refrescando, onActualizar, onDestino, onExplicar, fuera = [], cambios = [], renderCambio,
   plataformas = [], ofertas = [], fechaCatalogo = null, onAbrirPlataforma, onAbrirOferta, onAbrirEnlace,
   onCambiosVistos, irCalculadora = 0, onCalculadoraVista, onPantalla, cubierta = false,
-  guardadas = [], onGuardar, comparadas = [], onComparar,
+  guardadas = [], plataformasGuardadas = 0, onGuardar, comparadas = [], onComparar,
 }) {
   const idioma = useIdioma();
+  const [verSeleccion, setVerSeleccion] = useState(false);
   const t = textosInicio(idioma);
   const b = t.bloques;
   const pais = usePais();
@@ -181,57 +178,11 @@ export default function Inicio({
       </View>
       <Text style={e.gratis}><Text style={e.gratisF}>Gratuito.</Text> <Text>Hoy no cobramos nada: ni a ti ni a las plataformas por aparecer mejor.</Text></Text>
 
-      <View onLayout={(ev) => { ultimoY.current = ev.nativeEvent.layout.y; }}>
-        <LoUltimo ofertas={ofertas} plataformas={plataformas} pais={pais} vigente={cifras.vigente} titular={titular} deHoy={titulares.deHoy}
-          onNoticia={() => abrir('mercado', { noticia: titulares.primera?.id || null })} onAbrirOferta={onAbrirOferta} onPlataformas={() => onDestino('plataformas')}
-          alDia={rutina.alDia} onAlDia={rutina.alternarAlDia} />
-      </View>
-      <Categorias ofertas={ofertas} vigente={cifras.vigente} onCategoria={(cat) => onDestino('ofertas', cat)} />
-      <Briefing pasos={rutina.pasos} onPaso={paso} />
-      <Semana semana={rutina.semana} dias={rutina.dias} hoy={rutina.hoy} />
+      <Herramientas onAbrir={herramienta} />
 
       {ofertas.length ? <RadarOfertas ofertas={ofertas} fecha={cifras.vigente ? cifras.revisado : ''} sinCifras={!cifras.vigente} onAbrirOferta={onAbrirOferta} /> : null}
 
-      {/* Cambios en lo que sigues: solo si los hay. Los avisos de la cuenta
-          están en la campana de la cabecera (21/11/2026). */}
-      {cambios.length ? (
-        <View style={e.seccion} ref={refCambios} collapsable={false}>
-          <Text style={e.seccionTit}>Cambios en lo que sigues</Text>
-          {cambios.map((c) => <View key={String(c.id)}>{renderCambio(c)}</View>)}
-        </View>
-      ) : null}
-
-      <Herramientas onAbrir={herramienta} />
-
-      {/* El mercado: la cotización; el gráfico entero, en su pantalla. */}
-      <View style={e.bloque}>
-        <Text style={e.bloqueTit} accessibilityRole="header">Mercado de activos tokenizados</Text>
-        <MercadoCotizacion onAbrir={() => abrir('mercado')} onAbrirEnlace={onAbrirEnlace} />
-        <Pressable onPress={() => { tacto.abrir(); abrir('mercado'); }} style={({ pressed }) => [e.ver, pressed && pulsado('b3')]}
-          accessibilityRole="button" noTraducir accessibilityLabel={b.mercado.ver}>
-          <Text noTraducir style={e.verTxt}>{b.mercado.ver}{' →'}</Text>
-        </Pressable>
-      </View>
-
-      {cifras.vigente ? <VentanasInicio ofertas={ofertas} idioma={idioma} onAbrirOferta={onAbrirOferta} /> : null}
-      {/* Cuatro ofertas de tu país, primero lo que sí se puede contratar. */}
-      {elegidas.length ? (
-        <View style={e.bloque} testID="inicio-ofertas">
-          <Text style={e.bloqueTit} accessibilityRole="header">
-            <Text>{hayDisponibles ? 'Para ti en' : 'Ofertas para residentes en'}</Text> <Text>{pais.nombre}</Text>
-          </Text>
-          <Text style={e.bloqueSub}>{hayDisponibles ? 'Lo que sí puedes contratar desde tu país, primero.'
-            : 'Aún no hay ninguna confirmada para tu país: cada tarjeta dice su estado real.'}</Text>
-          <Pressable onPress={() => { tacto.abrir(); onDestino('ofertas'); }} style={({ pressed }) => [e.ver, pressed && pulsado('b3')]} accessibilityRole="button"
-            accessibilityLabel="Ver todas las ofertas">
-            <Text style={e.verTxt}><Text>Ver todas las ofertas</Text><Text noTraducir>{' →'}</Text></Text>
-          </Pressable>
-          {elegidas.map((o) => (
-            <TarjetaOferta key={o.slug} oferta={o} onAbrir={onAbrirOferta} guardada={guardadas.includes(o.slug)} onGuardar={onGuardar}
-              comparada={comparadas.includes(o.slug)} onComparar={onComparar} />
-          ))}
-        </View>
-      ) : null}
+      <RedesInicio onAbrirEnlace={onAbrirEnlace} />
 
       {/* Noticias: las cuatro primeras, con su foto. */}
       <View style={e.bloque}>
@@ -246,10 +197,59 @@ export default function Inicio({
           onAbrir={(noticia) => abrir('mercado', { noticia: noticia?.id || null })} />
       </View>
 
-      <BannerAcademy onAbrir={() => onDestino('academy')} />
+      {/* El mercado: la cotización; el gráfico entero, en su pantalla. */}
+      <View style={e.bloque}>
+        <Text style={e.bloqueTit} accessibilityRole="header">Mercado de activos tokenizados</Text>
+        <MercadoCotizacion onAbrir={() => abrir('mercado')} onAbrirEnlace={onAbrirEnlace} />
+        <Pressable onPress={() => { tacto.abrir(); abrir('mercado'); }} style={({ pressed }) => [e.ver, pressed && pulsado('b3')]}
+          accessibilityRole="button" noTraducir accessibilityLabel={b.mercado.ver}>
+          <Text noTraducir style={e.verTxt}>{b.mercado.ver}{' →'}</Text>
+        </Pressable>
+      </View>
 
-      {/* «Sigue el radar cada día» (23/12/2026): X y LinkedIn, tras las ofertas, como en la web (#iniRedes). */}
-      <RedesInicio onAbrirEnlace={onAbrirEnlace} />
+      <View onLayout={(ev) => { ultimoY.current = ev.nativeEvent.layout.y; }}>
+        <LoUltimo ofertas={ofertas} plataformas={plataformas} pais={pais} vigente={cifras.vigente} titular={titular} deHoy={titulares.deHoy}
+          onNoticia={() => abrir('mercado', { noticia: titulares.primera?.id || null })} onAbrirOferta={onAbrirOferta} onPlataformas={() => onDestino('plataformas')}
+          alDia={rutina.alDia} onAlDia={rutina.alternarAlDia} />
+      </View>
+
+      {/* Cuatro ofertas de tu país, primero lo que sí se puede contratar. */}
+      {elegidas.length ? (
+        <View style={e.bloque} testID="inicio-ofertas">
+          <Pressable accessibilityRole="button" accessibilityState={{expanded:verSeleccion}} onPress={() => setVerSeleccion(x => !x)} style={{minHeight:44,justifyContent:'center'}}>
+            <Text noTraducir style={e.verTxt}>{idioma === 'en' ? 'View my selection' : 'Ver mi selección'}{verSeleccion ? ' ↑' : ' ↓'}</Text>
+          </Pressable>
+          {verSeleccion ? <>
+          <Text style={e.bloqueSub}>{hayDisponibles ? 'Lo que sí puedes contratar desde tu país, primero.'
+            : 'Aún no hay ninguna confirmada para tu país: cada tarjeta dice su estado real.'}</Text>
+          <Pressable onPress={() => { tacto.abrir(); onDestino('ofertas'); }} style={({ pressed }) => [e.ver, pressed && pulsado('b3')]} accessibilityRole="button"
+            accessibilityLabel="Ver todas las ofertas">
+            <Text style={e.verTxt}><Text>Ver todas las ofertas</Text><Text noTraducir>{' →'}</Text></Text>
+          </Pressable>
+          {elegidas.map((o) => (
+            <TarjetaOferta key={o.slug} oferta={o} onAbrir={onAbrirOferta} guardada={guardadas.includes(o.slug)} onGuardar={onGuardar}
+              comparada={comparadas.includes(o.slug)} onComparar={onComparar} />
+          ))}
+          </> : null}
+        </View>
+      ) : null}
+
+      {guardadas.length + plataformasGuardadas > 0 ? <Semana semana={rutina.semana} dias={rutina.dias} hoy={rutina.hoy} /> : null}
+
+      {/* Cambios en lo que sigues: solo si los hay. Los avisos de la cuenta
+          están en la campana de la cabecera (21/11/2026). */}
+      {cambios.length ? (
+        <View style={e.seccion} ref={refCambios} collapsable={false}>
+          <Text style={e.seccionTit}>Cambios en lo que sigues</Text>
+          {cambios.map((c) => <View key={String(c.id)}>{renderCambio(c)}</View>)}
+        </View>
+      ) : null}
+
+      <Briefing pasos={rutina.pasos} onPaso={paso} />
+
+      <Categorias ofertas={ofertas} vigente={cifras.vigente} onCategoria={(cat) => onDestino('ofertas', cat)} />
+
+      <BannerAcademy onAbrir={() => onDestino('academy')} />
 
       {/* Calcula tus números: que cada cual ponga sus números. */}
       <View style={e.bloque} onLayout={(ev) => { calculadoraY.current = ev.nativeEvent.layout.y; }}>
@@ -277,6 +277,8 @@ export default function Inicio({
 
       {/* ¿Quieres colaborar con nosotros? (12/11/2026): el mismo bloque que al final de Perfil. */}
       <Colabora />
+
+      {cifras.vigente ? <VentanasInicio ofertas={ofertas} idioma={idioma} onAbrirOferta={onAbrirOferta} /> : null}
 
       {/* Pie: una línea legal y la nota completa (en «Aprende»). */}
       <View style={e.pie}>
