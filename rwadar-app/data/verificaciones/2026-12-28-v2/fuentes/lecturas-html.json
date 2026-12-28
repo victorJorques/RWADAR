@@ -1,0 +1,74 @@
+{
+ "acred-html": {
+  "url": "https://securitize.io/funds/apollo-diversified-credit",
+  "horaUtc": "2026-12-28T14:38:40Z",
+  "http": 200,
+  "archivo": "fuentes/acred-html.txt",
+  "sha256": "c0964695b23c869873d34e47c07d4e61caf958197a99230f581f8ae4bd447d8c",
+  "nota": "texto visible del HTML con curl (agente por defecto), sin sesión"
+ },
+ "arca-html": {
+  "url": "https://securitize.io/funds/arca-rcoin",
+  "horaUtc": "2026-12-28T14:38:40Z",
+  "http": 200,
+  "archivo": "fuentes/arca-html.txt",
+  "sha256": "e8be1f0a3422d2947793a62d954cbf80a73fb866c4b70bd4b8182ed7068fa295",
+  "nota": "texto visible del HTML con curl (agente por defecto), sin sesión"
+ },
+ "arkvx-html": {
+  "url": "https://securitize.io/funds/arkvx",
+  "horaUtc": "2026-12-28T14:38:40Z",
+  "http": 200,
+  "archivo": "fuentes/arkvx-html.txt",
+  "sha256": "90d5a91d9eb0c7d2fe7606bfe8e7b525e35a268c9eca31454fd96f22fabcf12f",
+  "nota": "texto visible del HTML con curl (agente por defecto), sin sesión"
+ },
+ "buidl-html": {
+  "url": "https://securitize.io/funds/blackrock-buidl",
+  "horaUtc": "2026-12-28T14:38:41Z",
+  "http": 200,
+  "archivo": "fuentes/buidl-html.txt",
+  "sha256": "f74e23b61dd2f0f99f455e9cc5ea74ad00a3eb50321c5616eb2e5653eed58c18",
+  "nota": "texto visible del HTML con curl (agente por defecto), sin sesión"
+ },
+ "hinc-html": {
+  "url": "https://securitize.io/funds/hinc",
+  "horaUtc": "2026-12-28T14:38:40Z",
+  "http": 200,
+  "archivo": "fuentes/hinc-html.txt",
+  "sha256": "271852c0dbde8fa104617a19bc481c03ed7e0b489e82615ddf8057fa911a0f37",
+  "nota": "texto visible del HTML con curl (agente por defecto), sin sesión"
+ },
+ "hlscope-html": {
+  "url": "https://securitize.io/funds/hamilton-lane-scope",
+  "horaUtc": "2026-12-28T14:38:40Z",
+  "http": 200,
+  "archivo": "fuentes/hlscope-html.txt",
+  "sha256": "18a7c69bdf9774e47c307c36c2d375b2f841dee1ed51d1fb6dae71c8152cc823",
+  "nota": "texto visible del HTML con curl (agente por defecto), sin sesión"
+ },
+ "stac-html": {
+  "url": "https://securitize.io/funds/bny-clo-fund",
+  "horaUtc": "2026-12-28T14:38:39Z",
+  "http": 200,
+  "archivo": "fuentes/stac-html.txt",
+  "sha256": "080af16179b9e30605c364854dc73c22dda6d15eb9d4ce5540360b720a337a56",
+  "nota": "texto visible del HTML con curl (agente por defecto), sin sesión"
+ },
+ "stocks-html": {
+  "url": "https://securitize.io/stocks",
+  "horaUtc": "2026-12-28T14:38:41Z",
+  "http": 200,
+  "archivo": "fuentes/stocks-html.txt",
+  "sha256": "2a8c5326b8b73af30fba899203e18e3c6e05db28ddbf4002793afa403142401b",
+  "nota": "texto visible del HTML con curl (agente por defecto), sin sesión"
+ },
+ "vbill-html": {
+  "url": "https://securitize.io/funds/vaneck-vbill",
+  "horaUtc": "2026-12-28T14:38:39Z",
+  "http": 200,
+  "archivo": "fuentes/vbill-html.txt",
+  "sha256": "ea5d3bb8313633e67e8c51fa1ea67a3cf8ddfa0f39c0f12bdef49ddb0d83a025",
+  "nota": "texto visible del HTML con curl (agente por defecto), sin sesión"
+ }
+}

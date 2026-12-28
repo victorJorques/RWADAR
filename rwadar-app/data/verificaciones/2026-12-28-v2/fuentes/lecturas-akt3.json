@@ -1,0 +1,26 @@
+{
+ "akt-invest3": {
+  "url": "https://shares.aktionariat.com/invest",
+  "horaUtc": "2026-12-28T14:37:38Z",
+  "http": 200,
+  "archivo": "fuentes/akt-invest3.txt",
+  "sha256": "af926820034b050d82cfe9a1b32ebeb6dca01831a4c40dcecfc9e93382df8d3a",
+  "nota": "texto visible con Chromium, sin sesión, tras 15 segundos"
+ },
+ "akt-vender": {
+  "url": "https://shares.aktionariat.com/trade",
+  "horaUtc": "2026-12-28T14:37:48Z",
+  "http": 200,
+  "archivo": "fuentes/akt-vender.txt",
+  "sha256": "4b8f0b3a3515681506aef8962e88ac5d286b08c39b5356bf1d327cf186dff46f",
+  "nota": "texto visible con Chromium, sin sesión, tras buscar «Sell» en el buscador de la página"
+ },
+ "finma-busca": {
+  "url": "https://www.finma.ch/en/finma-public/authorised-institutions-individuals-and-products/",
+  "horaUtc": "2026-12-28T14:38:06Z",
+  "http": 200,
+  "archivo": "fuentes/finma-busca.txt",
+  "sha256": "244408c659f360b1b9beb3067658b6a4853fa5abd960c7c447693812f8570856",
+  "nota": "texto visible con Chromium, sin sesión, tras buscar «Aktionariat» en el buscador de la página"
+ }
+}

@@ -1,0 +1,90 @@
+{
+ "adi-buidl-zawya": {
+  "url": "https://www.zawya.com/en/press-release/companies-news/adi-foundation-announces-launch-of-blackrocks-buidl-on-adi-chain-2905523",
+  "horaUtc": "2026-12-28T14:34:43Z",
+  "http": 200,
+  "archivo": "fuentes/adi-buidl-zawya.txt",
+  "sha256": "569973bc1253f5d43f304973db3755e230d7e44a9f1c4f165b66f154da95f03e",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "akt-registro": {
+  "url": "https://storage.googleapis.com/aktionariat/public/77/233613e7-3462-4aa5-b9b2-93d6684305f5/Registration%20Agreement.pdf",
+  "horaUtc": "2026-12-28T14:34:49Z",
+  "http": 200,
+  "archivo": "fuentes/akt-registro.txt",
+  "sha256": "640a59ca40f37c25783cfde3fb817c2415759a4ba7cc6a0af2e5d3147f039a12",
+  "nota": "PDF público, texto con pdftotext"
+ },
+ "akt-terms": {
+  "url": "https://shares.aktionariat.com/investor-page-terms",
+  "horaUtc": "2026-12-28T14:34:47Z",
+  "http": 200,
+  "archivo": "fuentes/akt-terms.txt",
+  "sha256": "32a9bdd547ee38d548f5dfa86b2ca8ab5ddcf93cebdf6f308800ff797377a647",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "lofty-0-e-45th-st": {
+  "url": "https://www.lofty.ai/property_deal/0-E-45Th-St_Jacksonville-FL-32208",
+  "horaUtc": "2026-12-28T14:34:25Z",
+  "http": 200,
+  "archivo": "fuentes/lofty-0-e-45th-st.txt",
+  "sha256": "3638b5da5f16e31ef038ed32fda6d95cc274711d7e5a5330bb5711fc957a2172",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "lofty-110-gardengate-dr-harvest": {
+  "url": "https://www.lofty.ai/property_deal/110-Gardengate-Dr_Harvest-AL-35749",
+  "horaUtc": "2026-12-28T14:34:54Z",
+  "http": 200,
+  "archivo": "fuentes/lofty-110-gardengate-dr-harvest.txt",
+  "sha256": "77d25684b19a9c594ef4af451d8118244b4adc1a08e63fd9ebcd46a6371b3a32",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "lofty-1317-south-solano-dr": {
+  "url": "https://www.lofty.ai/property_deal/1317-South-Solano-Dr_Las-Cruces-NM-88001",
+  "horaUtc": "2026-12-28T14:34:37Z",
+  "http": 200,
+  "archivo": "fuentes/lofty-1317-south-solano-dr.txt",
+  "sha256": "9f42f2ef2627ec525e23c13e3b1942779d14f51447704019dd78a92e0050e59d",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "lofty-2208-murray-ave": {
+  "url": "https://www.lofty.ai/property_deal/2208-Murray-Ave_Atlantic-City-NJ-08401",
+  "horaUtc": "2026-12-28T14:34:30Z",
+  "http": 200,
+  "archivo": "fuentes/lofty-2208-murray-ave.txt",
+  "sha256": "7318aecedb3bd7a95d76e038339c128adfd41659f89d7b84ebf8d2049dbbb798",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "lofty-84-madison-ave-albany": {
+  "url": "https://www.lofty.ai/property_deal/84-Madison-Ave_Albany-NY-12202",
+  "horaUtc": "2026-12-28T14:34:19Z",
+  "http": 200,
+  "archivo": "fuentes/lofty-84-madison-ave-albany.txt",
+  "sha256": "b801b59fd38c4f1b8b5ce078f0159e23056cab12f6957a38cf9d6274b45b6819",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "lofty-tepuy-juan-dolio-102b": {
+  "url": "https://www.lofty.ai/property_deal/Tepuy-Juan-Dolio-102-B_Juan-Dolio-San%20Pedro%20de%20Macor%C3%ADs-21000",
+  "horaUtc": "2026-12-28T14:34:12Z",
+  "http": 200,
+  "archivo": "fuentes/lofty-tepuy-juan-dolio-102b.txt",
+  "sha256": "70bf218c58692bf3522024436fa46181dcb41270b23ad2ec0b30a4e4c8c44323",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "stake-oferta": {
+  "url": "https://getstake.com/us-tokenized-asset",
+  "horaUtc": "2026-12-28T14:34:01Z",
+  "http": 200,
+  "archivo": "fuentes/stake-oferta.txt",
+  "sha256": "1cb2a5b571866b358f1bd97234c0b55727630515980dfa2e945f2ff720fa5cd7",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "stake-salida": {
+  "url": "https://help.getstake.com/en/articles/19206161-can-i-sell-my-tokens-before-the-investment-ends",
+  "horaUtc": "2026-12-28T14:34:06Z",
+  "http": 200,
+  "archivo": "fuentes/stake-salida.txt",
+  "sha256": "fdbae7b03109c0a333ede8d7e7f9ac751f0df76455093abd0bfc02cf2fec0626",
+  "nota": "texto visible con Chromium, sin sesión"
+ }
+}

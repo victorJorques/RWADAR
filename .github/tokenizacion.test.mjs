@@ -109,7 +109,7 @@ function repoDePrueba() {
     const outputs = Object.fromEntries(fs.readFileSync(salida, 'utf8').trim().split('\n').filter(Boolean).map(l => l.split('=')));
     let guardar = null;
     if (codigo === 0 && outputs.cambiado === 'true') {
-      guardar = bash(bloque(FLUJO, 'Guardar la foto y la serie (un commit por día)'), { DATOS, FECHA: outputs.fecha });
+      guardar = bash(bloque(FLUJO, 'Guardar la foto y la serie (un commit por día)'), { DATOS, FECHA: outputs.fecha, FOTO: 'success' });
       assert.equal(guardar.codigo, 0, guardar.texto);
     }
     return { codigo, outputs, registro, preparar, guardar };
@@ -670,12 +670,40 @@ test('guardar: con la fina en la carpeta de datos, el commit del día la lleva',
   const { preparar } = await repo.ejecutar({ fetchImpl: coingecko(), ahora: AHORA });
   const DATOS = preparar.entorno.match(/^DATOS=(.+)$/m)[1];
   await ejecutarFina(DATOS);
-  const guardar = repo.bash(bloque(FLUJO, 'Guardar la foto y la serie (un commit por día)'), { DATOS, FECHA: '2026-11-11' });
+  const guardar = repo.bash(bloque(FLUJO, 'Guardar la foto y la serie (un commit por día)'), { DATOS, FECHA: '2026-11-11', FOTO: 'success' });
   assert.equal(guardar.codigo, 0, guardar.texto);
   assert.deepEqual(repo.rama('ls-tree', '--name-only', 'datos-tokenizacion').trim().split('\n'),
     ['tokenizacion-historico.json', 'tokenizacion-serie-fina.json', 'tokenizacion-serie.json']);
   assert.equal(modelo.serieFinaValida(JSON.parse(repo.rama('show', 'datos-tokenizacion:tokenizacion-serie-fina.json'))), true);
   // Otra vez sin cambios: nada que guardar.
-  const otra = repo.bash(bloque(FLUJO, 'Guardar la foto y la serie (un commit por día)'), { DATOS, FECHA: '2026-11-11' });
+  const otra = repo.bash(bloque(FLUJO, 'Guardar la foto y la serie (un commit por día)'), { DATOS, FECHA: '2026-11-11', FOTO: 'success' });
   assert.match(otra.texto, /Nada nuevo que guardar\./);
+});
+
+/* 28/12/2026: del 26 al 28 CoinGecko dio el total sin el crédito privado; la foto se rechazó y arrastró a la serie. */
+test('la foto y la serie van por separado: con la foto rechazada se guarda solo la serie, sin tocar el histórico; sin ninguna, nada', async (t) => {
+  assert.match(paso(FLUJO, 'Leer CoinGecko y añadir la foto de hoy'), /continue-on-error: true/);
+  const avisar = paso(FLUJO, 'Avisar si hoy no hay foto');
+  assert.match(avisar, /if: steps\.foto\.outcome != 'success'[\s\S]*exit 1/, 'el flujo acaba en rojo si no hay foto');
+  assert.ok(FLUJO.indexOf('- name: Guardar la foto y la serie') < FLUJO.indexOf('- name: Avisar si hoy no hay foto'), 'primero se guarda lo que haya');
+  const repo = repoDePrueba();
+  t.after(() => fs.rmSync(repo.dir, { recursive: true, force: true }));
+  await repo.ejecutar({ fetchImpl: coingecko(), ahora: AHORA });
+  const historico = repo.rama('show', 'datos-tokenizacion:tokenizacion-historico.json');
+  const preparar = repo.bash('git worktree prune; rm -rf "$RUNNER_TEMP/datos-tokenizacion"; git worktree prune\n' + bloque(FLUJO, 'Preparar la rama de datos'));
+  assert.equal(preparar.codigo, 0, preparar.texto);
+  const DATOS = preparar.entorno.match(/^DATOS=(.+)$/m)[1];
+  // Las dos inválidas: no hay nada nuevo en disco y no se guarda nada.
+  const nada = repo.bash(bloque(FLUJO, 'Guardar la foto y la serie (un commit por día)'), { DATOS, FECHA: '', FOTO: 'failure' });
+  assert.equal(nada.codigo, 0, nada.texto);
+  assert.match(nada.texto, /Nada nuevo que guardar\./);
+  assert.equal(repo.rama('rev-list', '--count', 'datos-tokenizacion').trim(), '1');
+  // La foto, rechazada; la serie, buena: entra solo la serie, y el histórico queda como estaba aunque alguien lo hubiera tocado en disco.
+  await ejecutarFina(DATOS);
+  fs.appendFileSync(path.join(DATOS, 'tokenizacion-historico.json'), ' ');
+  const solo = repo.bash(bloque(FLUJO, 'Guardar la foto y la serie (un commit por día)'), { DATOS, FECHA: '', FOTO: 'failure' });
+  assert.equal(solo.codigo, 0, solo.texto);
+  assert.match(repo.rama('log', '-1', '--format=%s', 'datos-tokenizacion'), /^Serie \(sin foto\) de la tokenización del \d{4}-\d{2}-\d{2} \(datos: CoinGecko\)$/m);
+  assert.equal(repo.rama('show', 'datos-tokenizacion:tokenizacion-historico.json'), historico, 'ni se redata ni se cambia la foto anterior');
+  assert.equal(modelo.serieValida(JSON.parse(repo.rama('show', 'datos-tokenizacion:tokenizacion-serie.json'))), true);
 });

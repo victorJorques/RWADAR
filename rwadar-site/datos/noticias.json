@@ -1,73 +1,303 @@
 {
   "version": 1,
-  "actualizadoEl": "2026-12-27",
+  "actualizadoEl": "2026-12-28",
   "nota": "Selección editorial de RWAdar con enlace a la fuente. Titulares propios; el detalle dice lo que consta en la fuente. No es una recomendación.",
   "noticias": [
     {
-      "id": "oro-token-xaut-paxg-navidad-2026-12-27",
-      "fecha": "2026-12-27",
+      "id": "marex-nomura-laser-digital-tokenizacion-2026-12-28",
+      "fecha": "2026-12-28",
       "seccion": "hoy",
       "categoria": "mercado",
       "ambito": "Mundo",
-      "titulo": "Dos tokens, la misma onza de oro y dos precios en Navidad",
-      "tituloInformativo": "Tether Gold cerró por encima de PAX Gold en todos los tramos medidos en Binance del 24 al 26 de diciembre",
-      "resumen": "Tether Gold y PAX Gold representan lo mismo: una onza de oro. Del 24 al 26/12, en Binance, el primero cerró más caro en los 702 tramos de cinco minutos en que se movieron los dos. La diferencia típica fue de 9,20 por onza; una semana antes, de 5,72.",
-      "porQueImporta": "El mismo oro puede costar distinto según quién emite el token y dónde se compra. La fuente avisa: la muestra no prueba que la Navidad fuera la causa.",
+      "titulo": "Nomura vende su filial cripto: ser un gigante no bastaba",
+      "tituloInformativo": "La británica Marex acuerda comprar a Nomura el 100 % de Laser Digital",
+      "resumen": "El banco japonés Nomura ha acordado vender su filial de activos digitales, Laser Digital, a la británica Marex. La razón que da: ganaba poco, porque guardar criptomonedas exige mucho capital y el mercado se mueve mucho. El cierre se espera en el primer semestre de 2027, si lo aprueban los reguladores.",
+      "porQueImporta": "Ni el respaldo de un gran banco asegura que un negocio de activos digitales salga a cuenta. No está cerrada la venta ni hay una oferta nueva: mira siempre quién estará detrás de la plataforma dentro de unos años.",
       "en": {
-        "titulo": "Two tokens, one ounce of gold, two prices at Christmas",
-        "tituloInformativo": "Tether Gold closed above PAX Gold in every interval measured on Binance from 24 to 26 December",
-        "resumen": "Tether Gold and PAX Gold stand for the same thing: one ounce of gold. From 24 to 26/12 on Binance, the first closed higher in all 702 five-minute intervals in which both traded. The typical gap was 9.20 per ounce; a week earlier it was 5.72.",
-        "porQueImporta": "The same gold can cost a different amount depending on who issues the token and where you buy it. The source warns that the sample does not prove Christmas was the cause."
+        "titulo": "Nomura sells its crypto arm: being a giant was not enough",
+        "tituloInformativo": "UK firm Marex agrees to buy 100% of Laser Digital from Nomura",
+        "resumen": "Japan’s Nomura has agreed to sell its digital asset subsidiary, Laser Digital, to UK firm Marex. The reason it gives: low profits, because holding crypto ties up a lot of capital and the market swings sharply. Closing is expected in the first half of 2027, if regulators approve.",
+        "porQueImporta": "Even a big bank behind it does not make a digital asset business pay. The sale is not closed and there is no new offer: always check who will still be behind a platform in a few years."
       },
       "fuente": {
-        "nombre": "TokenPost, 27/12/2026",
-        "url": "https://www.tokenpost.com/news/investing/82686",
+        "nombre": "The Block, 28/12/2026",
+        "url": "https://www.theblock.co/news/business/2026-12-28-nomura-to-sell-crypto-subsidiary-laser-digital-457905",
         "tipo": "medio"
       },
-      "consultadaEl": "2026-12-27"
+      "consultadaEl": "2026-12-28"
     },
     {
-      "id": "kraken-xstocks-chips-nvidia-amd-diciembre-2026-12-27",
-      "fecha": "2026-12-27",
+      "id": "corea-fsc-seguridad-postcuantica-2026-12-28",
+      "fecha": "2026-12-28",
       "seccion": "hoy",
-      "categoria": "mercado",
+      "categoria": "regulacion",
       "ambito": "Mundo",
-      "titulo": "Nvidia en token: la más negociada y la que más cayó",
-      "tituloInformativo": "El token de Nvidia concentra el 73 % de lo negociado en Kraken entre cinco fabricantes de chips",
-      "resumen": "En Kraken, el token de Nvidia movió unos 15,9 millones de dólares del 1 al 25/12: el 73 % de lo negociado entre cinco fabricantes de chips. También fue el que más bajó, un 8 %. El de AMD, segundo en volumen, subió un 10,7 %. Lo hemos contrastado con los datos de Kraken.",
-      "porQueImporta": "Que un token se negocie mucho no significa que vaya bien. Y ojo a la letra pequeña: estos tokens no dan derecho a voto como accionista.",
+      "titulo": "¿Aguanta tu token al ordenador cuántico? Corea lo mirará",
+      "tituloInformativo": "Corea presenta su plan para cambiar la criptografía de bancos y plataformas de criptoactivos",
+      "resumen": "El regulador financiero coreano presentó el 28/12 su plan contra los futuros ordenadores cuánticos. Las plataformas tendrán que valorar ese riesgo antes de admitir un token y contárselo al inversor: las guías llegarán en el segundo semestre de 2027. Las normas para los monederos, antes, en el segundo trimestre.",
+      "porQueImporta": "Es un plan, no una norma en vigor, y nadie ha roto ninguna red. Pero marca el camino: la seguridad de las claves puede acabar siendo un dato más de la ficha de cada token.",
       "en": {
-        "titulo": "Nvidia as a token: the most traded and the biggest faller",
-        "tituloInformativo": "Nvidia’s token takes 73% of trading on Kraken among five chipmakers",
-        "resumen": "On Kraken, the Nvidia token traded about 15.9 million dollars from 1 to 25/12: 73% of trading across five chipmakers. It was also the biggest faller, down 8%. AMD’s, second by volume, rose 10.7%. We checked this against Kraken’s own data.",
-        "porQueImporta": "Heavy trading does not mean a token is doing well. And mind the small print: these tokens carry no shareholder voting rights."
+        "titulo": "Would your token survive a quantum computer? Korea will ask",
+        "tituloInformativo": "Korea unveils its plan to replace the encryption used by banks and crypto exchanges",
+        "resumen": "On 28/12 Korea’s financial regulator presented its plan against future quantum computers. Exchanges will have to weigh that risk before listing a token and tell investors: guidelines are due in the second half of 2027. Wallet rules come earlier, in the second quarter.",
+        "porQueImporta": "It is a plan, not a rule in force, and nobody has broken any network. But it points the way: key security may end up as one more line in every token’s fact sheet."
       },
       "fuente": {
-        "nombre": "Cointelegraph (Japón), 27/12/2026",
-        "url": "https://cointelegraph.jp/markets/nvidia-amd-micron-chip-stock-token-volume-december-2026",
+        "nombre": "The Korea Herald, 28/12/2026",
+        "url": "https://www.koreaherald.com/article/10981826",
         "tipo": "medio"
       },
-      "consultadaEl": "2026-12-27"
+      "consultadaEl": "2026-12-28"
     },
     {
-      "id": "robinhood-chain-usar-prima-domingo-2026-12-27",
-      "fecha": "2026-12-27",
+      "id": "bitcoin-regscript-rubin-alpha-2026-12-28",
+      "fecha": "2026-12-28",
       "seccion": "hoy",
       "categoria": "riesgo",
       "ambito": "Mundo",
-      "titulo": "Domingo, Bolsa cerrada: el token vale más que la acción",
-      "tituloInformativo": "El token de USA Rare Earth cotiza en la red de Robinhood por encima del último precio de su acción",
-      "resumen": "Con Wall Street cerrado, el token de USA Rare Earth se movía este domingo a 6,43 dólares en la red de Robinhood. La acción vale 6,10 en su mercado. El de Coinbase, en cambio, iba un 1,7 % por debajo. Lo tenían 31.421 carteras.",
-      "porQueImporta": "Un token de acciones se mueve también en fin de semana, cuando no hay Bolsa que marque el precio. Puedes pagar de más, o vender por menos, sin darte cuenta.",
+      "titulo": "¿Puede Bitcoin cambiar de cerradura? Ya hay un borrador",
+      "tituloInformativo": "Un desarrollador publica una versión alfa de RegScript para facilitar firmas resistentes a la computación cuántica",
+      "resumen": "Un desarrollador de Bitcoin ha publicado RegScript, un borrador para que la red pueda adoptar firmas nuevas, también las pensadas contra ordenadores cuánticos, sin tener que ponerse de acuerdo cada vez. Es una versión alfa: necesita revisión y que la red apruebe dos cambios antes de usarla.",
+      "porQueImporta": "Bitcoin no ha cambiado nada ni se ha roto su seguridad. Interesa porque un token vale lo que aguante la red en la que vive, y estos cambios tardan años en acordarse.",
       "en": {
-        "titulo": "Sunday, market closed: the token costs more than the share",
-        "tituloInformativo": "USA Rare Earth’s token trades on Robinhood’s network above the last price of its share",
-        "resumen": "With Wall Street closed, USA Rare Earth’s token was trading at 6.43 dollars on Robinhood’s network this Sunday. The share is worth 6.10 on its own market. Coinbase’s token, by contrast, was 1.7% below. It was held by 31,421 wallets.",
-        "porQueImporta": "A stock token also moves at weekends, when no stock exchange is setting the price. You can overpay, or sell for less, without noticing."
+        "titulo": "Can Bitcoin change its locks? There is now a draft",
+        "tituloInformativo": "A developer releases an alpha of RegScript to make quantum-resistant signatures easier",
+        "resumen": "A Bitcoin developer has published RegScript, a draft that would let the network adopt new signatures, including ones built against quantum computers, without a fresh agreement each time. It is an alpha: it needs review and two network changes approved before anyone can use it.",
+        "porQueImporta": "Bitcoin has changed nothing and its security has not been broken. It matters because a token is only as solid as the network it lives on, and these changes take years to agree."
       },
       "fuente": {
-        "nombre": "TokenPost, 27/12/2026",
-        "url": "https://www.tokenpost.com/news/investing/82648",
+        "nombre": "Delving Bitcoin: mensaje del autor, 28/12/2026",
+        "url": "https://delvingbitcoin.org/t/regscript-a-formally-verified-register-based-bitcoin-script-upgrade-for-post-quantum-signatures/4052",
+        "tipo": "medio"
+      },
+      "consultadaEl": "2026-12-28"
+    },
+    {
+      "id": "espana-mica-supervision-cuentas-afectadas-2026-12-28",
+      "fecha": "2026-12-28",
+      "seccion": "hoy",
+      "categoria": "regulacion",
+      "ambito": "España",
+      "titulo": "202 empresas cripto en el registro. Españolas, solo 21",
+      "tituloInformativo": "Balance de los seis primeros meses de la norma europea MiCA en España",
+      "resumen": "Seis meses después de MiCA, la norma europea de criptoactivos, el registro de la CNMV suma 202 empresas y solo 21 son españolas, según El Mundo. El supervisor europeo pide más poder para bloquear webs fraudulentas, y el 15/12 ya pidió comprobar qué empresa concreta te da el servicio.",
+      "porQueImporta": "Una marca conocida no basta: lo que cuenta es la entidad exacta que aparece en el registro. Míralo antes de mover dinero; es gratis y se tarda un minuto.",
+      "en": {
+        "titulo": "202 crypto firms on Spain’s register. Only 21 are Spanish",
+        "tituloInformativo": "Six months of the EU’s MiCA rules in Spain",
+        "resumen": "Six months after MiCA, the EU’s crypto-asset rules, the register of Spain’s CNMV lists 202 firms and only 21 are Spanish, El Mundo reports. The EU supervisor wants more power to block fraudulent websites, and on 15/12 it asked people to check exactly which company serves them.",
+        "porQueImporta": "A well-known brand is not enough: what counts is the exact entity on the register. Check before you move money; it is free and takes a minute."
+      },
+      "fuente": {
+        "nombre": "El Mundo, 28/12/2026",
+        "url": "https://www.elmundo.es/economia/dinero-inversion/2026/12/28/6b293029e9cf4a586a8b458f.html",
+        "tipo": "medio"
+      },
+      "consultadaEl": "2026-12-28"
+    },
+    {
+      "id": "japon-plan-finanzas-onchain-presupuesto-2026-12-28",
+      "fecha": "2026-12-28",
+      "seccion": "hoy",
+      "categoria": "regulacion",
+      "ambito": "Mundo",
+      "titulo": "Japón pone dinero público para llevar la blockchain a pagos",
+      "tituloInformativo": "El plan de crecimiento japonés prevé 1.800 millones de yenes en tres años para casos de uso",
+      "resumen": "El Gobierno japonés prevé gastar 1.800 millones de yenes entre 2027 y 2029 para que empresas prueben finanzas en blockchain. Para 2027 pide 600 millones y quiere arrancar unos cuatro proyectos, ligados a mejorar los pagos, el comercio y la logística. El plan se aprobó el 25/12.",
+      "porQueImporta": "Es una previsión de gasto, no dinero ya repartido. Interesa el enfoque: no busca crear más tokens, sino que la tecnología ahorre papeleo a las empresas.",
+      "en": {
+        "titulo": "Japan puts public money into blockchain payments and trade",
+        "tituloInformativo": "Japan’s growth plan earmarks 1.8 billion yen over three years for use cases",
+        "resumen": "Japan’s government plans to spend 1.8 billion yen between 2027 and 2029 so that companies can test finance on blockchain. It is asking for 600 million for 2027 and wants to start about four projects, linked to better payments, trade and logistics. The plan was approved on 25/12.",
+        "porQueImporta": "This is planned spending, not money already handed out. The approach is what matters: the aim is not more tokens, but technology that saves companies paperwork."
+      },
+      "fuente": {
+        "nombre": "NADA NEWS (Japón), 28/12/2026",
+        "url": "https://www.nadanews.com/398570/",
+        "tipo": "medio"
+      },
+      "consultadaEl": "2026-12-28"
+    },
+    {
+      "id": "corea-renovables-seminario-sto-kbipa-2026-12-28",
+      "fecha": "2026-12-28",
+      "seccion": "hoy",
+      "categoria": "producto",
+      "ambito": "Mundo",
+      "titulo": "¿Un trozo de parque eólico en token? Corea quiere probarlo",
+      "tituloInformativo": "Dos asociaciones coreanas estudian financiar energías renovables con valores en token",
+      "resumen": "Las asociaciones coreanas de blockchain y de energías renovables celebraron el 28/12 un seminario para estudiar cómo financiar plantas solares y eólicas con valores en token. Quieren empezar poco a poco, con modelos que funcionen. La ley coreana de estos valores entra en vigor el 4/2/2027.",
+      "porQueImporta": "Es una idea en estudio: no hay ningún parque a la venta ni cifras. Si llega, seguirá mandando lo de siempre: cuánta luz se vende y a qué precio.",
+      "en": {
+        "titulo": "A slice of a wind farm as a token? Korea wants to try",
+        "tituloInformativo": "Two Korean associations look at funding renewables with tokenised securities",
+        "resumen": "Korea’s blockchain and renewable energy associations held a seminar on 28/12 on funding solar and wind plants with tokenised securities. They want to go step by step, with models that work. Korea’s law on these securities takes effect on 4/2/2027.",
+        "porQueImporta": "It is an idea under study: no wind farm is on sale and there are no figures. If it comes, the usual will still rule: how much power is sold, and at what price."
+      },
+      "fuente": {
+        "nombre": "EDAILY (Corea del Sur), 28/12/2026",
+        "url": "https://www.edaily.co.kr/News/Read?mediaCodeNo=257&newsId=03230806645683112",
+        "tipo": "medio"
+      },
+      "consultadaEl": "2026-12-28"
+    },
+    {
+      "id": "corea-kis-rating-bonos-tokenizados-2026-12-28",
+      "fecha": "2026-12-28",
+      "seccion": "hoy",
+      "categoria": "riesgo",
+      "ambito": "Mundo",
+      "titulo": "El mismo bono, peor nota: el fallo puede estar en el código",
+      "tituloInformativo": "La agencia Korea Investors Service prepara cómo valorar los bonos en token",
+      "resumen": "La agencia de calificación Korea Investors Service quiere mirar algo más que las cuentas del emisor cuando el bono sea un token: los fallos del programa, la seguridad y si se podría pagar por otra vía en una avería. Si esos riesgos no se reducen, la nota podría ser distinta a la del bono normal.",
+      "porQueImporta": "La propuesta está un mes en consulta y aún no es definitiva. La lección sirve ya: pregunta qué pasa con tu cobro si la red o el programa fallan.",
+      "en": {
+        "titulo": "Same bond, lower rating: the weak spot may be the code",
+        "tituloInformativo": "Korea Investors Service is working out how to rate tokenised bonds",
+        "resumen": "Rating agency Korea Investors Service wants to look beyond the issuer’s accounts when a bond is a token: software errors, security and whether payment could be made another way in an outage. If those risks are not reduced, the rating could differ from the ordinary bond’s.",
+        "porQueImporta": "The proposal is open for comment for a month and is not final. The lesson already applies: ask what happens to your payment if the network or the software fails."
+      },
+      "fuente": {
+        "nombre": "EDAILY (Corea del Sur), 28/12/2026",
+        "url": "https://www.edaily.co.kr/News/Read?newsId=02450166645683112",
+        "tipo": "medio"
+      },
+      "consultadaEl": "2026-12-28"
+    },
+    {
+      "id": "corea-fiu-bloqueo-nueve-operadores-2026-12-28",
+      "fecha": "2026-12-28",
+      "seccion": "hoy",
+      "categoria": "riesgo",
+      "ambito": "Mundo",
+      "titulo": "Corea quiere cerrar el paso a nueve webs cripto sin registro",
+      "tituloInformativo": "La unidad antiblanqueo coreana pide bloquear nueve servicios que no están dados de alta",
+      "resumen": "La unidad antiblanqueo de Corea del Sur pidió el 28/12 que se bloquee el acceso a nueve servicios de criptoactivos que no están registrados. También se ha pedido que se investiguen. En el país solo hay 28 operadores registrados; el bloqueo lo decide otro organismo.",
+      "porQueImporta": "Es una petición, no una condena. La costumbre vale en cualquier país: antes de usar una plataforma, búscala en el registro del supervisor. RWAdar te enseña ese dato en cada ficha.",
+      "en": {
+        "titulo": "Korea wants to shut out nine unregistered crypto websites",
+        "tituloInformativo": "Korea’s anti-money-laundering unit asks for nine unregistered services to be blocked",
+        "resumen": "South Korea’s anti-money-laundering unit asked on 28/12 for access to nine unregistered crypto-asset services to be blocked. An investigation has also been requested. Only 28 operators are registered in the country; another body decides on the block.",
+        "porQueImporta": "This is a request, not a conviction. The habit is worth having anywhere: before using a platform, look it up in the supervisor’s register. RWAdar shows you that in every profile."
+      },
+      "fuente": {
+        "nombre": "FIU de Corea del Sur: nota del 28/12/2026",
+        "url": "https://www.fsc.go.kr/no010101/88475",
+        "tipo": "regulador"
+      },
+      "consultadaEl": "2026-12-28"
+    },
+    {
+      "id": "ghana-stanbic-tokenizacion-claridad-regulatoria-2026-12-28",
+      "fecha": "2026-12-28",
+      "seccion": "hoy",
+      "categoria": "mercado",
+      "ambito": "Mundo",
+      "titulo": "«La tokenización es solo tecnología»: el aviso desde Ghana",
+      "tituloInformativo": "El director de la gestora de Stanbic en Ghana pide reglas claras y mirar el activo de debajo",
+      "resumen": "El director de la gestora de Stanbic en Ghana recuerda que tokenizar cambia cómo se compra y se vende un activo, no si es bueno. «La decisión de inversión debe seguir basándose en el activo que hay debajo», dijo en una cumbre africana. Pide reglas claras sobre qué es cada token y quién lo guarda.",
+      "porQueImporta": "Es una opinión, no una norma, y buena para leer cualquier ficha: primero qué hay debajo y quién responde, y después el token.",
+      "en": {
+        "titulo": "“Tokenisation is a technology”: a reminder from Ghana",
+        "tituloInformativo": "The head of Stanbic’s asset manager in Ghana asks for clear rules and a look at the underlying asset",
+        "resumen": "The head of Stanbic’s asset manager in Ghana points out that tokenising changes how an asset is bought and sold, not whether it is good. “The investment decision must still be based on the underlying asset,” he told an African summit. He wants clear rules on what each token is and who holds it.",
+        "porQueImporta": "It is an opinion, not a rule, and a good way to read any offer: first what is underneath and who answers for it, and only then the token."
+      },
+      "fuente": {
+        "nombre": "Joy Business (Ghana), 28/12/2026",
+        "url": "https://www.myjoyonline.com/regulatory-clarity-key-to-tokenisation-growth-in-african-capital-markets-sims-md/",
+        "tipo": "medio"
+      },
+      "consultadaEl": "2026-12-28"
+    },
+    {
+      "id": "nhn-kcp-patente-cupon-tokenizado-2026-12-28",
+      "fecha": "2026-12-28",
+      "seccion": "hoy",
+      "categoria": "producto",
+      "ambito": "Mundo",
+      "titulo": "Un vale en token que no se puede usar dos veces",
+      "tituloInformativo": "La firma de pagos coreana NHN KCP patenta un sistema para comprobar derechos digitales",
+      "resumen": "La empresa de pagos coreana NHN KCP ha registrado una patente para convertir vales en tokens. El sistema comprueba quién lo emite y de quién es, pide la firma digital del dueño para usarlo y lo anula después. La empresa quiere llevar la idea a los valores en token.",
+      "porQueImporta": "Un vale no es un valor financiero: para eso harán falta permisos que hoy no tiene. Pero enseña lo que importa de un token: qué derecho te da y cómo se demuestra.",
+      "en": {
+        "titulo": "A tokenised voucher you cannot use twice",
+        "tituloInformativo": "Korean payments firm NHN KCP patents a system to verify digital rights",
+        "resumen": "Korean payments company NHN KCP has registered a patent for turning vouchers into tokens. The system checks who issued it and who owns it, asks for the owner’s digital signature to use it and cancels it afterwards. The company wants to take the idea to tokenised securities.",
+        "porQueImporta": "A voucher is not a security: that would take approvals it does not have today. But it shows what matters about a token: what right it gives you and how you prove it."
+      },
+      "fuente": {
+        "nombre": "EDAILY (Corea del Sur), 28/12/2026",
+        "url": "https://en.edaily.co.kr/news/eda202612285344/",
+        "tipo": "medio"
+      },
+      "consultadaEl": "2026-12-28"
+    },
+    {
+      "id": "mexico-stablecoins-pagos-empresas-2026-12-28",
+      "fecha": "2026-12-28",
+      "seccion": "hoy",
+      "categoria": "mercado",
+      "ambito": "Mundo",
+      "titulo": "Pagar a proveedores con monedas estables: el freno mexicano",
+      "tituloInformativo": "Las reglas del Banco de México limitan lo que bancos y fintech pueden ofrecer al público",
+      "resumen": "Donde más útiles son las monedas estables es en los pagos entre empresas, dice a El Economista el director de un emisor de Malta: proveedores, filiales o dinero de caja en dólares. En México hay un límite: el banco central restringe lo que bancos y fintech pueden ofrecer al público con activos virtuales.",
+      "porQueImporta": "La blockchain cruza fronteras en segundos; los permisos, no. Cada país decide quién puede ofrecer estos pagos. Es la visión de una empresa del sector y no hay ninguna norma nueva.",
+      "en": {
+        "titulo": "Paying suppliers with stablecoins: Mexico’s brake",
+        "tituloInformativo": "Bank of Mexico rules limit what banks and fintechs may offer the public",
+        "resumen": "Stablecoins are most useful for payments between companies, the head of a Maltese issuer tells El Economista: suppliers, subsidiaries or working cash in dollars. Mexico has a limit: its central bank restricts what banks and fintechs may offer the public with virtual assets.",
+        "porQueImporta": "Blockchain crosses borders in seconds; licences do not. Each country decides who may offer these payments. This is the view of one company in the sector and there is no new rule."
+      },
+      "fuente": {
+        "nombre": "El Economista (México), 28/12/2026 (hora de España)",
+        "url": "https://www.eleconomista.com.mx/sectorfinanciero/regulacion-marcara-futuro-stablecoins-pagos-internacionales-20261227-850869.html",
+        "tipo": "medio"
+      },
+      "consultadaEl": "2026-12-28"
+    },
+    {
+      "id": "banco-corea-politica-2027-depositos-bonos-tokenizados-2026-12-27",
+      "fecha": "2026-12-27",
+      "seccion": "hoy",
+      "categoria": "regulacion",
+      "ambito": "Mundo",
+      "titulo": "El Banco de Corea quiere deuda pública y depósitos en token",
+      "tituloInformativo": "El banco central coreano incluye la tokenización en sus líneas de trabajo para 2027",
+      "resumen": "El Banco de Corea ha publicado sus planes para 2027. Seguirá preparando los depósitos bancarios en token y una moneda digital para pagos entre bancos, y trabajará en llevar a token activos como la deuda pública. También sigue en Agorá, un proyecto internacional de pagos entre países.",
+      "porQueImporta": "Son líneas de trabajo, sin fecha de lanzamiento ni nada que contratar. Pero cuando un banco central pone la deuda pública en la lista, el resto del mercado toma nota.",
+      "en": {
+        "titulo": "Bank of Korea wants government debt and deposits as tokens",
+        "tituloInformativo": "Korea’s central bank includes tokenisation in its work plan for 2027",
+        "resumen": "The Bank of Korea has published its plans for 2027. It will keep preparing tokenised bank deposits and a digital currency for payments between banks, and will work on turning assets such as government bonds into tokens. It also stays in Agorá, an international cross-border payments project.",
+        "porQueImporta": "These are lines of work, with no launch date and nothing to sign up for. But when a central bank puts government debt on the list, the rest of the market takes note."
+      },
+      "fuente": {
+        "nombre": "Banco de Corea: comunicado del 27/12/2026",
+        "url": "https://www.bok.or.kr/eng/bbs/E0000634/view.do?menuNo=400423&nttId=11068192",
+        "tipo": "organismo"
+      },
+      "consultadaEl": "2026-12-28"
+    },
+    {
+      "id": "corea-sto-organizaciones-mercado-febrero-2026-12-27",
+      "fecha": "2026-12-27",
+      "seccion": "importante",
+      "categoria": "mercado",
+      "ambito": "Mundo",
+      "titulo": "Corea prepara las reglas de los valores en token para 2027",
+      "tituloInformativo": "Las casas de bolsa coreanas reorganizan sus equipos antes de la entrada en vigor del marco de valores tokenizados",
+      "resumen": "Las grandes casas de bolsa coreanas han rehecho sus equipos y firmado alianzas antes del 4/2/2027, cuando entra en vigor la ley de valores en token: acciones, bonos y fondos incluidos. Cada red necesitará al menos tres entidades que la validen. 17 firmas prevén invertir 50.400 millones de wones.",
+      "porQueImporta": "Corea pasa de los ensayos a un mercado con fecha y ley. Aun así, buena parte de lo anunciado son acuerdos y pruebas: hoy todavía no se negocia ninguno de esos productos.",
+      "en": {
+        "titulo": "South Korea prepares its token securities rules for 2027",
+        "tituloInformativo": "Korean brokers reshuffle their teams ahead of the tokenised securities framework",
+        "resumen": "Korea’s big brokers have reshuffled teams and signed alliances ahead of 4/2/2027, when the tokenised securities law takes effect, covering stocks, bonds and funds. Each network will need at least three institutions to validate it. 17 firms plan to spend 50.4 billion won.",
+        "porQueImporta": "Korea moves from trials to a market with a date and a law. Even so, much of what has been announced is agreements and tests: none of those products trades today."
+      },
+      "fuente": {
+        "nombre": "Digital Times (Corea del Sur), 27/12/2026",
+        "url": "https://www.dt.co.kr/article/12102533",
         "tipo": "medio"
       },
       "consultadaEl": "2026-12-27"
@@ -75,7 +305,7 @@
     {
       "id": "aktionariat-daks-liquidez-2026-12-27",
       "fecha": "2026-12-27",
-      "seccion": "hoy",
+      "seccion": "importante",
       "categoria": "riesgo",
       "ambito": "Mundo",
       "titulo": "La misma acción en token: 7,25, 6,20 o 1,585. ¿Cuánto vale?",
@@ -96,24 +326,70 @@
       "consultadaEl": "2026-12-27"
     },
     {
-      "id": "corea-sto-organizaciones-mercado-febrero-2026-12-27",
+      "id": "robinhood-chain-usar-prima-domingo-2026-12-27",
       "fecha": "2026-12-27",
-      "seccion": "hoy",
-      "categoria": "mercado",
+      "seccion": "importante",
+      "categoria": "riesgo",
       "ambito": "Mundo",
-      "titulo": "Corea abre su mercado de tokens el 4 de febrero: así se arma",
-      "tituloInformativo": "Las casas de bolsa coreanas reorganizan sus equipos antes de la entrada en vigor del marco de valores tokenizados",
-      "resumen": "Las grandes casas de bolsa coreanas han rehecho sus equipos y firmado alianzas antes del 4/2/2027, cuando entra en vigor la ley de valores en token: acciones, bonos y fondos incluidos. Cada red necesitará al menos tres entidades que la validen. 17 firmas prevén invertir 50.400 millones de wones.",
-      "porQueImporta": "Corea pasa de los ensayos a un mercado con fecha y ley. Aun así, buena parte de lo anunciado son acuerdos y pruebas: hoy todavía no se negocia ninguno de esos productos.",
+      "titulo": "Domingo, Bolsa cerrada: el token vale más que la acción",
+      "tituloInformativo": "El token de USA Rare Earth cotiza en la red de Robinhood por encima del último precio de su acción",
+      "resumen": "Con Wall Street cerrado, el token de USA Rare Earth se movía este domingo a 6,43 dólares en la red de Robinhood. La acción vale 6,10 en su mercado. El de Coinbase, en cambio, iba un 1,7 % por debajo. Lo tenían 31.421 carteras.",
+      "porQueImporta": "Un token de acciones se mueve también en fin de semana, cuando no hay Bolsa que marque el precio. Puedes pagar de más, o vender por menos, sin darte cuenta.",
       "en": {
-        "titulo": "Korea opens its token market on 4 February: who is ready",
-        "tituloInformativo": "Korean brokers reshuffle their teams ahead of the tokenised securities framework",
-        "resumen": "Korea’s big brokers have reshuffled teams and signed alliances ahead of 4/2/2027, when the tokenised securities law takes effect, covering stocks, bonds and funds. Each network will need at least three institutions to validate it. 17 firms plan to spend 50.4 billion won.",
-        "porQueImporta": "Korea moves from trials to a market with a date and a law. Even so, much of what has been announced is agreements and tests: none of those products trades today."
+        "titulo": "Sunday, market closed: the token costs more than the share",
+        "tituloInformativo": "USA Rare Earth’s token trades on Robinhood’s network above the last price of its share",
+        "resumen": "With Wall Street closed, USA Rare Earth’s token was trading at 6.43 dollars on Robinhood’s network this Sunday. The share is worth 6.10 on its own market. Coinbase’s token, by contrast, was 1.7% below. It was held by 31,421 wallets.",
+        "porQueImporta": "A stock token also moves at weekends, when no stock exchange is setting the price. You can overpay, or sell for less, without noticing."
       },
       "fuente": {
-        "nombre": "Digital Times (Corea del Sur), 27/12/2026",
-        "url": "https://www.dt.co.kr/article/12102533",
+        "nombre": "TokenPost, 27/12/2026",
+        "url": "https://www.tokenpost.com/news/investing/82648",
+        "tipo": "medio"
+      },
+      "consultadaEl": "2026-12-27"
+    },
+    {
+      "id": "kraken-xstocks-chips-nvidia-amd-diciembre-2026-12-27",
+      "fecha": "2026-12-27",
+      "seccion": "importante",
+      "categoria": "mercado",
+      "ambito": "Mundo",
+      "titulo": "Nvidia en token: la más negociada y la que más cayó",
+      "tituloInformativo": "El token de Nvidia concentra el 73 % de lo negociado en Kraken entre cinco fabricantes de chips",
+      "resumen": "En Kraken, el token de Nvidia movió unos 15,9 millones de dólares del 1 al 25/12: el 73 % de lo negociado entre cinco fabricantes de chips. También fue el que más bajó, un 8 %. El de AMD, segundo en volumen, subió un 10,7 %. Lo hemos contrastado con los datos de Kraken.",
+      "porQueImporta": "Que un token se negocie mucho no significa que vaya bien. Y ojo a la letra pequeña: estos tokens no dan derecho a voto como accionista.",
+      "en": {
+        "titulo": "Nvidia as a token: the most traded and the biggest faller",
+        "tituloInformativo": "Nvidia’s token takes 73% of trading on Kraken among five chipmakers",
+        "resumen": "On Kraken, the Nvidia token traded about 15.9 million dollars from 1 to 25/12: 73% of trading across five chipmakers. It was also the biggest faller, down 8%. AMD’s, second by volume, rose 10.7%. We checked this against Kraken’s own data.",
+        "porQueImporta": "Heavy trading does not mean a token is doing well. And mind the small print: these tokens carry no shareholder voting rights."
+      },
+      "fuente": {
+        "nombre": "Cointelegraph (Japón), 27/12/2026",
+        "url": "https://cointelegraph.jp/markets/nvidia-amd-micron-chip-stock-token-volume-december-2026",
+        "tipo": "medio"
+      },
+      "consultadaEl": "2026-12-27"
+    },
+    {
+      "id": "oro-token-xaut-paxg-navidad-2026-12-27",
+      "fecha": "2026-12-27",
+      "seccion": "importante",
+      "categoria": "mercado",
+      "ambito": "Mundo",
+      "titulo": "Dos tokens, la misma onza de oro y dos precios en Navidad",
+      "tituloInformativo": "Tether Gold cerró por encima de PAX Gold en todos los tramos medidos en Binance del 24 al 26 de diciembre",
+      "resumen": "Tether Gold y PAX Gold representan lo mismo: una onza de oro. Del 24 al 26/12, en Binance, el primero cerró más caro en los 702 tramos de cinco minutos en que se movieron los dos. La diferencia típica fue de 9,20 por onza; una semana antes, de 5,72.",
+      "porQueImporta": "El mismo oro puede costar distinto según quién emite el token y dónde se compra. La fuente avisa: la muestra no prueba que la Navidad fuera la causa.",
+      "en": {
+        "titulo": "Two tokens, one ounce of gold, two prices at Christmas",
+        "tituloInformativo": "Tether Gold closed above PAX Gold in every interval measured on Binance from 24 to 26 December",
+        "resumen": "Tether Gold and PAX Gold stand for the same thing: one ounce of gold. From 24 to 26/12 on Binance, the first closed higher in all 702 five-minute intervals in which both traded. The typical gap was 9.20 per ounce; a week earlier it was 5.72.",
+        "porQueImporta": "The same gold can cost a different amount depending on who issues the token and where you buy it. The source warns that the sample does not prove Christmas was the cause."
+      },
+      "fuente": {
+        "nombre": "TokenPost, 27/12/2026",
+        "url": "https://www.tokenpost.com/news/investing/82686",
         "tipo": "medio"
       },
       "consultadaEl": "2026-12-27"
@@ -121,7 +397,7 @@
     {
       "id": "corea-cripto-corporativa-retraso-2026-12-27",
       "fecha": "2026-12-27",
-      "seccion": "hoy",
+      "seccion": "importante",
       "categoria": "regulacion",
       "ambito": "Mundo",
       "titulo": "Corea abre la puerta a los tokens, pero no a las empresas",
@@ -144,7 +420,7 @@
     {
       "id": "bitcoin-exposicion-cuanti-glassnode-2026-12-27",
       "fecha": "2026-12-27",
-      "seccion": "hoy",
+      "seccion": "importante",
       "categoria": "riesgo",
       "ambito": "Mundo",
       "titulo": "Uno de cada cuatro bitcoins aún teme al ordenador cuántico",
@@ -167,7 +443,7 @@
     {
       "id": "colombia-ley-2646-normalizacion-cripto-2026-12-24",
       "fecha": "2026-12-27",
-      "seccion": "hoy",
+      "seccion": "importante",
       "categoria": "regulacion",
       "ambito": "Mundo",
       "titulo": "Ya es ley en Colombia: un 5 % por lo cripto sin declarar",
@@ -190,7 +466,7 @@
     {
       "id": "reental-entrevista-2026-12-26",
       "fecha": "2026-12-26",
-      "seccion": "hoy",
+      "seccion": "importante",
       "categoria": "mercado",
       "ambito": "España",
       "titulo": "¿Todo tokenizado en tres años? Es el pronóstico de Reental",
@@ -211,32 +487,9 @@
       "consultadaEl": "2026-12-27"
     },
     {
-      "id": "japon-st-balance-diciembre-liquidez-2026-12-26",
-      "fecha": "2026-12-26",
-      "seccion": "hoy",
-      "categoria": "mercado",
-      "ambito": "Mundo",
-      "titulo": "Pisos en token en Japón: en un día se revendieron solo 30",
-      "tituloInformativo": "En la sesión del 25/12, dos de los diez valores inmobiliarios de START tuvieron operaciones",
-      "resumen": "START es el mercado japonés donde se revenden inmuebles en token. El 25/12, dos de sus diez valores inmobiliarios tuvieron operaciones: 30 participaciones en todo el día, 1,48 millones de yenes. En noviembre fueron 309 en todo el mes.",
-      "porQueImporta": "Japón emite como pocos, pero revender es otra cosa. Es el dato de un solo día y de un solo mercado; aun así, enseña por qué conviene preguntar cómo se sale antes de entrar.",
-      "en": {
-        "titulo": "Tokenised homes in Japan: just 30 units resold in a day",
-        "tituloInformativo": "On 25/12, two of START’s ten property securities saw any trades",
-        "resumen": "START is the Japanese market where tokenised property is resold. On 25/12, two of its ten property securities saw trades: 30 units in the whole day, 1.48 million yen. In November it was 309 units in the entire month.",
-        "porQueImporta": "Japan issues like few others, but reselling is another matter. It is one day on one market; still, it shows why it pays to ask how you get out before you get in."
-      },
-      "fuente": {
-        "nombre": "JAPAN-ST.jp, 26/12/2026",
-        "url": "https://japan-st.jp/articles/monthly-2026-12/",
-        "tipo": "medio"
-      },
-      "consultadaEl": "2026-12-27"
-    },
-    {
       "id": "aeat-software-fiscal-cripto-reportaje-2026-12-26",
       "fecha": "2026-12-26",
-      "seccion": "hoy",
+      "seccion": "importante",
       "categoria": "regulacion",
       "ambito": "España",
       "titulo": "Hacienda busca un programa para calcular tus criptomonedas",
@@ -259,7 +512,7 @@
     {
       "id": "sbi-jpysc-ethereum-circulacion-2026-12-25",
       "fecha": "2026-12-25",
-      "seccion": "hoy",
+      "seccion": "importante",
       "categoria": "producto",
       "ambito": "Mundo",
       "titulo": "Una moneda estable en yenes sale a Ethereum el 6 de enero",
@@ -280,124 +533,9 @@
       "consultadaEl": "2026-12-27"
     },
     {
-      "id": "showa-sbi-jpysc-maquinaria-nft-2026-12-25",
-      "fecha": "2026-12-25",
-      "seccion": "hoy",
-      "categoria": "producto",
-      "ambito": "Mundo",
-      "titulo": "Tres máquinas de obra, pagadas y entregadas en blockchain",
-      "tituloInformativo": "Showa Leasing prueba en una venta real el pago con JPYSC y el registro de la entrega con un NFT",
-      "resumen": "Dos empresas japonesas cerraron una venta real de tres máquinas de obra usadas por 13 millones de yenes. Se pagó con la moneda estable JPYSC y la entrega quedó apuntada con un NFT, un recibo digital único, después de confirmar el pago.",
-      "porQueImporta": "Es tokenización útil y sin promesas: menos papeleo en una compra corriente. Ojo, que el propio comunicado aclara que el NFT apunta la entrega, no da por sí solo la propiedad.",
-      "en": {
-        "titulo": "Three diggers, paid for and delivered on blockchain",
-        "tituloInformativo": "Showa Leasing tests payment in JPYSC and an NFT delivery record in a real sale",
-        "resumen": "Two Japanese companies closed a real sale of three used construction machines for 13 million yen. Payment was made in the JPYSC stablecoin and delivery was recorded with an NFT, a unique digital receipt, once payment was confirmed.",
-        "porQueImporta": "This is useful tokenisation without promises: less paperwork in an ordinary purchase. Note that the statement itself says the NFT records delivery; it does not grant ownership on its own."
-      },
-      "fuente": {
-        "nombre": "Showa Leasing, Tozai Boeki y SBI: comunicado del 25/12/2026",
-        "url": "https://www.s-l.co.jp/images/uploads/261225_sl_tz_jpysc_j.pdf",
-        "tipo": "empresa"
-      },
-      "consultadaEl": "2026-12-27"
-    },
-    {
-      "id": "sbi-digift-jym-monetario-yen-2026-12-25",
-      "fecha": "2026-12-25",
-      "seccion": "hoy",
-      "categoria": "producto",
-      "ambito": "Mundo",
-      "titulo": "Un monetario en yenes, abierto 24 horas. No para Europa",
-      "tituloInformativo": "SBI y DigiFT anuncian JYM, un fondo monetario en yenes en token",
-      "resumen": "El grupo japonés SBI quiere ofrecer desde el 15/1/2027 un fondo monetario en yenes en forma de token, JYM, a través de DigiFT en Singapur y con operaciones a cualquier hora. Quedan fuera los residentes en el Espacio Económico Europeo, España incluida, y los de EE. UU.",
-      "porQueImporta": "Los monetarios en token son casi todos en dólares; este abre la vía del yen. Todavía no se puede comprar, y el fondo no garantiza el capital.",
-      "en": {
-        "titulo": "A yen money fund, open 24 hours. Not for Europeans",
-        "tituloInformativo": "SBI and DigiFT announce JYM, a tokenised yen money market fund",
-        "resumen": "Japan’s SBI group wants to offer from 15/1/2027 a yen money market fund as a token, JYM, through DigiFT in Singapore, with dealing at any hour. Residents of the European Economic Area, Spain included, and of the US are excluded.",
-        "porQueImporta": "Tokenised money funds are almost all in dollars; this one opens the way for the yen. It cannot be bought yet, and the fund does not guarantee capital."
-      },
-      "fuente": {
-        "nombre": "SBI Global Asset Management: comunicado del 25/12/2026",
-        "url": "https://tdnet-pdf.kabutan.jp/20261225/140120261225504037.pdf",
-        "tipo": "empresa"
-      },
-      "consultadaEl": "2026-12-27"
-    },
-    {
-      "id": "htx-tron-inc-xstock-navidad-2026-12-25",
-      "fecha": "2026-12-25",
-      "seccion": "hoy",
-      "categoria": "mercado",
-      "ambito": "Mundo",
-      "titulo": "Wall Street cerró por Navidad. Este token siguió abierto",
-      "tituloInformativo": "HTX mantuvo abierta la negociación de un certificado sobre la acción de Tron Inc.",
-      "resumen": "Con el Nasdaq cerrado por Navidad, la plataforma HTX siguió negociando TRONx, un certificado que sigue el precio de la acción de Tron Inc. Cada uno está respaldado por una acción guardada, según HTX. Su precio puede separarse del de la acción.",
-      "porQueImporta": "Que un token no cierre nunca tiene truco: con la bolsa parada no hay precio de referencia y puedes pagar de más. Tampoco es la acción, ni la criptomoneda TRX.",
-      "en": {
-        "titulo": "Wall Street shut for Christmas. This token stayed open",
-        "tituloInformativo": "HTX kept trading open in a certificate on Tron Inc. shares",
-        "resumen": "With Nasdaq shut for Christmas, the HTX platform kept trading TRONx, a certificate that follows the price of Tron Inc. shares. Each one is backed by a share held in custody, according to HTX. Its price can drift from the share’s.",
-        "porQueImporta": "A token that never closes has a catch: with the exchange shut there is no reference price and you may overpay. Nor is it the share itself, or the TRX cryptocurrency."
-      },
-      "fuente": {
-        "nombre": "HTX: publicación del 25/12/2026",
-        "url": "https://www.htx.com/news/us-stocks-are-closed-for-christmas-how-is-tron-traded-on-huo-DIAdnoJKH/",
-        "tipo": "empresa"
-      },
-      "consultadaEl": "2026-12-27"
-    },
-    {
-      "id": "vietnam-sbi-fpt-gelex-vixex-2026-12-25",
-      "fecha": "2026-12-25",
-      "seccion": "hoy",
-      "categoria": "mercado",
-      "ambito": "Mundo",
-      "titulo": "Vietnam prepara su mercado digital y Japón quiere el 49 %",
-      "tituloInformativo": "SBI, FPT, GELEX y VIXEX firman un acuerdo; SBI aspira al 49 % de VIXEX",
-      "resumen": "El grupo japonés SBI, las vietnamitas FPT y GELEX y la plataforma VIXEX han firmado un acuerdo de colaboración. SBI aspira a quedarse con el 49 % de VIXEX, si lo aprueban las autoridades. VIXEX es una de las cinco empresas que pasaron el primer filtro para operar en Vietnam.",
-      "porQueImporta": "Asia sigue repartiéndose el mercado digital antes de que abra. Por ahora es un acuerdo: ni la compra está cerrada, ni VIXEX tiene permiso definitivo, ni hay nada que contratar.",
-      "en": {
-        "titulo": "Vietnam readies its digital market; Japan wants 49%",
-        "tituloInformativo": "SBI, FPT, GELEX and VIXEX sign an agreement; SBI aims for 49% of VIXEX",
-        "resumen": "Japan’s SBI group, Vietnam’s FPT and GELEX and the VIXEX platform have signed a cooperation agreement. SBI aims to take 49% of VIXEX if the authorities approve. VIXEX is one of five companies that passed the first screening to operate in Vietnam.",
-        "porQueImporta": "Asia keeps dividing up the digital market before it opens. For now it is an agreement: the purchase is not closed, VIXEX has no final licence and there is nothing to sign up for."
-      },
-      "fuente": {
-        "nombre": "FPT: comunicado del 25/12/2026",
-        "url": "https://fpt.com/en/news/sbi-holdings-fpt-gelex-and-vixex-collaborate-to-advance-blockchain-technology-and-digital-finance",
-        "tipo": "empresa"
-      },
-      "consultadaEl": "2026-12-27"
-    },
-    {
-      "id": "banco-japon-sandbox-dinero-central-onchain-2026-12-24",
-      "fecha": "2026-12-24",
-      "seccion": "hoy",
-      "categoria": "regulacion",
-      "ambito": "Mundo",
-      "titulo": "El Banco de Japón ensaya pagar tokens con dinero oficial",
-      "tituloInformativo": "El banco central cuenta cómo avanza su entorno de pruebas para liquidar activos tokenizados",
-      "resumen": "El Banco de Japón ha publicado cómo van sus pruebas para pagar activos en token con dinero del banco central. Conecta su red de ensayo con las de los bancos que quieren participar y usa dinero ficticio, solo para probar.",
-      "porQueImporta": "Si un token y su pago cambian de manos a la vez, nadie se queda a medias. Hoy es un ensayo: no hay yen digital para el público ni fecha para que lo haya.",
-      "en": {
-        "titulo": "Bank of Japan tests paying for tokens with official money",
-        "tituloInformativo": "The central bank reports on its test environment for settling tokenised assets",
-        "resumen": "The Bank of Japan has published how its tests are going for paying for tokenised assets with central bank money. It links its test network to those of banks that want to take part and uses dummy money, for testing only.",
-        "porQueImporta": "If a token and its payment change hands at the same time, nobody is left halfway. Today it is a trial: there is no digital yen for the public, nor a date for one."
-      },
-      "fuente": {
-        "nombre": "Banco de Japón: informe del 24/12/2026",
-        "url": "https://www.boj.or.jp/paym/digital/dig261224a1.pdf",
-        "tipo": "organismo"
-      },
-      "consultadaEl": "2026-12-27"
-    },
-    {
       "id": "tesoro-genius-act-regimen-estatal-transicion-2026-12-23",
       "fecha": "2026-12-23",
-      "seccion": "hoy",
+      "seccion": "importante",
       "categoria": "regulacion",
       "ambito": "Mundo",
       "titulo": "EE. UU. da hasta un año a las monedas estables ya activas",
@@ -416,144 +554,6 @@
         "tipo": "regulador"
       },
       "consultadaEl": "2026-12-27"
-    },
-    {
-      "id": "corea-cuatro-casas-valores-token-2026-12-24",
-      "fecha": "2026-12-24",
-      "seccion": "importante",
-      "categoria": "mercado",
-      "ambito": "Mundo",
-      "titulo": "Cuatro casas de bolsa coreanas se unen para vender tokens",
-      "tituloInformativo": "KB, Hanwha, Samsung y Eugene firman un acuerdo sobre valores tokenizados",
-      "resumen": "KB, Hanwha, Samsung y Eugene, cuatro casas de valores de Corea del Sur, anunciaron el 24/12 un acuerdo: compartir su red blockchain, buscar y emitir juntas valores en token y que cada una pueda ofrecer los de las otras. También mirarán cómo conectarse con mercados de fuera.",
-      "porQueImporta": "Si sale adelante, un valor en token de una casa llegaría a los clientes de las otras tres. Es un acuerdo de colaboración: el reparto de tareas aún se tiene que firmar y no hay productos ni fechas.",
-      "en": {
-        "titulo": "Four Korean brokers team up to sell tokenised assets",
-        "tituloInformativo": "KB, Hanwha, Samsung and Eugene sign an agreement on tokenised securities",
-        "resumen": "KB, Hanwha, Samsung and Eugene, four South Korean securities firms, announced an agreement on 24/12: share their blockchain network, find and issue tokenised securities together, and let each one offer the others’ products. They will also look at links with markets abroad.",
-        "porQueImporta": "If it goes ahead, one firm’s tokenised security would reach the clients of the other three. It is a cooperation agreement: who does what still has to be signed, and there are no products or dates."
-      },
-      "fuente": {
-        "nombre": "Newspim (Corea del Sur), 24/12/2026",
-        "url": "https://newspim.com/news/view/20261224000198",
-        "tipo": "medio"
-      },
-      "consultadaEl": "2026-12-24"
-    },
-    {
-      "id": "touchstone-d-square-sapporo-emision-completada-2026-12-24",
-      "fecha": "2026-12-24",
-      "seccion": "importante",
-      "categoria": "producto",
-      "ambito": "Mundo",
-      "titulo": "Un edificio médico de Sapporo ya está repartido en tokens",
-      "tituloInformativo": "Touchstone completa la emisión de D-Square Shin Sapporo por 2.977 millones de yenes",
-      "resumen": "Touchstone ha completado la oferta de D-Square Shin Sapporo, un edificio de consultas y oficinas: 31.010 participaciones en token por 2.977 millones de yenes. El plazo previsto es de unos 5 años. Estaba en el radar de RWAdar y salió el 24/12, al cerrarse.",
-      "porQueImporta": "La venta terminó: ya no se puede suscribir. Ahora piden que se negocie en START, un mercado japonés de estos valores; si no lo admiten, salir antes de tiempo será más difícil.",
-      "en": {
-        "titulo": "A Sapporo medical building is now split into tokens",
-        "tituloInformativo": "Touchstone completes the D-Square Shin Sapporo issue for 2.977 billion yen",
-        "resumen": "Touchstone has completed the offering of D-Square Shin Sapporo, a building with clinics and offices: 31,010 tokenised units for 2.977 billion yen. The planned term is about 5 years. It was on RWAdar’s radar and came off on 24/12 when it closed.",
-        "porQueImporta": "The sale is over: you can no longer subscribe. They now plan to apply for trading on START, a Japanese market for these securities; if it is not admitted, leaving early will be harder."
-      },
-      "fuente": {
-        "nombre": "Touchstone Capital Management: comunicado del 24/12/2026",
-        "url": "https://prtimes.com/main/html/rd/p/000000004.000194841.html",
-        "tipo": "empresa"
-      },
-      "consultadaEl": "2026-12-24"
-    },
-    {
-      "id": "ondo-asset-management-one-etf-japon-2026-12-23",
-      "fecha": "2026-12-23",
-      "seccion": "importante",
-      "categoria": "producto",
-      "ambito": "Mundo",
-      "titulo": "Japón quiere sus ETF en token. Los japoneses, fuera",
-      "resumen": "La gestora japonesa Asset Management One y Ondo han firmado un acuerdo para estudiar cómo llevar sus ETF a blockchain. Es un memorando: no hay producto, fecha ni condiciones. Se dirige a residentes de fuera de Japón y de EE. UU., porque la plataforma de Ondo no admite a los de esos dos países.",
-      "porQueImporta": "Es la segunda gran gestora asiática que se acerca a Ondo este mes, tras la coreana Hanwha. Un acuerdo de estudio no es un lanzamiento: hoy no se puede comprar nada.",
-      "en": {
-        "titulo": "Japan wants its ETFs as tokens. Not for the Japanese",
-        "resumen": "Japanese manager Asset Management One and Ondo have signed an agreement to explore taking its ETFs onto a blockchain. It is a memorandum: there is no product, date or terms. It targets residents outside Japan and the US, because Ondo’s platform does not admit residents of those two countries.",
-        "porQueImporta": "It is the second large Asian manager to approach Ondo this month, after Korea’s Hanwha. An agreement to explore is not a launch: there is nothing to buy today.",
-        "tituloInformativo": "Asset Management One and Ondo sign an agreement to explore tokenising Japanese ETFs"
-      },
-      "fuente": {
-        "nombre": "Asset Management One: comunicado del 23/12/2026",
-        "url": "https://www.am-one.co.jp/pdf/news/535/20261223_NewsRelease.pdf",
-        "tipo": "empresa"
-      },
-      "consultadaEl": "2026-12-24",
-      "tituloInformativo": "Asset Management One y Ondo firman un acuerdo para estudiar la tokenización de ETF japoneses"
-    },
-    {
-      "id": "paris-acciones-tokenizadas-2030-informe-2026-12-23",
-      "fecha": "2026-12-23",
-      "seccion": "importante",
-      "categoria": "regulacion",
-      "ambito": "UE",
-      "titulo": "París quiere ser la bolsa de las acciones en token en 2030",
-      "resumen": "Un grupo de trabajo del sector financiero francés propone que París sea un centro de acciones tokenizadas en 2030. Su informe, publicado por el Tesoro, el Banco de Francia y la AMF, hace 17 recomendaciones: pide que el régimen piloto de la UE sea permanente y que los países reconozcan igual estos valores.",
-      "porQueImporta": "Son propuestas, no normas. Pero señalan lo que falta para comprar una acción en token con los mismos derechos en toda la UE: una ley común.",
-      "en": {
-        "titulo": "Paris wants to be the home of tokenised shares by 2030",
-        "resumen": "A working group from France’s financial industry proposes making Paris a hub for tokenised shares by 2030. Its report, published by the Treasury, the Bank of France and the AMF, makes 17 recommendations: it asks for the EU pilot regime to become permanent and for countries to recognise these securities alike.",
-        "porQueImporta": "These are proposals, not rules. But they point to what is missing before a tokenised share carries the same rights across the EU: a common law.",
-        "tituloInformativo": "French working group proposes making Paris a hub for tokenised shares by 2030"
-      },
-      "fuente": {
-        "nombre": "Cointelegraph en español, 23/12/2026",
-        "url": "https://cointelegraph.es/news/paris-tokenized-stock-hub-2030-working-group",
-        "tipo": "medio"
-      },
-      "consultadaEl": "2026-12-24",
-      "tituloInformativo": "Un grupo de trabajo francés propone convertir París en un centro de acciones tokenizadas para 2030"
-    },
-    {
-      "id": "vaneck-vltxx-vault-superstate-2026-12-22",
-      "fecha": "2026-12-22",
-      "seccion": "importante",
-      "categoria": "producto",
-      "ambito": "Mundo",
-      "titulo": "VanEck abre un fondo en token desde 1.000 dólares",
-      "resumen": "VanEck lanzó el 22/12 VLTXX, un fondo monetario registrado en EE. UU. que tiene efectivo, deuda pública y repos. Cada token VAULT es una participación y se entra desde 1.000 dólares en la plataforma de Superstate. Busca mantener 1 dólar por participación, pero no lo asegura: se puede perder dinero.",
-      "porQueImporta": "Otros fondos parecidos piden 100.000 dólares o más. No está confirmado que se pueda contratar desde España: su ficha en RWAdar lo dice.",
-      "en": {
-        "titulo": "VanEck opens a tokenised fund from 1,000 dollars",
-        "resumen": "On 22/12 VanEck launched VLTXX, a US-registered money market fund holding cash, government debt and repos. Each VAULT token is one share, with a 1,000 dollar minimum on Superstate’s platform. It seeks to keep a 1 dollar share price but cannot assure it: you can lose money.",
-        "porQueImporta": "Similar funds ask for 100,000 dollars or more. Access from Spain is not confirmed: its RWAdar page says so.",
-        "tituloInformativo": "VanEck launches its tokenised money market fund VLTXX with Superstate, represented by the VAULT token"
-      },
-      "fuente": {
-        "nombre": "VanEck: comunicado del 22/12/2026",
-        "url": "https://www.vaneck.com/us/en/press-releases/vaneck-launches-tokenized-money-market-fund-vltxx-deepening-its-capabilities-where-traditional-and-digital-assets-converge",
-        "tipo": "empresa"
-      },
-      "consultadaEl": "2026-12-24",
-      "tituloInformativo": "VanEck lanza con Superstate su fondo monetario tokenizado VLTXX, representado por el token VAULT"
-    },
-    {
-      "id": "cnmv-clones-astralis-alantra-diciembre-2026",
-      "fecha": "2026-12-21",
-      "seccion": "importante",
-      "categoria": "riesgo",
-      "ambito": "España",
-      "titulo": "¿Tu asesor es el de verdad? La CNMV avisa de tres clones",
-      "resumen": "La CNMV avisó el 21/12 de una web que imita a Astralis Financial Services y, el 14/12, de otras dos que copian los nombres de Alantra e Investors Gate. Las firmas auténticas no tienen relación con esas webs. En las mismas fechas advirtió de otras seis entidades no registradas.",
-      "porQueImporta": "Un clon usa el nombre y el número de registro de una entidad real. Antes de enviar dinero, busca la web oficial en el registro de la CNMV y llama al teléfono que consta allí.",
-      "en": {
-        "titulo": "Is your adviser the real one? Spain warns of three clones",
-        "resumen": "On 21/12 the CNMV warned of a website imitating Astralis Financial Services and, on 14/12, of two others copying the Alantra and Investors Gate names. The genuine firms have no link to those websites. On the same dates it also warned of six other unregistered entities.",
-        "porQueImporta": "A clone uses the name and registration number of a real firm. Before sending money, look up the official website in the CNMV register and call the phone number listed there.",
-        "tituloInformativo": "Spain’s CNMV warns of websites posing as registered firms, on 14 and 21 December"
-      },
-      "fuente": {
-        "nombre": "CNMV: listado de advertencias (14 y 21/12/2026)",
-        "url": "https://www.cnmv.es/portal/ResultadoBusqueda?tipo=1&lang=es",
-        "tipo": "regulador"
-      },
-      "consultadaEl": "2026-12-24",
-      "tituloInformativo": "La CNMV advierte de webs que se hacen pasar por entidades registradas, el 14 y el 21 de diciembre"
     }
   ]
 }

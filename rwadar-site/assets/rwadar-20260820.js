@@ -4043,6 +4043,7 @@ async function alDia(){
    CATALOGO_SIN_COMPROBAR=true;
    refrescarVigenciaOfertas();throw error;
   }
+  if(typeof conTituloVigente==='function')nE.forEach(conTituloVigente);
   const nF=f.map(descarteRemoto).sort((a,b)=>a.n.localeCompare(b.n,'es'));
   recordarManifiestoCatalogoV2(nP);
   const caducadoRemoto=edadLoteDias(fecha)>r[0].vigencia_lote_dias;
@@ -4111,7 +4112,15 @@ function pintarCierreCatalogo(){
  rellenaRegiones();
  resetAll();
 }
+/* Una oferta principal con la revisión vencida o sin cifras en la base no conserva su título comercial (28/12/2026): se
+   llama solo por lo que es, en la tarjeta, la ficha, compartir y los rótulos. La regla es la de ficha-editorial. */
+function conTituloVigente(o){
+ const m=typeof RWAdarFichaEditorial!=='undefined'?RWAdarFichaEditorial:null;
+ if(m&&m.tituloVigente&&o)o.titulo=m.tituloVigente(o,estadoVigenciaLocal(o).clase==='caducado');
+ return o;
+}
 function refrescarVigenciaOfertas(){
+ if(!MODO_LOCAL_SEGURO&&typeof conTituloVigente==='function')EMI.forEach(conTituloVigente);
  if(MODO_LOCAL_SEGURO){
   if(ESCAPARATE_LOCAL)pintarEscaparateLocal();
  }else{

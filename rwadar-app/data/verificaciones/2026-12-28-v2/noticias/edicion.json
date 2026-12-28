@@ -1,0 +1,59 @@
+{
+ "fecha": "2026-12-28",
+ "nota": "Edición del 28/12/2026 con el documento maestro de la dirección: 12 piezas, todas en «hoy» con la fecha de su fuente; una es del 27/12.",
+ "documento": "RWAdar_2026-12-28_Investigacion_Maestra_V2_Claude.md, noticias N01 a N12",
+ "entra": [
+  "marex-nomura-laser-digital-tokenizacion-2026-12-28",
+  "corea-fsc-seguridad-postcuantica-2026-12-28",
+  "bitcoin-regscript-rubin-alpha-2026-12-28",
+  "espana-mica-supervision-cuentas-afectadas-2026-12-28",
+  "japon-plan-finanzas-onchain-presupuesto-2026-12-28",
+  "corea-renovables-seminario-sto-kbipa-2026-12-28",
+  "corea-kis-rating-bonos-tokenizados-2026-12-28",
+  "corea-fiu-bloqueo-nueve-operadores-2026-12-28",
+  "ghana-stanbic-tokenizacion-claridad-regulatoria-2026-12-28",
+  "nhn-kcp-patente-cupon-tokenizado-2026-12-28",
+  "mexico-stablecoins-pagos-empresas-2026-12-28",
+  "banco-corea-politica-2027-depositos-bonos-tokenizados-2026-12-27"
+ ],
+ "sale": [
+  "japon-st-balance-diciembre-liquidez-2026-12-26",
+  "showa-sbi-jpysc-maquinaria-nft-2026-12-25",
+  "sbi-digift-jym-monetario-yen-2026-12-25",
+  "htx-tron-inc-xstock-navidad-2026-12-25",
+  "vietnam-sbi-fpt-gelex-vixex-2026-12-25",
+  "banco-japon-sandbox-dinero-central-onchain-2026-12-24",
+  "corea-cuatro-casas-valores-token-2026-12-24",
+  "touchstone-d-square-sapporo-emision-completada-2026-12-24",
+  "ondo-asset-management-one-etf-japon-2026-12-23",
+  "paris-acciones-tokenizadas-2030-informe-2026-12-23",
+  "vaneck-vltxx-vault-superstate-2026-12-22",
+  "cnmv-clones-astralis-alantra-diciembre-2026"
+ ],
+ "bajanAImportante": [
+  "corea-sto-organizaciones-mercado-febrero-2026-12-27",
+  "aktionariat-daks-liquidez-2026-12-27",
+  "robinhood-chain-usar-prima-domingo-2026-12-27",
+  "kraken-xstocks-chips-nvidia-amd-diciembre-2026-12-27",
+  "oro-token-xaut-paxg-navidad-2026-12-27",
+  "corea-cripto-corporativa-retraso-2026-12-27",
+  "bitcoin-exposicion-cuanti-glassnode-2026-12-27",
+  "colombia-ley-2646-normalizacion-cripto-2026-12-24",
+  "reental-entrevista-2026-12-26",
+  "aeat-software-fiscal-cripto-reportaje-2026-12-26",
+  "sbi-jpysc-ethereum-circulacion-2026-12-25",
+  "tesoro-genius-act-regimen-estatal-transicion-2026-12-23"
+ ],
+ "fuentesBloqueadas": [
+  {
+   "url": "https://www.streetinsider.com/Globe%2BNewswire/Marex%2Bagrees%2Bto%2Bacquire%2Binstitutional%2Bdigital%2Basset%2Bplatform%2BLaser%2BDigital%2Bto%2Bexpand%2Bits%2Bprime%2Bservices%2Boffering/27515024.html",
+   "http": 403,
+   "nota": "No se elude: la noticia de Marex va con The Block y la portada de Marex."
+  },
+  {
+   "url": "https://www.kantei.go.jp/jp/kakugi/2026/kakugi-2026122501.html",
+   "http": 404,
+   "nota": "El plan japonés va con NADA NEWS."
+  }
+ ]
+}

@@ -217,6 +217,8 @@
     'spiko-smart-cash-dolar': '0,25 % al año, más hasta 0,10 %', 'spiko-smart-cash-euro': '0,25 % al año, más hasta 0,10 %',
     'spiko-smart-cash-franco-suizo': '0,15 % al año, más hasta 0,10 %', 'spiko-smart-cash-libra': '0,25 % al año, más hasta 0,10 %',
     'monetae-hencorp-opportunity-token': '0,50 % al año', 'monetae-lunker1i-aria-utila': 'Sin comisión de compra; 0,25 % al revender',
+    'securitize-arkvx': '2 % al entrar y 3,49 % al año',
+    'securitize-stocks-cet': '0,10 % o 2 %, según el documento',
     'securitize-hlscope': '2,00 % al año, más 2,51 % del fondo', 'spiko-cash-carry-eur': '0,10 % y 1,00 % al año, más 25 % del exceso',
     'spiko-cash-carry-usd': '0,10 % y 1,00 % al año, más 25 % del exceso', 'stake-us-healthcare-assets-stk-gfh-hcf5': '1,50 % al entrar y 0,50 % al año, más IVA',
     'superstate-aprime': 'Hasta 0,35 % al año', 'superstate-invesco-iroxx': '0,20 % neto al año',
@@ -240,6 +242,7 @@
     'spiko-letras-del-tesoro-euro': [null, 0.25, null], 'spiko-letras-del-tesoro-libra': [null, 0.25, null],
     'spiko-smart-cash-dolar': [0, 0.35, 0], 'spiko-smart-cash-euro': [0, 0.35, 0], 'spiko-smart-cash-libra': [0, 0.35, 0], 'spiko-smart-cash-franco-suizo': [0, 0.25, 0],
     'monetae-hencorp-opportunity-token': [null, 0.5, null], 'monetae-lunker1i-aria-utila': [0, 0, 0.25],
+    'securitize-arkvx': [2, 3.49, null],
     'securitize-hlscope': [null, 4.51, null], 'spiko-cash-carry-eur': [0, 1.1, 0, 'Aparte, el 25 % de lo que supere al €STR.'],
     'spiko-cash-carry-usd': [0, 1.1, 0, 'Aparte, el 25 % de lo que supere al SOFR.'], 'stake-us-healthcare-assets-stk-gfh-hcf5': [1.5, 0.5, null, 'Aparte, el IVA del 5 % y los gastos del fondo.'],
     'superstate-aprime': [null, 0.35, null], 'superstate-invesco-iroxx': [null, 0.2, null],
@@ -269,14 +272,25 @@
     return Boolean(hoy && caduca && hoy <= caduca) && o.estadoRevision !== 'fuentes_en_conflicto' &&
       (!esPrincipal(o) || o.estadoRevision === 'actual') && !sinCifrasEnLaBase(o);
   }
+  /* El título de una oferta principal sin condiciones vigentes (28/12/2026): el comercial llevaba cifras y un «en captación»
+     que ya nadie había vuelto a leer. Vencida la revisión se dice solo qué es; no significa que la oferta haya cerrado.
+     `forzar` es para cuando ya se sabe que la base no da sus cifras (la caché de la app). */
+  const TITULOS_NEUTROS = Object.freeze({
+    'liqi-creditos-empresas': 'Liqi · créditos a empresas tokenizados', 'dbs-oro-fisico-tokenizado': 'DBS · oro físico tokenizado',
+    'hashkey-jx-sbi-dividendo-japon': 'HashKey · JX, token sobre acciones japonesas', 'mtbill': 'mTBILL',
+  });
+  const tituloNeutro = o => TITULOS_NEUTROS[o.slug] || texto(o.plataformaNombre || o.plataforma) + ' · ' + texto(o.categoria);
+  function tituloVigente(o, forzar = false) {
+    return o && esPrincipal(o) && (forzar || sinCifrasEnLaBase(o)) ? tituloNeutro(o) : o && o.titulo;
+  }
   function paraComparar(o, ahora = new Date()) {
     if (condicionesVigentes(o, ahora)) return o;
     const {coste, ...resto} = o;
     void coste;
-    return {...resto, vigente: false, titulo: texto(o.plataforma) + ' · ' + texto(o.categoria) + ' (por volver a comprobar)', minimo: '', salida: '', costes: '',
+    return {...resto, vigente: false, titulo: tituloNeutro(o) + ' (por volver a comprobar)', minimo: '', salida: '', costes: '',
       documentacion: {disponibilidad: null}};
   }
-  const api = {sinCifrasEnLaBase, condicionesVigentes, paraComparar, costeCorto, COSTES_CORTOS, COSTES_PARTES, costePartes, costeEnEuros, resumenOferta, rotuloReferencia, rotuloTraducible, idiomaCita};
+  const api = {tituloNeutro, tituloVigente, sinCifrasEnLaBase, condicionesVigentes, paraComparar, costeCorto, COSTES_CORTOS, COSTES_PARTES, costePartes, costeEnEuros, resumenOferta, rotuloReferencia, rotuloTraducible, idiomaCita};
   if (typeof module === 'object' && module.exports) module.exports = api;
   if (raiz) raiz.RWAdarFichaEditorial = api;
 })(typeof globalThis === 'object' ? globalThis : this);

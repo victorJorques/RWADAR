@@ -2841,6 +2841,126 @@
      "sha256": "e33987f76b4dcc8cead4d594bdc39e0906f9789bdd0082f63e90997b1f3fbf2b"
     }
    }
+  },
+  "accra-oficinas-dia": {
+   "modelo": "realvisxl-documental",
+   "licencia": "CreativeML Open RAIL++-M",
+   "concepto": "edificios de oficinas modernos entre árboles en una ciudad de África occidental, de día",
+   "prompt": "Modern mid-rise office buildings among palm and rain trees in Accra Ghana, wide clean avenue, bright hazy daylight, empty pavement, no signs, no text",
+   "encuadre": "50% 50%",
+   "temas": [
+    "internacional",
+    "fondos-monetarios"
+   ],
+   "semilla": 4501,
+   "bytes": 127872,
+   "sha256": "42394fe1844523b3b29c142015a43389fcfe47be2199524626d9fb1c18e46343",
+   "variantes": {
+    "480": {
+     "bytes": 25498,
+     "sha256": "8347cbd5235646833402942761d76db18a1ddf8a2f82c0e836bbedaa1e878956"
+    },
+    "960": {
+     "bytes": 65966,
+     "sha256": "d5ef14d989cca8507ca4b604a0d90351b8a598811c5daf5e104443cb1cb54318"
+    }
+   }
+  },
+  "ciudad-mexico-avenida-dia": {
+   "modelo": "realvisxl-documental",
+   "licencia": "CreativeML Open RAIL++-M",
+   "concepto": "una avenida ancha con árboles y torres de oficinas en una gran ciudad mexicana, de día",
+   "prompt": "Wide tree-lined avenue with glass office towers in Mexico City, jacaranda trees, clear morning light, empty pavement, no signs, no text",
+   "encuadre": "50% 50%",
+   "temas": [
+    "internacional",
+    "pagos-stablecoins"
+   ],
+   "semilla": 4502,
+   "bytes": 155646,
+   "sha256": "59989a950d6d5c30a2c4b024cdef4189699e22e2c1bb1dacbce7b5b6632b599b",
+   "variantes": {
+    "480": {
+     "bytes": 30014,
+     "sha256": "ba1c02049a574739cbcdf953aee7dce28ce6d13aa2f9151284cac9b54dd03c77"
+    },
+    "960": {
+     "bytes": 86604,
+     "sha256": "91e40539f16b0559752534c0412fb2d7d728cf26ee50be402afcd42f4ab1463b"
+    }
+   }
+  },
+  "japon-puerto-logistica-dia": {
+   "modelo": "realvisxl-documental",
+   "licencia": "CreativeML Open RAIL++-M",
+   "concepto": "grúas y contenedores en un puerto japonés con la ciudad al fondo, de día",
+   "prompt": "Container cranes and stacked plain containers at a Japanese harbour, city skyline and hills behind, calm water, clear morning, no signs, no text",
+   "encuadre": "50% 50%",
+   "temas": [
+    "internacional",
+    "emisiones-infraestructura"
+   ],
+   "semilla": 4503,
+   "bytes": 114614,
+   "sha256": "e856cfa02435c3a03168dd03ef4ca7bbf796121d06018c43460c73bf948b6497",
+   "variantes": {
+    "480": {
+     "bytes": 25410,
+     "sha256": "ef51aa8710db542def7f61f84b90de09cad6614775c199eeb7c02cb341aba7b2"
+    },
+    "960": {
+     "bytes": 60638,
+     "sha256": "a5a586162027527ba42097e40d973c692bd205ad021dcfe450ee98263a8b04f9"
+    }
+   }
+  },
+  "seul-edificio-oficial-dia": {
+   "modelo": "realvisxl-documental",
+   "licencia": "CreativeML Open RAIL++-M",
+   "concepto": "un edificio oficial moderno de piedra y cristal con jardín en una ciudad coreana, de día",
+   "prompt": "Modern government office building of pale stone and glass in Seoul, landscaped forecourt with pine trees, mountain behind, clear winter morning, no signs, no text",
+   "encuadre": "50% 50%",
+   "temas": [
+    "internacional",
+    "ciberseguridad"
+   ],
+   "semilla": 4504,
+   "bytes": 97990,
+   "sha256": "417bf2ea002c00fe31a178f44ef0a458f3c1fcb7e4ba156da4f3699db9717757",
+   "variantes": {
+    "480": {
+     "bytes": 18500,
+     "sha256": "3ef80cd9b5ab71308f5da6fb0df746f528057d8b3cd0a6e69eaa808b8afaff1a"
+    },
+    "960": {
+     "bytes": 48852,
+     "sha256": "aa9a1bba30c3379ee6fcf3b57e6a79c5a6993f1ffd441e92ce7771ad8d923462"
+    }
+   }
+  },
+  "seul-banco-central-dia": {
+   "modelo": "realvisxl-documental",
+   "licencia": "CreativeML Open RAIL++-M",
+   "concepto": "la fachada de piedra clara de un gran edificio bancario junto a una torre moderna en una ciudad coreana, de día",
+   "prompt": "Pale stone historic bank building with a dome beside a modern office tower in central Seoul, wide empty plaza, soft winter daylight, no signs, no text",
+   "encuadre": "50% 50%",
+   "temas": [
+    "bancos",
+    "internacional"
+   ],
+   "semilla": 4505,
+   "bytes": 105430,
+   "sha256": "a400a0f42ab1c579947864157749bc297b9027693e64d4ee096a80b6a84f1c16",
+   "variantes": {
+    "480": {
+     "bytes": 20838,
+     "sha256": "5f49f09fc5157c8966e64f65ecad8a68d48462c41fe159a22d5eb63a63f8a019"
+    },
+    "960": {
+     "bytes": 55222,
+     "sha256": "16ed9b7ff39fa98207cd559b20630c6c490bad109e2ea6470bc456417d6dcf16"
+    }
+   }
   }
  }
 }

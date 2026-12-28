@@ -11,7 +11,7 @@ const { validarLotePublicoV2, MANIFIESTO_CATALOGO_V2 } = require('./rwadar-movil
 const permitidas = require('./rwadar-fichas-manifiesto');
 const { cargarActivosEditoriales } = require('./rwadar-ofertas-editoriales');
 const { paginasAcademy } = require('./rwadar-academy');
-const { resumenOferta, sinCifrasEnLaBase, costeCorto, costePartes, costeEnEuros, rotuloReferencia } = require('./rwadar-movil/lib/ficha-editorial');
+const { resumenOferta, sinCifrasEnLaBase, tituloVigente, costeCorto, costePartes, costeEnEuros, rotuloReferencia } = require('./rwadar-movil/lib/ficha-editorial');
 const DISPONIBILIDAD = require('./rwadar-movil/lib/disponibilidad-pais');
 // Transparencia de cada oferta (validada por rwadar-editorial-source/ofertas/transparencia.mjs).
 const TRANSPARENCIA = JSON.parse(fs.readFileSync(path.join(__dirname,'rwadar-editorial-source/ofertas/transparencia.json'),'utf8'));
@@ -448,8 +448,15 @@ function indicePlataformas(c) {
     ruta:'/plataformas/',contenido,revision:c.revision});
 }
 
+/* Lo que lee una persona: sin etiquetas, guiones ni la fecha del enlace de la hoja de estilos. */
+const textoVisible = html => ((/<title>[^<]*/.exec(html) || [''])[0]+' '+(/<main[\s\S]*<\/main>/.exec(html) || [html])[0])
+  .replace(/<(script|style)[\s\S]*?<\/\1>/g,' ').replace(/<[^>]+>/g,' ').replace(/\s+/g,' ').trim();
+
 function construirSalidas({catalogo, paginasPermitidas = permitidas, sinIngles = false} = {}) {
   const c = catalogo ? validarCatalogoSnapshot(catalogo,{paginasPermitidas}) : leerCatalogo();
+  /* Lo que la base ya da sin cifras tampoco lleva su título comercial (28/12/2026): H1, title, Open Graph, datos
+     estructurados, índices, migas y compartir salen de aquí. La página de la ficha hace lo mismo si vence después. */
+  c.ofertas = c.ofertas.map(o=>({...o,titulo:tituloVigente(o)}));
   validarRutasCatalogo(c,paginasPermitidas);
   const fotos = new Map(cargarActivosEditoriales(RAIZ).fichas.map(f=>[f.slug,f]));
   const salidas = new Map();
@@ -494,8 +501,15 @@ function construirSalidas({catalogo, paginasPermitidas = permitidas, sinIngles =
   // Lo que usa el menú de país de la cabecera única.
   salidas.set(CABECERA.DATOS,CABECERA.datosCabecera(c));
   salidas.set(COMPARTIDO,fs.readFileSync(path.join(RAIZ,'rwadar-movil/lib/ficha-editorial.js'),'utf8'));
-  const originales=fs.readFileSync(path.join(SITIO,'sitemap.xml'),'utf8').replace(/\s*<!--fichas:ini-->[\s\S]*?<!--fichas:fin-->/,'');
-  const urls=[...salidas.keys()].filter(n=>n.endsWith('.html') && n!=='index.html').map(n=>'<url><loc>'+ORIGEN+'/'+n.slice(0,-5).replace(/(^|\/)index$/,'$1')+'</loc><lastmod>'+c.revision+'</lastmod></url>').join('\n');
+  /* lastmod (28/12/2026): cambia solo si cambia lo que se lee en la página; si no, se queda con el que tenía. */
+  const mapaAnterior=fs.readFileSync(path.join(SITIO,'sitemap.xml'),'utf8');
+  const fechaAnterior=new Map([...mapaAnterior.matchAll(/<loc>([^<]+)<\/loc>\s*<lastmod>([^<]+)<\/lastmod>/g)].map(m=>[m[1],m[2]]));
+  const originales=mapaAnterior.replace(/\s*<!--fichas:ini-->[\s\S]*?<!--fichas:fin-->/,'');
+  const urls=[...salidas.keys()].filter(n=>n.endsWith('.html') && n!=='index.html').map(n=>{
+    const loc=ORIGEN+'/'+n.slice(0,-5).replace(/(^|\/)index$/,'$1'), antes=fechaAnterior.get(loc), archivo=path.join(SITIO,n);
+    const igual=antes && fs.existsSync(archivo) && textoVisible(fs.readFileSync(archivo,'utf8'))===textoVisible(salidas.get(n));
+    return '<url><loc>'+loc+'</loc><lastmod>'+(igual || antes>c.revision ? antes : c.revision)+'</lastmod></url>';
+  }).join('\n');
   salidas.set('sitemap.xml',originales.replace('</urlset>','  <!--fichas:ini-->\n'+urls+'\n  <!--fichas:fin-->\n</urlset>'));
   return salidas;
 }

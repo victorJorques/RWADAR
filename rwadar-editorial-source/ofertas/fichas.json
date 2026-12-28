@@ -1,6 +1,6 @@
 {
  "versionEsquema": 1,
- "revisadoEl": "2026-12-18",
+ "revisadoEl": "2026-12-28",
  "nota": "Una entrada por ficha. «concepto» completa la frase «Ilustración editorial de …». Las escenas están en escenas.mjs; los pasos y el lugar se comprueban contra la fuente de la ficha (sin cifras, marcas ni promesas).",
  "fichas": [
   {
@@ -1210,6 +1210,77 @@
     "Vendes a otro inversor"
    ],
    "concepto": "una casa unifamiliar con porche en Davenport"
+  },
+  {
+   "slug": "securitize-arkvx",
+   "escena": "credito",
+   "lugar": "Estados Unidos",
+   "pasos": [
+    "Pagas en USDC a Securitize",
+    "ARK gestiona el fondo",
+    "Pides recompra cada trimestre"
+   ],
+   "concepto": "empresas tecnológicas, representadas por un taller de prototipos"
+  },
+  {
+   "slug": "securitize-arca-rcoin",
+   "escena": "tesoro",
+   "lugar": "Estados Unidos",
+   "pasos": [
+    "Securitize comprueba tu perfil",
+    "El fondo compra deuda pública",
+    "Sales con las recompras del fondo"
+   ],
+   "concepto": "deuda pública de EE. UU., representada por un edificio oficial"
+  },
+  {
+   "slug": "securitize-stocks-cet",
+   "escena": "credito",
+   "lugar": "Estados Unidos",
+   "pasos": [
+    "Pagas en USDC",
+    "Securitize guarda la acción",
+    "Vendes el token en horario de bolsa"
+   ],
+   "concepto": "grandes empresas de EE. UU., representadas por torres de oficinas"
+  },
+  {
+   "slug": "lofty-88-madison-ave-albany",
+   "escena": "edificio",
+   "op": {
+    "pisos": 3,
+    "mat": "ladrillo",
+    "semilla": 88
+   },
+   "lugar": "Albany · EE. UU.",
+   "pasos": [
+    "Compras participaciones",
+    "Se alquila por noches",
+    "Vendes a otro inversor"
+   ],
+   "concepto": "un edificio de ladrillo de varias viviendas en Albany"
+  },
+  {
+   "slug": "lofty-110-gardengate-dr-harvest",
+   "escena": "casa",
+   "lugar": "Harvest · EE. UU.",
+   "pasos": [
+    "Compras participaciones",
+    "La sociedad es dueña de la casa",
+    "Vendes a otro inversor"
+   ],
+   "concepto": "una casa de ladrillo de una planta con jardín en Alabama"
+  },
+  {
+   "slug": "lofty-723-12th-st-moline",
+   "escena": "casa",
+   "lugar": "Moline · EE. UU.",
+   "pasos": [
+    "Compras participaciones",
+    "La sociedad es dueña de la casa",
+    "Vendes a otro inversor"
+   ],
+   "concepto": "una casa de madera con porche en Illinois"
   }
  ]
 }

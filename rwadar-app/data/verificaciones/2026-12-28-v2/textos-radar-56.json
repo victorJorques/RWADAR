@@ -1,0 +1,48 @@
+{
+ "fecha": "2026-12-28",
+ "nota": "Texto base del radar (public.plataformas) de Stake, del 28/12/2026. Antes = lo que servía producción el 28/12 (lectura-publica/plataformas-v2.json); ahora = su primer producto, US Healthcare Assets, abierto desde el 24/12. Cada literal está en su copia, con hora y SHA-256 en fuentes/lecturas-textos-56.json. El inglés (ahoraEn) va a rwadar-editorial-source/plataformas/textos-en.json. Los bloques del radar no cambian hoy: no se pudo comprobar entero (zerocap.com, EX.IO y tohkn.com no se dejan leer). Generado por generar-56.py desde cambios-textos-publicos.json; no editar a mano.",
+ "plataformas": {
+  "stake": {
+   "nota": {
+    "antes": "Plataforma de inversión inmobiliaria de Dubái. Anuncia inmuebles de Dubái en tokens sobre Solana desde 2.000 AED (unos 545 USD), que en su web aún figuran como «próximamente».",
+    "ahora": "Stake RWA FZE (Dubái) ofrece tokens inmobiliarios con derechos económicos indirectos. Su primer producto identificado, US Healthcare Assets, abre suscripción según su documentación desde el 24/12/2026 y figura en el catálogo, con mínimo 500 USD. Sin salida anticipada al lanzamiento; la acuñación depende de condiciones de cierre. No consta admisión desde España.",
+    "ahoraEn": "Dubai-based Stake RWA FZE offers real-estate-linked tokens with indirect economic rights. Its US Healthcare Assets product has a public subscription window starting December 24, 2026, with a USD 500 minimum. No secondary market at launch; minting follows closing conditions. Access from Spain is unconfirmed.",
+    "motivo": "La nota decía que sus inmuebles en token figuraban como «próximamente»: desde el 24/12/2026 tiene un producto abierto, US Healthcare Assets, que ya está en el catálogo."
+   },
+   "fuentes": [
+    "https://cdn.getstake.com/whitepapers/us-healthcare-assets/whitepaper_en.pdf",
+    "https://getstake.com/us-tokenized-asset"
+   ],
+   "literales": [
+    {
+     "url": "https://cdn.getstake.com/whitepapers/us-healthcare-assets/whitepaper_en.pdf",
+     "literal": "The offer opens on 24 December 2026"
+    },
+    {
+     "url": "https://cdn.getstake.com/whitepapers/us-healthcare-assets/whitepaper_en.pdf",
+     "literal": "No secondary market for the Tokens is available at launch."
+    },
+    {
+     "url": "https://cdn.getstake.com/whitepapers/us-healthcare-assets/whitepaper_en.pdf",
+     "literal": "Tokens are not minted until the conditions in Section B.7 are met"
+    },
+    {
+     "url": "https://cdn.getstake.com/whitepapers/us-healthcare-assets/whitepaper_en.pdf",
+     "literal": "through the Tokens, indirect economic exposure"
+    },
+    {
+     "url": "https://cdn.getstake.com/whitepapers/us-healthcare-assets/whitepaper_en.pdf",
+     "literal": "They are not offered to residents of any jurisdiction excluded"
+    },
+    {
+     "url": "https://getstake.com/us-tokenized-asset",
+     "literal": "now open"
+    },
+    {
+     "url": "https://getstake.com/us-tokenized-asset",
+     "literal": "USD 500 (AED 1,840)."
+    }
+   ]
+  }
+ }
+}

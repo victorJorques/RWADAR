@@ -1,0 +1,10 @@
+{
+ "mercado-rwaxyz": {
+  "url": "https://app.rwa.xyz/",
+  "horaUtc": "2026-12-28T14:54:17Z",
+  "http": 200,
+  "archivo": "fuentes/mercado-rwaxyz.txt",
+  "sha256": "401044086ea6af8aac9396d48db2f90bb4f69f56f3d46edb3db5f117d4b2e4b5",
+  "nota": "texto visible con Chromium, sin sesión"
+ }
+}

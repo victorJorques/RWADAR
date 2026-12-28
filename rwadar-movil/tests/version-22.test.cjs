@@ -37,7 +37,7 @@ test('en Inicio no hay redes que no existen, avisos por tipo ni cifras del proto
 });
 
 /* La regla única de vigencia del comparador y la calculadora (27/12/2026): cuenta el día de España, no el UTC. */
-const { condicionesVigentes, paraComparar, sinCifrasEnLaBase } = require('../lib/ficha-editorial');
+const { condicionesVigentes, paraComparar, sinCifrasEnLaBase, tituloVigente, tituloNeutro } = require('../lib/ficha-editorial');
 const FILA = { slug: 'x', titulo: 'Oro desde 1 gramo, al 3 %', plataforma: 'DBS', categoria: 'Materias primas', coleccion: 'principales', estadoRevision: 'actual', caduca: '2026-12-31',
   minimo: '1 gramo de oro', salida: 'Venta 24/7', costes: 'Hasta el 3 %', coste: [0, 0, 0], adquiere: 'Un token.', documentacion: { disponibilidad: { admitidos: ['ES'] } } };
 
@@ -70,4 +70,24 @@ test('los datos publicados del comparador no llevan condiciones de lo que la bas
     assert.match(f.titulo, /por volver a comprobar/, s);
   }
   assert.ok(ofertas.every((o) => o.caduca && o.estadoRevision), 'cada fila lleva su último día y su estado');
+});
+
+/* 28/12/2026: Liqi, DBS y HashKey JX seguían con «en captación (20,98 % anual en reales)» o «desde 1 gramo» en el título. */
+test('sin cifras en la base, el título comercial se cambia por el neutro; lo vigente y la reventa conservan el suyo', () => {
+  const liqi = { slug: 'liqi-creditos-empresas', titulo: 'Liqi: 7 emisiones en captación (20,98 % anual en reales)', plataformaNombre: 'Liqi', categoria: 'Crédito privado', coleccion: 'principales', cifrasPendientes: true };
+  assert.equal(tituloVigente(liqi), 'Liqi · créditos a empresas tokenizados');
+  assert.equal(tituloVigente({ ...liqi, slug: 'otra' }), 'Liqi · Crédito privado');
+  assert.equal(tituloVigente({ ...liqi, cifrasPendientes: false }), liqi.titulo);
+  assert.equal(tituloVigente({ ...liqi, cifrasPendientes: false }, true), 'Liqi · créditos a empresas tokenizados');
+  assert.equal(tituloVigente({ ...liqi, coleccion: 'secundario' }, true), liqi.titulo);
+  for (const o of EMI.filter(sinCifrasEnLaBase)) {
+    assert.doesNotMatch(tituloNeutro(o), /\d+\s*%|captación|desde \d|abiert/i, o.slug);
+    for (const n of ['ofertas/' + o.slug + '.html', 'plataformas/' + o.plataformaSlug + '.html', 'ofertas/index.html']) {
+      const visible = fs.readFileSync(path.join(RAIZ, '..', 'rwadar-site', n), 'utf8').replaceAll('&amp;', '&');
+      if (tituloNeutro(o) !== o.titulo) assert.ok(!visible.includes(o.titulo), `${n}: queda el título comercial de ${o.slug}`);
+      assert.ok(visible.includes(tituloNeutro(o)), `${n}: falta el neutro de ${o.slug}`);
+    }
+  }
+  const acred = EMI.find((o) => o.slug === 'securitize-acred');
+  if (!sinCifrasEnLaBase(acred)) assert.equal(tituloVigente(acred), acred.titulo, 'ACRED, vigente, no se toca');
 });

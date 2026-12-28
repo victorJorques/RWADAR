@@ -1,0 +1,1654 @@
+{
+ "fecha": "2026-12-28",
+ "ofertas": [
+  {
+   "oferta": {
+    "slug": "securitize-arkvx",
+    "tipo": "rendimiento",
+    "titulo": "SpaceX, OpenAI y más en un token desde 500 dólares: el fondo ARK Venture (solo EE. UU.)",
+    "plataformaSlug": "securitize",
+    "plataformaNombre": "Securitize",
+    "categoria": "Acciones y capital privado",
+    "pais": "US",
+    "resumen": "Un token que representa participaciones del fondo ARK Venture, con participaciones en empresas como SpaceX, OpenAI o Anthropic. Desde 500 USD, solo para particulares de EE. UU.: hoy no se puede comprar desde España.",
+    "url": "https://securitize.io/funds/arkvx",
+    "cta": "Ver fuente",
+    "imagenAlt": "SpaceX, OpenAI y más en un token desde 500 dólares: el fondo ARK Venture (solo EE. UU.)",
+    "verificadaEl": "2026-12-28",
+    "vigenciaDias": 15,
+    "permanente": false,
+    "disponibleEs": false,
+    "eu": false,
+    "fueraLadrillo": true,
+    "puntuacion": null,
+    "rentabilidad": null,
+    "precio": null,
+    "estadoRevision": "actual",
+    "coleccion": "principales",
+    "moneda": "USD",
+    "patrocinada": false,
+    "metricas": [
+     {
+      "etiqueta": "Mínimo",
+      "valor": "500 USD, en USDC"
+     },
+     {
+      "etiqueta": "Para quién",
+      "valor": "Solo particulares de EE. UU."
+     },
+     {
+      "etiqueta": "Qué compras",
+      "valor": "Un derecho sobre participaciones del fondo; no acciones de SpaceX ni de OpenAI"
+     },
+     {
+      "etiqueta": "Costes",
+      "valor": "2 % al entrar y 3,49 % al año dentro del fondo"
+     },
+     {
+      "etiqueta": "Salida",
+      "valor": "Recompra trimestral de hasta el 5 % del fondo; puede repartirse a prorrata"
+     },
+     {
+      "etiqueta": "Red",
+      "valor": "Ethereum, en tu propio monedero aprobado"
+     }
+    ],
+    "avisos": [
+     {
+      "texto": "Referencia editorial gratuita. El proveedor comprueba admisión, condiciones y riesgos; RWAdar no recibe dinero de inversiones.",
+      "tono": "warn",
+      "esAntiguedad": false,
+      "verificadaEl": "2026-12-28"
+     },
+     {
+      "texto": "No se puede comprar desde España: Securitize solo lo ofrece a particulares de EE. UU.",
+      "tono": "warn",
+      "esAntiguedad": false,
+      "verificadaEl": "2026-12-28"
+     },
+     {
+      "texto": "No puedes salir cuando quieras: el fondo recompra cada trimestre como mucho un 5 % de sus participaciones y, si piden más, solo te devuelven una parte. Al lanzarse, el token no cotiza en ningún mercado público.",
+      "tono": "warn",
+      "esAntiguedad": false,
+      "verificadaEl": "2026-12-28"
+     },
+     {
+      "texto": "Buena parte son empresas que no cotizan: su valor es una estimación y puedes perder dinero.",
+      "tono": "warn",
+      "esAntiguedad": false,
+      "verificadaEl": "2026-12-28"
+     },
+     {
+      "texto": "Es caro: un 2 % al entrar, que se resta antes de darte los tokens, y un 3,49 % al año dentro del fondo.",
+      "tono": "warn",
+      "esAntiguedad": false,
+      "verificadaEl": "2026-12-28"
+     },
+     {
+      "texto": "Sin folleto ni KID europeos y sin supervisión de la CNMV.",
+      "tono": "warn",
+      "esAntiguedad": false,
+      "verificadaEl": "2026-12-28"
+     }
+    ],
+    "fuentesActuales": [
+     "https://securitize.io/funds/arkvx",
+     "https://files.brokercheck.finra.org/crs_283256.pdf"
+    ]
+   },
+   "documentacion": {
+    "revisadaEl": "2026-12-28",
+    "descripcion": "ARK Venture Fund (ARKVX) es un fondo cerrado registrado en EE. UU. que gestiona ARK Investment Management y con empresas privadas y cotizadas ligadas a la innovación. A 30/06/2026 sus mayores posiciones eran SpaceX (13,8 %), OpenAI (6,3 %) y Anthropic (4,6 %). Securitize lo ofrece en token en Ethereum desde 500 USD, pagando en USDC: compra las participaciones de la clase D, las guarda en BNY Mellon y emite un token por cada una. Cobra un 2 % al entrar y el fondo un 3,49 % al año. Cada trimestre el fondo recompra hasta un 5 % de sus participaciones; si se pide más, se reparte a prorrata. El token solo se mueve entre monederos aprobados. Qué se adquiere: un derecho sobre participaciones del fondo guardadas en custodia, no acciones de las empresas que el fondo tiene en cartera.",
+    "fuentes": [
+     "https://securitize.io/funds/arkvx",
+     "https://files.brokercheck.finra.org/crs_283256.pdf"
+    ],
+    "caracteristicas": [
+     {
+      "etiqueta": "Proveedor",
+      "valor": "Securitize Markets, LLC (intermediario registrado en EE. UU., FINRA/SIPC)"
+     },
+     {
+      "etiqueta": "Fondo",
+      "valor": "ARK Venture Fund, clase D (fondo cerrado con recompras periódicas, registrado en EE. UU.)"
+     },
+     {
+      "etiqueta": "Gestora",
+      "valor": "ARK Investment Management LLC"
+     },
+     {
+      "etiqueta": "Qué se adquiere",
+      "valor": "Un derecho sobre participaciones del fondo guardadas en custodia, no acciones de las empresas que el fondo tiene en cartera"
+     },
+     {
+      "etiqueta": "Custodia",
+      "valor": "BNY Mellon guarda las participaciones"
+     },
+     {
+      "etiqueta": "Red",
+      "valor": "Ethereum"
+     },
+     {
+      "etiqueta": "Moneda",
+      "valor": "USD (se paga en USDC)"
+     }
+    ],
+    "referencias": [
+     {
+      "etiqueta": "Estado de la oferta · consulta 28/12/2026",
+      "valor": "Abierta a particulares de EE. UU.",
+      "fechaDato": "2026-12-28",
+      "fechaConsulta": "2026-12-28",
+      "fuente": "https://securitize.io/funds/arkvx",
+      "alcance": "Ficha de Securitize: botón «Buy ARKVX»."
+     },
+     {
+      "etiqueta": "Mínimo de inversión",
+      "valor": "Desde 500 USD",
+      "fechaDato": null,
+      "fechaConsulta": "2026-12-28",
+      "fuente": "https://securitize.io/funds/arkvx",
+      "alcance": "Ficha de Securitize: «Invest from $500»."
+     },
+     {
+      "etiqueta": "Acceso desde España",
+      "valor": "No disponible: solo se ofrece a particulares de EE. UU.",
+      "fechaDato": null,
+      "fechaConsulta": "2026-12-28",
+      "fuente": "https://securitize.io/funds/arkvx",
+      "alcance": "Preguntas de la ficha: «The token is currently offered to US retail investors only.» «ARKVX is not currently available to investors outside of the US, but availability in other markets may come later.»"
+     },
+     {
+      "etiqueta": "Salida",
+      "valor": "Recompra trimestral de hasta el 5 % del fondo, quizá solo en parte",
+      "fechaDato": null,
+      "fechaConsulta": "2026-12-28",
+      "fuente": "https://securitize.io/funds/arkvx",
+      "alcance": "Ficha de Securitize: «Up to 5% of outstanding shares, repurchased at NAV every quarter. Requests may be prorated.»"
+     },
+     {
+      "etiqueta": "Costes",
+      "valor": "2 % al entrar y 3,49 % al año",
+      "fechaDato": null,
+      "fechaConsulta": "2026-12-28",
+      "fuente": "https://securitize.io/funds/arkvx",
+      "alcance": "Ficha de Securitize: «Transaction fee 2%», «3.49% Total annual fund expenses»."
+     }
+    ],
+    "disponibilidad": {
+     "admitidos": [],
+     "excluidos": [
+      "*"
+     ],
+     "conRequisitos": [
+      {
+       "paises": [
+        "US"
+       ],
+       "requisito": "Ser particular en EE. UU., verificar la identidad y tener un monedero aprobado",
+       "requisitoEn": "Be a US retail investor, verify your identity and hold an approved wallet"
+      }
+     ],
+     "fuentes": [
+      {
+       "url": "https://securitize.io/funds/arkvx",
+       "titulo": "Securitize · ficha de ARKVX",
+       "literal": "The token is currently offered to US retail investors only.",
+       "consultadaEl": "2026-12-28"
+      },
+      {
+       "url": "https://securitize.io/funds/arkvx",
+       "titulo": "Securitize · ficha de ARKVX · fuera de EE. UU.",
+       "literal": "ARKVX is not currently available to investors outside of the US, but availability in other markets may come later.",
+       "consultadaEl": "2026-12-28"
+      }
+     ],
+     "nota": "Solo para particulares de EE. UU. Securitize dice que podría llegar a otros países más adelante, sin fecha: hoy no está disponible en España.",
+     "notaEn": "US retail investors only. Securitize says it may reach other countries later, with no date: today it is not available in Spain.",
+     "verificadaEl": "2026-12-28"
+    }
+   },
+   "transparencia": {
+    "verificadaEl": "2026-12-28",
+    "anadidaEl": "2026-12-28",
+    "supervisada": {
+     "cumple": false,
+     "motivo": "Fondo registrado en EE. UU. que coloca un intermediario de EE. UU.; no consta autorización de un supervisor de la UE ni inscripción en la CNMV.",
+     "fuente": {
+      "titulo": "Securitize · ficha de ARKVX",
+      "url": "https://securitize.io/funds/arkvx"
+     },
+     "consultadaEl": "2026-12-28"
+    },
+    "documentoEspana": {
+     "cumple": false,
+     "motivo": "No hay folleto ni KID europeos: se ofrece solo en EE. UU.",
+     "fuente": {
+      "titulo": "Securitize · ficha de ARKVX",
+      "url": "https://securitize.io/funds/arkvx"
+     },
+     "consultadaEl": "2026-12-28"
+    },
+    "minimoCorto": "500 USD",
+    "salidaCorta": "Recompra trimestral limitada",
+    "puntos": [
+     {
+      "texto": "Gestora conocida: ARK Invest",
+      "fuente": {
+       "titulo": "Securitize · ficha de ARKVX",
+       "url": "https://securitize.io/funds/arkvx"
+      }
+     },
+     {
+      "texto": "BNY Mellon guarda las participaciones",
+      "fuente": {
+       "titulo": "Securitize · ficha de ARKVX",
+       "url": "https://securitize.io/funds/arkvx"
+      }
+     }
+    ]
+   },
+   "editorial": {}
+  },
+  {
+   "oferta": {
+    "slug": "securitize-arca-rcoin",
+    "tipo": "rendimiento",
+    "titulo": "ArCoin: el fondo de deuda pública de EE. UU. que fue el primero en token, desde 1.000 dólares",
+    "plataformaSlug": "securitize",
+    "plataformaNombre": "Securitize",
+    "categoria": "Tesoro y fondos",
+    "pais": "US",
+    "resumen": "Participaciones en token de un fondo de Arca que compra sobre todo deuda del Tesoro de EE. UU. Desde 1.000 USD en Securitize. Se sale con recompras mensuales limitadas, y la página arrastra datos de gastos de 2024.",
+    "url": "https://securitize.io/funds/arca-rcoin",
+    "cta": "Ver fuente",
+    "imagenAlt": "ArCoin: el fondo de deuda pública de EE. UU. que fue el primero en token, desde 1.000 dólares",
+    "verificadaEl": "2026-12-28",
+    "vigenciaDias": 15,
+    "permanente": false,
+    "disponibleEs": null,
+    "eu": false,
+    "fueraLadrillo": true,
+    "puntuacion": null,
+    "rentabilidad": null,
+    "precio": null,
+    "estadoRevision": "actual",
+    "coleccion": "principales",
+    "moneda": "USD",
+    "patrocinada": false,
+    "metricas": [
+     {
+      "etiqueta": "Mínimo",
+      "valor": "1.000 USD"
+     },
+     {
+      "etiqueta": "Para quién",
+      "valor": "También particulares; no dice de qué países"
+     },
+     {
+      "etiqueta": "Qué compras",
+      "valor": "Participaciones del fondo en token (ArCoin); no las letras del Tesoro"
+     },
+     {
+      "etiqueta": "Comisiones",
+      "valor": "0,05 % de gestión y 0,20 % por la parte blockchain; hay más gastos"
+     },
+     {
+      "etiqueta": "Reparto",
+      "valor": "Cada trimestre, si lo hay"
+     },
+     {
+      "etiqueta": "Salida",
+      "valor": "Recompras mensuales del propio fondo"
+     }
+    ],
+    "avisos": [
+     {
+      "texto": "Referencia editorial gratuita. El proveedor comprueba admisión, condiciones y riesgos; RWAdar no recibe dinero de inversiones.",
+      "tono": "warn",
+      "esAntiguedad": false,
+      "verificadaEl": "2026-12-28"
+     },
+     {
+      "texto": "Los gastos no están claros: la página habla de un 114,11 % al año limitado al 0,75 % hasta el 30/04/2024, una fecha ya pasada. Pide el folleto vigente antes de decidir.",
+      "tono": "warn",
+      "esAntiguedad": false,
+      "verificadaEl": "2026-12-28"
+     },
+     {
+      "texto": "No se vende cuando quieras: es un fondo cerrado que recompra participaciones en las fechas que fija; no hay mercado abierto.",
+      "tono": "warn",
+      "esAntiguedad": false,
+      "verificadaEl": "2026-12-28"
+     },
+     {
+      "texto": "No es un depósito ni una stablecoin: el valor puede bajar y puedes perder dinero.",
+      "tono": "warn",
+      "esAntiguedad": false,
+      "verificadaEl": "2026-12-28"
+     },
+     {
+      "texto": "Está en dólares y es un fondo de EE. UU.: sin folleto ni KID europeos y sin supervisión de la CNMV. No consta que se admita a residentes en España.",
+      "tono": "warn",
+      "esAntiguedad": false,
+      "verificadaEl": "2026-12-28"
+     }
+    ],
+    "fuentesActuales": [
+     "https://securitize.io/funds/arca-rcoin",
+     "https://files.brokercheck.finra.org/crs_283256.pdf"
+    ]
+   },
+   "documentacion": {
+    "revisadaEl": "2026-12-28",
+    "descripcion": "Arca U.S. Treasury Fund es un fondo cerrado registrado en EE. UU. que invierte sobre todo en letras y notas del Tesoro. Sus participaciones, llamadas ArCoin, se emiten en Ethereum; según Securitize, fue el primer fondo registrado que lo hizo. Lo gestiona Arca Capital Management y UMB Bank es el custodio. Securitize Markets lo ofrece desde 1.000 USD, también a particulares, con un 0,05 % de gestión y un 0,20 % por la administración en blockchain. El fondo tiene más gastos: su página cita un 114,11 % anual, limitado al 0,75 % por un acuerdo que, según ese texto, acababa el 30/04/2024. Hoy no hemos podido abrir el folleto vigente en la SEC para ver el límite actual. Reparte cada trimestre, si hay qué repartir, y se sale con las recompras del fondo. Qué se adquiere: participaciones digitales del fondo, no los títulos del Tesoro.",
+    "fuentes": [
+     "https://securitize.io/funds/arca-rcoin",
+     "https://files.brokercheck.finra.org/crs_283256.pdf"
+    ],
+    "caracteristicas": [
+     {
+      "etiqueta": "Proveedor",
+      "valor": "Securitize Markets, LLC (intermediario registrado en EE. UU., FINRA/SIPC)"
+     },
+     {
+      "etiqueta": "Fondo",
+      "valor": "Arca U.S. Treasury Fund (fondo cerrado con recompras periódicas, registrado en EE. UU.)"
+     },
+     {
+      "etiqueta": "Gestora",
+      "valor": "Arca Capital Management, LLC"
+     },
+     {
+      "etiqueta": "Qué se adquiere",
+      "valor": "Participaciones digitales del fondo, no los títulos del Tesoro"
+     },
+     {
+      "etiqueta": "Custodia",
+      "valor": "UMB Bank"
+     },
+     {
+      "etiqueta": "Red",
+      "valor": "Ethereum"
+     },
+     {
+      "etiqueta": "Moneda",
+      "valor": "USD"
+     }
+    ],
+    "referencias": [
+     {
+      "etiqueta": "Estado de la oferta · consulta 28/12/2026",
+      "valor": "En el catálogo de fondos de Securitize",
+      "fechaDato": "2026-12-28",
+      "fechaConsulta": "2026-12-28",
+      "fuente": "https://securitize.io/funds/arca-rcoin",
+      "alcance": "Ficha de Securitize: «Subscription Frequency: Instant», «Create Account»."
+     },
+     {
+      "etiqueta": "Mínimo de inversión",
+      "valor": "Desde 1.000 USD",
+      "fechaDato": null,
+      "fechaConsulta": "2026-12-28",
+      "fuente": "https://securitize.io/funds/arca-rcoin",
+      "alcance": "Ficha de Securitize: «Minimum Investment $1K»."
+     },
+     {
+      "etiqueta": "Acceso desde España",
+      "valor": "Sin confirmar: admite a particulares, pero no publica de qué países",
+      "fechaDato": null,
+      "fechaConsulta": "2026-12-28",
+      "fuente": "https://securitize.io/funds/arca-rcoin",
+      "alcance": "Ficha de Securitize: «Eligible Investors Retail Investor»."
+     },
+     {
+      "etiqueta": "Salida",
+      "valor": "Recompras mensuales del fondo; no hay venta libre",
+      "fechaDato": null,
+      "fechaConsulta": "2026-12-28",
+      "fuente": "https://securitize.io/funds/arca-rcoin",
+      "alcance": "Ficha de Securitize: «Frequency: Monthly». Nota sobre este tipo de fondos: «they do not generally redeem their shares at the option of the shareholder (other than pursuant to the Repurchase Offer Policy)»."
+     },
+     {
+      "etiqueta": "Gastos que cita la página",
+      "valor": "114,11 % al año, limitado al 0,75 % hasta el 30/04/2024",
+      "fechaDato": "2024-04-30",
+      "fechaConsulta": "2026-12-28",
+      "fuente": "https://securitize.io/funds/arca-rcoin",
+      "alcance": "Letra pequeña de la ficha: «The Fund’s Annual Operating Expense Ratio, as reflected in the current prospectus is 114.11%, however the Adviser has agreed to an expense cap of 0.75% through an expense limitation agreement through April 30, 2024.» Es un texto antiguo; no hemos podido leer el límite vigente."
+     }
+    ],
+    "disponibilidad": {
+     "admitidos": [],
+     "excluidos": [],
+     "conRequisitos": [],
+     "fuentes": [
+      {
+       "url": "https://securitize.io/funds/arca-rcoin",
+       "titulo": "Securitize · ficha de ArCoin",
+       "literal": "Securities are offered through Securitize Markets, LLC, a broker-dealer registered with the Securities and Exchange Commission",
+       "consultadaEl": "2026-12-28"
+      },
+      {
+       "url": "https://securitize.io/funds/arca-rcoin",
+       "titulo": "Securitize · ficha de ArCoin · quién",
+       "literal": "Eligible Investors Retail Investor",
+       "consultadaEl": "2026-12-28"
+      }
+     ],
+     "nota": "Admite a particulares que pasen el alta de Securitize, pero no publica en qué países: España y el resto, sin confirmar.",
+     "notaEn": "It accepts retail investors who pass Securitize’s onboarding, but does not publish in which countries: Spain and the rest, unconfirmed.",
+     "verificadaEl": "2026-12-28"
+    }
+   },
+   "transparencia": {
+    "verificadaEl": "2026-12-28",
+    "anadidaEl": "2026-12-28",
+    "supervisada": {
+     "cumple": false,
+     "motivo": "Fondo registrado en EE. UU.; no consta autorización de un supervisor de la UE ni inscripción en la CNMV.",
+     "fuente": {
+      "titulo": "Securitize · ficha de ArCoin",
+      "url": "https://securitize.io/funds/arca-rcoin"
+     },
+     "consultadaEl": "2026-12-28"
+    },
+    "documentoEspana": {
+     "cumple": false,
+     "motivo": "No hay folleto ni KID europeos publicados para este fondo.",
+     "fuente": {
+      "titulo": "Securitize · ficha de ArCoin",
+      "url": "https://securitize.io/funds/arca-rcoin"
+     },
+     "consultadaEl": "2026-12-28"
+    },
+    "minimoCorto": "1.000 USD",
+    "salidaCorta": "Recompras mensuales del fondo",
+    "puntos": [
+     {
+      "texto": "Invierte en deuda del Tesoro de EE. UU.",
+      "fuente": {
+       "titulo": "Securitize · ficha de ArCoin",
+       "url": "https://securitize.io/funds/arca-rcoin"
+      }
+     }
+    ]
+   },
+   "editorial": {}
+  },
+  {
+   "oferta": {
+    "slug": "securitize-stocks-cet",
+    "tipo": "rendimiento",
+    "titulo": "Acciones de Apple, Nvidia o Amazon en tu monedero: así son las de Securitize",
+    "plataformaSlug": "securitize",
+    "plataformaNombre": "Securitize",
+    "categoria": "Acciones y capital privado",
+    "pais": "US",
+    "resumen": "Tokens que dan derecho a acciones reales de unas 50 empresas de EE. UU., guardadas una a una. Se compran por fracciones con USDC en Solana. Securitize dice que están disponibles en la UE, sin nombrar España.",
+    "url": "https://securitize.io/stocks",
+    "cta": "Ver fuente",
+    "imagenAlt": "Acciones de Apple, Nvidia o Amazon en tu monedero: así son las de Securitize",
+    "verificadaEl": "2026-12-28",
+    "vigenciaDias": 15,
+    "permanente": false,
+    "disponibleEs": null,
+    "eu": true,
+    "fueraLadrillo": true,
+    "puntuacion": null,
+    "rentabilidad": null,
+    "precio": null,
+    "estadoRevision": "actual",
+    "coleccion": "principales",
+    "moneda": "USD",
+    "patrocinada": false,
+    "metricas": [
+     {
+      "etiqueta": "Mínimo",
+      "valor": "No lo publica; se pueden comprar fracciones"
+     },
+     {
+      "etiqueta": "Qué compras",
+      "valor": "Un derecho sobre una acción guardada para ti; no la acción a tu nombre"
+     },
+     {
+      "etiqueta": "Cuántas hay",
+      "valor": "50 empresas en su mercado el 28/12/2026"
+     },
+     {
+      "etiqueta": "Comisión",
+      "valor": "0,10 % por operación según su web; sus condiciones citan otra"
+     },
+     {
+      "etiqueta": "Horario",
+      "valor": "De domingo a viernes con pausas; no abre las 24 horas"
+     },
+     {
+      "etiqueta": "Dividendos y voto",
+      "valor": "Sí, según Securitize; los dividendos llegan en USDC"
+     }
+    ],
+    "avisos": [
+     {
+      "texto": "Referencia editorial gratuita. El proveedor comprueba admisión, condiciones y riesgos; RWAdar no recibe dinero de inversiones.",
+      "tono": "warn",
+      "esAntiguedad": false,
+      "verificadaEl": "2026-12-28"
+     },
+     {
+      "texto": "Mira la comisión antes de confirmar: su web y sus tarifas dicen un 0,10 % por operación, pero sus condiciones hablan de un 2 % en cada compra.",
+      "tono": "warn",
+      "esAntiguedad": false,
+      "verificadaEl": "2026-12-28"
+     },
+     {
+      "texto": "No figuras como accionista de la empresa: tienes un derecho sobre una acción que guarda Securitize, salvo que pidas convertirla. Sacarla a otro bróker cuesta 30 USD.",
+      "tono": "warn",
+      "esAntiguedad": false,
+      "verificadaEl": "2026-12-28"
+     },
+     {
+      "texto": "Las acciones bajan y suben: puedes perder dinero. Además, pagas y cobras en USDC, una moneda digital que no es un depósito.",
+      "tono": "warn",
+      "esAntiguedad": false,
+      "verificadaEl": "2026-12-28"
+     },
+     {
+      "texto": "Fuera del horario de la bolsa de EE. UU. puede haber peores precios, y la negociación se para en festivos o si se suspende la acción.",
+      "tono": "warn",
+      "esAntiguedad": false,
+      "verificadaEl": "2026-12-28"
+     },
+     {
+      "texto": "Securitize dice que está disponible en la UE, pero no nombra España ni publica la lista de países: compruébalo al darte de alta.",
+      "tono": "warn",
+      "esAntiguedad": false,
+      "verificadaEl": "2026-12-28"
+     }
+    ],
+    "fuentesActuales": [
+     "https://securitize.io/stocks",
+     "https://securitize.io/legal/fee-schedule",
+     "https://securitize.io/legal/terms-markets",
+     "https://stocks.securitize.io/",
+     "https://files.brokercheck.finra.org/crs_283256.pdf"
+    ]
+   },
+   "documentacion": {
+    "revisadaEl": "2026-12-28",
+    "descripcion": "Securitize Stocks son tokens en Solana ligados a acciones de empresas de EE. UU. como Apple, Nvidia o Microsoft. Por cada token, Securitize dice que compra una acción real y la guarda en una cuenta separada, sin prestarla. Se pagan con USDC desde un monedero propio aprobado y se pueden comprar fracciones, sin ser inversor acreditado. El 28/12/2026 su mercado enseñaba 50 empresas. La web y las tarifas marcan una comisión del 0,10 % por operación; las condiciones legales citan un 2 % por compra. Se opera de la noche del domingo a la tarde del viernes, hora de Nueva York, con pausas diarias. En la Unión Europea el servicio lo presta Securitize Europe Brokerage and Markets, sociedad de valores española supervisada por la CNMV; eso no es un aval de cada token. Qué se adquiere: un derecho sobre una acción que Securitize guarda por ti, no la acción a tu nombre.",
+    "fuentes": [
+     "https://securitize.io/stocks",
+     "https://securitize.io/legal/fee-schedule",
+     "https://securitize.io/legal/terms-markets",
+     "https://stocks.securitize.io/",
+     "https://files.brokercheck.finra.org/crs_283256.pdf"
+    ],
+    "caracteristicas": [
+     {
+      "etiqueta": "Proveedor",
+      "valor": "Securitize Markets, LLC (EE. UU.); en la UE, Securitize Europe Brokerage and Markets, S.V., S.A."
+     },
+     {
+      "etiqueta": "Qué se adquiere",
+      "valor": "Un derecho sobre una acción que Securitize guarda por ti, no la acción a tu nombre"
+     },
+     {
+      "etiqueta": "Ejemplos",
+      "valor": "Apple, Amazon, Alphabet, Nvidia, Microsoft o Coinbase"
+     },
+     {
+      "etiqueta": "Red",
+      "valor": "Solana"
+     },
+     {
+      "etiqueta": "Moneda",
+      "valor": "USD (se paga y se cobra en USDC)"
+     }
+    ],
+    "referencias": [
+     {
+      "etiqueta": "Estado de la oferta · consulta 28/12/2026",
+      "valor": "Mercado abierto con 50 empresas",
+      "fechaDato": "2026-12-28",
+      "fechaConsulta": "2026-12-28",
+      "fuente": "https://stocks.securitize.io/",
+      "alcance": "Mercado de Securitize: 50 tokens de acciones de tipo CET en la lista, además del suyo propio (SECZ), que funciona de otra manera."
+     },
+     {
+      "etiqueta": "Mínimo de inversión",
+      "valor": "No publicado; se pueden comprar fracciones",
+      "fechaDato": null,
+      "fechaConsulta": "2026-12-28",
+      "fuente": "https://securitize.io/stocks",
+      "alcance": "Preguntas de Securitize: «You can also buy fractional shares»."
+     },
+     {
+      "etiqueta": "Acceso desde España",
+      "valor": "Sin confirmar: dice que está disponible en la UE, sin nombrar España",
+      "fechaDato": null,
+      "fechaConsulta": "2026-12-28",
+      "fuente": "https://securitize.io/stocks",
+      "alcance": "Preguntas de Securitize: «Securitize Stocks are available in the U.S., the EU and other eligible markets.» Condiciones: «CETs may not be available in all jurisdictions or to all Users.»"
+     },
+     {
+      "etiqueta": "Salida",
+      "valor": "Vendiéndola cuando el mercado está abierto; se cobra en USDC",
+      "fechaDato": null,
+      "fechaConsulta": "2026-12-28",
+      "fuente": "https://securitize.io/stocks",
+      "alcance": "Preguntas de Securitize: «You can sell whenever trading is open.» «Trading is available from 9:00 PM ET on Sunday until 5:30 PM ET on Friday.»"
+     },
+     {
+      "etiqueta": "Comisiones",
+      "valor": "0,10 % por operación en la web y en las tarifas; 2 % por compra en las condiciones",
+      "fechaDato": null,
+      "fechaConsulta": "2026-12-28",
+      "fuente": "https://securitize.io/legal/fee-schedule",
+      "alcance": "Tarifas de 2026: «CET & ET Commission 0.1%», «CET Transfer Out $30», «USDC/USD 0.1%». Condiciones de Securitize: «A commission of 2% applies to each CET purchase transaction»."
+     },
+     {
+      "etiqueta": "Quién lo ofrece en la UE",
+      "valor": "Securitize Europe Brokerage and Markets, S.V., S.A., supervisada por la CNMV",
+      "fechaDato": null,
+      "fechaConsulta": "2026-12-28",
+      "fuente": "https://securitize.io/legal/fee-schedule",
+      "alcance": "Aviso legal de Securitize: «In the European Union, securities are offered through Securitize Europe Brokerage and Markets, S.V., S.A., a Spanish investment firm supervised by the Comisión Nacional del Mercado de Valores.»"
+     }
+    ],
+    "disponibilidad": {
+     "admitidos": [],
+     "excluidos": [],
+     "conRequisitos": [
+      {
+       "paises": [
+        "US"
+       ],
+       "requisito": "Verificar la identidad y tener un monedero de Solana aprobado",
+       "requisitoEn": "Verify your identity and hold an approved Solana wallet"
+      }
+     ],
+     "fuentes": [
+      {
+       "url": "https://securitize.io/stocks",
+       "titulo": "Securitize Stocks · preguntas frecuentes",
+       "literal": "Securitize Stocks are available in the U.S., the EU and other eligible markets.",
+       "consultadaEl": "2026-12-28"
+      },
+      {
+       "url": "https://securitize.io/legal/terms-markets",
+       "titulo": "Securitize · condiciones",
+       "literal": "CETs may not be available in all jurisdictions or to all Users.",
+       "consultadaEl": "2026-12-28"
+      }
+     ],
+     "nota": "Securitize dice que está disponible en EE. UU., la Unión Europea y otros países admitidos, sin dar la lista. España no aparece nombrada: queda sin confirmar.",
+     "notaEn": "Securitize says it is available in the US, the European Union and other eligible countries, without giving the list. Spain is not named: unconfirmed.",
+     "verificadaEl": "2026-12-28"
+    }
+   },
+   "transparencia": {
+    "verificadaEl": "2026-12-28",
+    "anadidaEl": "2026-12-28",
+    "supervisada": {
+     "cumple": false,
+     "motivo": "En la UE la ofrece una sociedad de valores que Securitize declara supervisada por la CNMV; no consta que ningún supervisor haya aprobado estos tokens.",
+     "fuente": {
+      "titulo": "Securitize · tarifas y aviso legal",
+      "url": "https://securitize.io/legal/fee-schedule"
+     },
+     "consultadaEl": "2026-12-28"
+    },
+    "documentoEspana": {
+     "cumple": false,
+     "motivo": "No hemos encontrado un KID ni un documento en castellano para estos tokens.",
+     "fuente": {
+      "titulo": "Securitize Stocks · página del producto",
+      "url": "https://securitize.io/stocks"
+     },
+     "consultadaEl": "2026-12-28"
+    },
+    "minimoCorto": "Sin publicar; admite fracciones",
+    "salidaCorta": "Venta en horario de mercado",
+    "puntos": [
+     {
+      "texto": "Una acción real guardada por cada token",
+      "fuente": {
+       "titulo": "Securitize Stocks · página del producto",
+       "url": "https://securitize.io/stocks"
+      }
+     }
+    ]
+   },
+   "editorial": {}
+  },
+  {
+   "oferta": {
+    "slug": "lofty-88-madison-ave-albany",
+    "tipo": "rendimiento",
+    "titulo": "Casa vacacional 88 Madison Ave · Albany",
+    "plataformaSlug": "lofty",
+    "plataformaNombre": "Lofty",
+    "categoria": "Inmobiliario",
+    "pais": "US",
+    "resumen": "Participaciones de la sociedad (LLC) dueña de una casa histórica dividida en cuatro alojamientos turísticos en Albany (Nueva York), EE. UU. Se compran y se venden entre inversores en el mercado de Lofty; el 28/12/2026 la ficha marcaba 23,26 USD por participación.",
+    "url": "https://www.lofty.ai/property_deal/88-Madison-Ave_Albany-NY-12202",
+    "cta": "Ver fuente",
+    "imagenAlt": "Casa vacacional 88 Madison Ave · Albany",
+    "verificadaEl": "2026-12-28",
+    "vigenciaDias": 15,
+    "permanente": false,
+    "disponibleEs": null,
+    "eu": false,
+    "fueraLadrillo": false,
+    "puntuacion": null,
+    "rentabilidad": null,
+    "precio": null,
+    "estadoRevision": "no_verificable",
+    "coleccion": "secundario",
+    "moneda": "USD",
+    "patrocinada": false,
+    "metricas": [
+     {
+      "etiqueta": "Precio en el mercado de Lofty",
+      "valor": "23,26 USD por participación (28/12/2026)"
+     },
+     {
+      "etiqueta": "Tipo de inmueble",
+      "valor": "Casa con cuatro alojamientos turísticos"
+     },
+     {
+      "etiqueta": "Valor total declarado",
+      "valor": "375.750 USD"
+     },
+     {
+      "etiqueta": "Deuda del inmueble",
+      "valor": "179.661,02 USD"
+     },
+     {
+      "etiqueta": "Comisiones de Lofty",
+      "valor": "2,5 % al comprar y 3 % al vender"
+     },
+     {
+      "etiqueta": "Salida",
+      "valor": "Sin reembolso; solo venta a otro inversor en el mercado de Lofty"
+     },
+     {
+      "etiqueta": "Moneda",
+      "valor": "USD (se opera con USDL, en la red Algorand)"
+     }
+    ],
+    "avisos": [
+     {
+      "texto": "Referencia editorial gratuita. El proveedor comprueba admisión, condiciones y riesgos; RWAdar no recibe dinero de inversiones.",
+      "tono": "warn",
+      "esAntiguedad": false,
+      "verificadaEl": "2026-12-28"
+     },
+     {
+      "texto": "El precio es el que marcaba el mercado entre inversores de Lofty el 28/12/2026 y cambia: compruébalo antes de operar. No hemos leído el libro de órdenes ni sabemos si hay compradores.",
+      "tono": "warn",
+      "esAntiguedad": false,
+      "verificadaEl": "2026-12-28"
+     },
+     {
+      "texto": "El 28/12/2026 la ficha mostraba un 0 % de rendimiento por alquiler: en ese momento no estaba repartiendo renta.",
+      "tono": "warn",
+      "esAntiguedad": false,
+      "verificadaEl": "2026-12-28"
+     },
+     {
+      "texto": "Es un alquiler vacacional: lo que ingresa depende de las reservas y cambia con la temporada.",
+      "tono": "warn",
+      "esAntiguedad": false,
+      "verificadaEl": "2026-12-28"
+     },
+     {
+      "texto": "La ficha marca una reserva para gastos negativa (−855,70 USD) y en julio de 2026 el gestor apuntaba 8.004,12 USD en facturas sin pagar: puede hacer falta más dinero o quedarse sin repartir renta.",
+      "tono": "warn",
+      "esAntiguedad": false,
+      "verificadaEl": "2026-12-28"
+     },
+     {
+      "texto": "El inmueble tiene una deuda de 179.661,02 USD sobre un valor total declarado de 375.750 USD: si los ingresos no cubren la deuda, los socios son los últimos en cobrar.",
+      "tono": "warn",
+      "esAntiguedad": false,
+      "verificadaEl": "2026-12-28"
+     },
+     {
+      "texto": "Lofty dice en su web que no es un bróker ni un asesor registrado. El 13/11/2026 el regulador de valores del estado de Washington presentó cargos contra ella por vender participaciones sin registrar; es una acusación, no una resolución firme.",
+      "tono": "warn",
+      "esAntiguedad": false,
+      "verificadaEl": "2026-12-28"
+     },
+     {
+      "texto": "Se opera con USDL, una moneda digital de Lofty en la red Algorand; Lofty avisa de que USDL y USDC pueden cambiar de valor. Cobra un 2,5 % al comprar y un 3 % al vender.",
+      "tono": "warn",
+      "esAntiguedad": false,
+      "verificadaEl": "2026-12-28"
+     },
+     {
+      "texto": "Inviertes en un solo inmueble de otro país y en dólares: si no se alquila, pierde valor o baja el dólar, puedes perder parte o todo. Lofty avisa de retenciones fiscales en EE. UU. para los inversores de fuera.",
+      "tono": "warn",
+      "esAntiguedad": false,
+      "verificadaEl": "2026-12-28"
+     },
+     {
+      "texto": "Sociedad de EE. UU. sin registrar. No tiene folleto ni KID europeos y la CNMV no la supervisa: lo que ofrece se rige por la ley de su país.",
+      "tono": "warn",
+      "esAntiguedad": false,
+      "verificadaEl": "2026-12-28"
+     }
+    ],
+    "fuentesActuales": [
+     "https://www.lofty.ai/property_deal/88-Madison-Ave_Albany-NY-12202",
+     "https://www.lofty.ai/how-it-works",
+     "https://www.lofty.ai/terms",
+     "https://dfi.wa.gov/securities-enforcement-actions/lofty-ai-inc"
+    ]
+   },
+   "documentacion": {
+    "revisadaEl": "2026-12-28",
+    "descripcion": "Participaciones de la sociedad (LLC) dueña de una casa histórica dividida en cuatro alojamientos turísticos en Albany (Nueva York), EE. UU. Se compran y se venden entre inversores en el mercado de Lofty; el 28/12/2026 la ficha marcaba 23,26 USD por participación. Según Lofty, cada inmueble lo pone a la venta un tercero, que conserva al menos el 10 %, y ningún inversor puede tener más del 15 % de un inmueble. Qué se adquiere: Participaciones de la sociedad (LLC) dueña del inmueble: tu parte de la renta, voto en las decisiones importantes y la posibilidad de venderlas en el mercado de Lofty.",
+    "fuentes": [
+     "https://www.lofty.ai/property_deal/88-Madison-Ave_Albany-NY-12202",
+     "https://www.lofty.ai/how-it-works",
+     "https://www.lofty.ai/terms",
+     "https://dfi.wa.gov/securities-enforcement-actions/lofty-ai-inc"
+    ],
+    "caracteristicas": [
+     {
+      "etiqueta": "Proveedor",
+      "valor": "Lofty (Lofty AI, Inc.)"
+     },
+     {
+      "etiqueta": "Entidad que comercializa",
+      "valor": "Lofty AI, Inc. lleva la web y el mercado; dice que no es un bróker ni un asesor registrado. Los inmuebles los ponen a la venta terceros."
+     },
+     {
+      "etiqueta": "Emisor",
+      "valor": "Una sociedad (LLC) de EE. UU. propia de este inmueble"
+     },
+     {
+      "etiqueta": "Qué se adquiere",
+      "valor": "Participaciones de la sociedad (LLC) dueña del inmueble: tu parte de la renta, voto en las decisiones importantes y la posibilidad de venderlas en el mercado de Lofty."
+     },
+     {
+      "etiqueta": "Moneda",
+      "valor": "USD (USDL en la red Algorand)"
+     },
+     {
+      "etiqueta": "Identificador",
+      "valor": "88 Madison Ave"
+     }
+    ],
+    "referencias": [
+     {
+      "etiqueta": "Precio · 28/12/2026",
+      "valor": "$23.26 /share",
+      "fechaDato": "2026-12-28",
+      "fechaConsulta": "2026-12-28",
+      "fuente": "https://www.lofty.ai/property_deal/88-Madison-Ave_Albany-NY-12202",
+      "alcance": "Ficha del inmueble en Lofty (14:34 UTC). Es el precio del mercado entre inversores y cambia."
+     },
+     {
+      "etiqueta": "Inversores · 28/12/2026",
+      "valor": "361",
+      "fechaDato": "2026-12-28",
+      "fechaConsulta": "2026-12-28",
+      "fuente": "https://www.lofty.ai/property_deal/88-Madison-Ave_Albany-NY-12202",
+      "alcance": "Número que muestra la ficha junto al precio (14:34 UTC)."
+     },
+     {
+      "etiqueta": "Valor total y deuda · consulta 28/12/2026",
+      "valor": "Total Property Value $375,750 … Debt $179,661.02",
+      "fechaDato": null,
+      "fechaConsulta": "2026-12-28",
+      "fuente": "https://www.lofty.ai/property_deal/88-Madison-Ave_Albany-NY-12202",
+      "alcance": "Bloque «Offering Details» de la ficha. Cifras declaradas por el vendedor; no las hemos contrastado con un registro."
+     },
+     {
+      "etiqueta": "Rendimiento por alquiler que muestra Lofty · 28/12/2026",
+      "valor": "Avg Rental Yield 0% … Current Rental Yield 0%",
+      "fechaDato": "2026-12-28",
+      "fechaConsulta": "2026-12-28",
+      "fuente": "https://www.lofty.ai/property_deal/88-Madison-Ave_Albany-NY-12202",
+      "alcance": "Indicadores de la ficha individual («Avg Rental Yield» y «Current Rental Yield»). Son datos observados ese día, no una previsión ni una promesa."
+     },
+     {
+      "etiqueta": "Qué se adquiere · consulta 28/12/2026",
+      "valor": "Each property on Lofty is held in its own LLC. When you buy shares, you become a fractional member of that LLC",
+      "fechaDato": null,
+      "fechaConsulta": "2026-12-28",
+      "fuente": "https://www.lofty.ai/how-it-works",
+      "alcance": "Página «How it works» de Lofty."
+     },
+     {
+      "etiqueta": "Comisiones · consulta 28/12/2026",
+      "valor": "A 2.5% fee on share purchases and a 3% fee on share sales.",
+      "fechaDato": null,
+      "fechaConsulta": "2026-12-28",
+      "fuente": "https://www.lofty.ai/how-it-works",
+      "alcance": "Página «How it works» de Lofty. Las órdenes a mercado llevan además un 2,5 % para quien da la contrapartida, según la misma página."
+     },
+     {
+      "etiqueta": "Supervisión · consulta 28/12/2026",
+      "valor": "This site is operated by Lofty AI, Inc., which is not a registered broker-dealer or investment advisor.",
+      "fechaDato": null,
+      "fechaConsulta": "2026-12-28",
+      "fuente": "https://www.lofty.ai/property_deal/88-Madison-Ave_Albany-NY-12202",
+      "alcance": "Aviso legal al pie de la ficha. Sus términos añaden que no está registrada ante la SEC."
+     },
+     {
+      "etiqueta": "Procedimiento del regulador · consulta 28/12/2026",
+      "valor": "On November 13, 2026, the Washington State Department of Financial Institutions Division of Securities entered a Statement of Charges (S-22-3480-26-SC01) against Lofty AI, Inc..",
+      "fechaDato": "2026-11-13",
+      "fechaConsulta": "2026-12-28",
+      "fuente": "https://dfi.wa.gov/securities-enforcement-actions/lofty-ai-inc",
+      "alcance": "Regulador de valores del estado de Washington (DFI). Es un pliego de cargos: Lofty puede pedir una vista. No es una resolución firme."
+     },
+     {
+      "etiqueta": "Mínimo de inversión",
+      "valor": "Desde 23,26 USD la participación en reventa (28/12)",
+      "fechaDato": "2026-12-28",
+      "fechaConsulta": "2026-12-28",
+      "fuente": "https://www.lofty.ai/property_deal/88-Madison-Ave_Albany-NY-12202",
+      "alcance": "Redacción en castellano del precio leído en la ficha el 28/12/2026. Lofty dice que el precio de una participación cambia de un inmueble a otro y suele rondar los 50 USD o menos; lo fija el mercado."
+     },
+     {
+      "etiqueta": "Acceso desde España",
+      "valor": "Sin confirmar: Lofty dice que admite inversores de fuera de EE. UU. tras verificar su identidad; ningún registro español lo respalda",
+      "fechaDato": null,
+      "fechaConsulta": "2026-12-28",
+      "fuente": "https://www.lofty.ai/how-it-works",
+      "alcance": "Lofty, «How it works»: «Anyone, both US and international investors, except residents of sanctioned countries. You must be 18 or older and complete identity verification.». Sus términos avisan de que sus productos pueden no estar disponibles en cada país. No hemos comprobado el alta desde España."
+     },
+     {
+      "etiqueta": "Salida",
+      "valor": "Sin reembolso: vendes a otros inversores en el mercado de Lofty si hay comprador (3 % de comisión)",
+      "fechaDato": null,
+      "fechaConsulta": "2026-12-28",
+      "fuente": "https://www.lofty.ai/how-it-works",
+      "alcance": "Lofty, «How it works»: «There is no minimum holding period. List your shares on the 24/7 exchange at any time, at any price you choose. No redemption windows». No hemos leído el libro de órdenes de este inmueble."
+     }
+    ],
+    "disponibilidad": {
+     "admitidos": [],
+     "excluidos": [],
+     "conRequisitos": [
+      {
+       "paises": [
+        "*"
+       ],
+       "requisito": "Ser mayor de edad y pasar la verificación de identidad de Lofty; no admite residentes de países sancionados",
+       "requisitoEn": "Be of legal age and pass Lofty’s identity verification; residents of sanctioned countries are not accepted"
+      }
+     ],
+     "fuentes": [
+      {
+       "url": "https://www.lofty.ai/how-it-works",
+       "titulo": "Lofty · Cómo funciona (quién puede invertir)",
+       "literal": "Anyone, both US and international investors, except residents of sanctioned countries. You must be 18 or older and complete identity verification.",
+       "consultadaEl": "2026-12-28"
+      },
+      {
+       "url": "https://www.lofty.ai/terms",
+       "titulo": "Lofty · Términos de uso",
+       "literal": "One or more of our Products may not be available or appropriate for use in your jurisdiction.",
+       "consultadaEl": "2026-12-28"
+      }
+     ],
+     "nota": "Lofty dice que admite inversores de Estados Unidos y de otros países, salvo los residentes en países sancionados, si son mayores de edad y pasan su verificación de identidad. Sus términos avisan de que sus productos pueden no estar disponibles en tu país. Ningún registro español lo respalda.",
+     "notaEn": "Lofty says it accepts investors from the United States and from other countries, except residents of sanctioned countries, if they are of legal age and pass its identity verification. Its terms warn that its products may not be available in your country. No Spanish register backs this.",
+     "verificadaEl": "2026-12-28"
+    }
+   },
+   "transparencia": {
+    "verificadaEl": "2026-12-28",
+    "anadidaEl": "2026-12-28",
+    "supervisada": {
+     "cumple": false,
+     "motivo": "Lofty dice en su web que no es un bróker ni un asesor registrado; no tiene licencia de un supervisor del EEE ni está registrada en la CNMV.",
+     "fuente": {
+      "titulo": "Lofty · aviso legal de la ficha («not a registered broker-dealer or investment advisor»)",
+      "url": "https://www.lofty.ai/property_deal/88-Madison-Ave_Albany-NY-12202"
+     },
+     "consultadaEl": "2026-12-28"
+    },
+    "documentoEspana": {
+     "cumple": false,
+     "motivo": "No hay folleto ni KID: son participaciones de una sociedad de EE. UU. que se compran en el mercado de Lofty.",
+     "fuente": {
+      "titulo": "Lofty · Cómo funciona (participaciones de una LLC, sin folleto ni KID)",
+      "url": "https://www.lofty.ai/how-it-works"
+     },
+     "consultadaEl": "2026-12-28"
+    },
+    "minimoCorto": "Desde 23,26 USD la participación (28/12)",
+    "salidaCorta": "Reventa en Lofty, si hay comprador",
+    "puntos": [
+     {
+      "texto": "Reventa entre inversores en Lofty",
+      "fuente": {
+       "titulo": "Fuente de la ficha · Lofty",
+       "url": "https://www.lofty.ai/property_deal/88-Madison-Ave_Albany-NY-12202"
+      }
+     }
+    ]
+   },
+   "editorial": {}
+  },
+  {
+   "oferta": {
+    "slug": "lofty-110-gardengate-dr-harvest",
+    "tipo": "rendimiento",
+    "titulo": "Vivienda 110 Gardengate Dr · Harvest",
+    "plataformaSlug": "lofty",
+    "plataformaNombre": "Lofty",
+    "categoria": "Inmobiliario",
+    "pais": "US",
+    "resumen": "Participaciones de la sociedad (LLC) dueña de una vivienda unifamiliar de 2014, sin hipoteca según la ficha, en Harvest (Alabama), EE. UU. Se compran y se venden entre inversores en el mercado de Lofty; el 28/12/2026 la ficha marcaba 30,75 USD por participación.",
+    "url": "https://www.lofty.ai/property_deal/110-Gardengate-Dr_Harvest-AL-35749",
+    "cta": "Ver fuente",
+    "imagenAlt": "Vivienda 110 Gardengate Dr · Harvest",
+    "verificadaEl": "2026-12-28",
+    "vigenciaDias": 15,
+    "permanente": false,
+    "disponibleEs": null,
+    "eu": false,
+    "fueraLadrillo": false,
+    "puntuacion": null,
+    "rentabilidad": null,
+    "precio": null,
+    "estadoRevision": "no_verificable",
+    "coleccion": "secundario",
+    "moneda": "USD",
+    "patrocinada": false,
+    "metricas": [
+     {
+      "etiqueta": "Precio en el mercado de Lofty",
+      "valor": "30,75 USD por participación (28/12/2026)"
+     },
+     {
+      "etiqueta": "Tipo de inmueble",
+      "valor": "Vivienda unifamiliar en alquiler"
+     },
+     {
+      "etiqueta": "Valor total declarado",
+      "valor": "302.026 USD"
+     },
+     {
+      "etiqueta": "Deuda del inmueble",
+      "valor": "Ninguna, según la ficha"
+     },
+     {
+      "etiqueta": "Comisiones de Lofty",
+      "valor": "2,5 % al comprar y 3 % al vender"
+     },
+     {
+      "etiqueta": "Salida",
+      "valor": "Sin reembolso; solo venta a otro inversor en el mercado de Lofty"
+     },
+     {
+      "etiqueta": "Moneda",
+      "valor": "USD (se opera con USDL, en la red Algorand)"
+     }
+    ],
+    "avisos": [
+     {
+      "texto": "Referencia editorial gratuita. El proveedor comprueba admisión, condiciones y riesgos; RWAdar no recibe dinero de inversiones.",
+      "tono": "warn",
+      "esAntiguedad": false,
+      "verificadaEl": "2026-12-28"
+     },
+     {
+      "texto": "El precio es el que marcaba el mercado entre inversores de Lofty el 28/12/2026 y cambia: compruébalo antes de operar. No hemos leído el libro de órdenes ni sabemos si hay compradores.",
+      "tono": "warn",
+      "esAntiguedad": false,
+      "verificadaEl": "2026-12-28"
+     },
+     {
+      "texto": "La sociedad compró 6.000 USD de bitcoin con la reserva para gastos, a unos 95.000 USD por bitcoin: parte del colchón de la casa sube y baja con el bitcoin, y no hemos comprobado cuánto queda.",
+      "tono": "warn",
+      "esAntiguedad": false,
+      "verificadaEl": "2026-12-28"
+     },
+     {
+      "texto": "El contrato de alquiler que enseña la ficha acabó el 07/11/2025: no hemos comprobado si está alquilada hoy ni por cuánto.",
+      "tono": "warn",
+      "esAntiguedad": false,
+      "verificadaEl": "2026-12-28"
+     },
+     {
+      "texto": "Lofty dice en su web que no es un bróker ni un asesor registrado. El 13/11/2026 el regulador de valores del estado de Washington presentó cargos contra ella por vender participaciones sin registrar; es una acusación, no una resolución firme.",
+      "tono": "warn",
+      "esAntiguedad": false,
+      "verificadaEl": "2026-12-28"
+     },
+     {
+      "texto": "Se opera con USDL, una moneda digital de Lofty en la red Algorand; Lofty avisa de que USDL y USDC pueden cambiar de valor. Cobra un 2,5 % al comprar y un 3 % al vender.",
+      "tono": "warn",
+      "esAntiguedad": false,
+      "verificadaEl": "2026-12-28"
+     },
+     {
+      "texto": "Inviertes en un solo inmueble de otro país y en dólares: si no se alquila, pierde valor o baja el dólar, puedes perder parte o todo. Lofty avisa de retenciones fiscales en EE. UU. para los inversores de fuera.",
+      "tono": "warn",
+      "esAntiguedad": false,
+      "verificadaEl": "2026-12-28"
+     },
+     {
+      "texto": "Sociedad de EE. UU. sin registrar. No tiene folleto ni KID europeos y la CNMV no la supervisa: lo que ofrece se rige por la ley de su país.",
+      "tono": "warn",
+      "esAntiguedad": false,
+      "verificadaEl": "2026-12-28"
+     }
+    ],
+    "fuentesActuales": [
+     "https://www.lofty.ai/property_deal/110-Gardengate-Dr_Harvest-AL-35749",
+     "https://www.lofty.ai/how-it-works",
+     "https://www.lofty.ai/terms",
+     "https://dfi.wa.gov/securities-enforcement-actions/lofty-ai-inc"
+    ]
+   },
+   "documentacion": {
+    "revisadaEl": "2026-12-28",
+    "descripcion": "Participaciones de la sociedad (LLC) dueña de una vivienda unifamiliar de 2014, sin hipoteca según la ficha, en Harvest (Alabama), EE. UU. Se compran y se venden entre inversores en el mercado de Lofty; el 28/12/2026 la ficha marcaba 30,75 USD por participación. Según Lofty, cada inmueble lo pone a la venta un tercero, que conserva al menos el 10 %, y ningún inversor puede tener más del 15 % de un inmueble. Qué se adquiere: Participaciones de la sociedad (LLC) dueña del inmueble: tu parte de la renta, voto en las decisiones importantes y la posibilidad de venderlas en el mercado de Lofty.",
+    "fuentes": [
+     "https://www.lofty.ai/property_deal/110-Gardengate-Dr_Harvest-AL-35749",
+     "https://www.lofty.ai/how-it-works",
+     "https://www.lofty.ai/terms",
+     "https://dfi.wa.gov/securities-enforcement-actions/lofty-ai-inc"
+    ],
+    "caracteristicas": [
+     {
+      "etiqueta": "Proveedor",
+      "valor": "Lofty (Lofty AI, Inc.)"
+     },
+     {
+      "etiqueta": "Entidad que comercializa",
+      "valor": "Lofty AI, Inc. lleva la web y el mercado; dice que no es un bróker ni un asesor registrado. Los inmuebles los ponen a la venta terceros."
+     },
+     {
+      "etiqueta": "Emisor",
+      "valor": "Una sociedad (LLC) de EE. UU. propia de este inmueble"
+     },
+     {
+      "etiqueta": "Qué se adquiere",
+      "valor": "Participaciones de la sociedad (LLC) dueña del inmueble: tu parte de la renta, voto en las decisiones importantes y la posibilidad de venderlas en el mercado de Lofty."
+     },
+     {
+      "etiqueta": "Moneda",
+      "valor": "USD (USDL en la red Algorand)"
+     },
+     {
+      "etiqueta": "Identificador",
+      "valor": "110 Gardengate Dr"
+     }
+    ],
+    "referencias": [
+     {
+      "etiqueta": "Precio · 28/12/2026",
+      "valor": "$30.75 /share",
+      "fechaDato": "2026-12-28",
+      "fechaConsulta": "2026-12-28",
+      "fuente": "https://www.lofty.ai/property_deal/110-Gardengate-Dr_Harvest-AL-35749",
+      "alcance": "Ficha del inmueble en Lofty (14:34 UTC). Es el precio del mercado entre inversores y cambia."
+     },
+     {
+      "etiqueta": "Inversores · 28/12/2026",
+      "valor": "418",
+      "fechaDato": "2026-12-28",
+      "fechaConsulta": "2026-12-28",
+      "fuente": "https://www.lofty.ai/property_deal/110-Gardengate-Dr_Harvest-AL-35749",
+      "alcance": "Número que muestra la ficha junto al precio (14:34 UTC)."
+     },
+     {
+      "etiqueta": "Valor total y deuda · consulta 28/12/2026",
+      "valor": "Total Property Value $302,026 … Debt None",
+      "fechaDato": null,
+      "fechaConsulta": "2026-12-28",
+      "fuente": "https://www.lofty.ai/property_deal/110-Gardengate-Dr_Harvest-AL-35749",
+      "alcance": "Bloque «Offering Details» de la ficha. Cifras declaradas por el vendedor; no las hemos contrastado con un registro."
+     },
+     {
+      "etiqueta": "Rendimiento por alquiler que muestra Lofty · 28/12/2026",
+      "valor": "Avg Rental Yield 7.03% … Current Rental Yield 7.03%",
+      "fechaDato": "2026-12-28",
+      "fechaConsulta": "2026-12-28",
+      "fuente": "https://www.lofty.ai/property_deal/110-Gardengate-Dr_Harvest-AL-35749",
+      "alcance": "Indicadores de la ficha individual («Avg Rental Yield» y «Current Rental Yield»). Son datos observados ese día, no una previsión ni una promesa."
+     },
+     {
+      "etiqueta": "Qué se adquiere · consulta 28/12/2026",
+      "valor": "Each property on Lofty is held in its own LLC. When you buy shares, you become a fractional member of that LLC",
+      "fechaDato": null,
+      "fechaConsulta": "2026-12-28",
+      "fuente": "https://www.lofty.ai/how-it-works",
+      "alcance": "Página «How it works» de Lofty."
+     },
+     {
+      "etiqueta": "Comisiones · consulta 28/12/2026",
+      "valor": "A 2.5% fee on share purchases and a 3% fee on share sales.",
+      "fechaDato": null,
+      "fechaConsulta": "2026-12-28",
+      "fuente": "https://www.lofty.ai/how-it-works",
+      "alcance": "Página «How it works» de Lofty. Las órdenes a mercado llevan además un 2,5 % para quien da la contrapartida, según la misma página."
+     },
+     {
+      "etiqueta": "Supervisión · consulta 28/12/2026",
+      "valor": "This site is operated by Lofty AI, Inc., which is not a registered broker-dealer or investment advisor.",
+      "fechaDato": null,
+      "fechaConsulta": "2026-12-28",
+      "fuente": "https://www.lofty.ai/property_deal/110-Gardengate-Dr_Harvest-AL-35749",
+      "alcance": "Aviso legal al pie de la ficha. Sus términos añaden que no está registrada ante la SEC."
+     },
+     {
+      "etiqueta": "Procedimiento del regulador · consulta 28/12/2026",
+      "valor": "On November 13, 2026, the Washington State Department of Financial Institutions Division of Securities entered a Statement of Charges (S-22-3480-26-SC01) against Lofty AI, Inc..",
+      "fechaDato": "2026-11-13",
+      "fechaConsulta": "2026-12-28",
+      "fuente": "https://dfi.wa.gov/securities-enforcement-actions/lofty-ai-inc",
+      "alcance": "Regulador de valores del estado de Washington (DFI). Es un pliego de cargos: Lofty puede pedir una vista. No es una resolución firme."
+     },
+     {
+      "etiqueta": "Mínimo de inversión",
+      "valor": "Desde 30,75 USD la participación en reventa (28/12)",
+      "fechaDato": "2026-12-28",
+      "fechaConsulta": "2026-12-28",
+      "fuente": "https://www.lofty.ai/property_deal/110-Gardengate-Dr_Harvest-AL-35749",
+      "alcance": "Redacción en castellano del precio leído en la ficha el 28/12/2026. Lofty dice que el precio de una participación cambia de un inmueble a otro y suele rondar los 50 USD o menos; lo fija el mercado."
+     },
+     {
+      "etiqueta": "Acceso desde España",
+      "valor": "Sin confirmar: Lofty dice que admite inversores de fuera de EE. UU. tras verificar su identidad; ningún registro español lo respalda",
+      "fechaDato": null,
+      "fechaConsulta": "2026-12-28",
+      "fuente": "https://www.lofty.ai/how-it-works",
+      "alcance": "Lofty, «How it works»: «Anyone, both US and international investors, except residents of sanctioned countries. You must be 18 or older and complete identity verification.». Sus términos avisan de que sus productos pueden no estar disponibles en cada país. No hemos comprobado el alta desde España."
+     },
+     {
+      "etiqueta": "Salida",
+      "valor": "Sin reembolso: vendes a otros inversores en el mercado de Lofty si hay comprador (3 % de comisión)",
+      "fechaDato": null,
+      "fechaConsulta": "2026-12-28",
+      "fuente": "https://www.lofty.ai/how-it-works",
+      "alcance": "Lofty, «How it works»: «There is no minimum holding period. List your shares on the 24/7 exchange at any time, at any price you choose. No redemption windows». No hemos leído el libro de órdenes de este inmueble."
+     }
+    ],
+    "disponibilidad": {
+     "admitidos": [],
+     "excluidos": [],
+     "conRequisitos": [
+      {
+       "paises": [
+        "*"
+       ],
+       "requisito": "Ser mayor de edad y pasar la verificación de identidad de Lofty; no admite residentes de países sancionados",
+       "requisitoEn": "Be of legal age and pass Lofty’s identity verification; residents of sanctioned countries are not accepted"
+      }
+     ],
+     "fuentes": [
+      {
+       "url": "https://www.lofty.ai/how-it-works",
+       "titulo": "Lofty · Cómo funciona (quién puede invertir)",
+       "literal": "Anyone, both US and international investors, except residents of sanctioned countries. You must be 18 or older and complete identity verification.",
+       "consultadaEl": "2026-12-28"
+      },
+      {
+       "url": "https://www.lofty.ai/terms",
+       "titulo": "Lofty · Términos de uso",
+       "literal": "One or more of our Products may not be available or appropriate for use in your jurisdiction.",
+       "consultadaEl": "2026-12-28"
+      }
+     ],
+     "nota": "Lofty dice que admite inversores de Estados Unidos y de otros países, salvo los residentes en países sancionados, si son mayores de edad y pasan su verificación de identidad. Sus términos avisan de que sus productos pueden no estar disponibles en tu país. Ningún registro español lo respalda.",
+     "notaEn": "Lofty says it accepts investors from the United States and from other countries, except residents of sanctioned countries, if they are of legal age and pass its identity verification. Its terms warn that its products may not be available in your country. No Spanish register backs this.",
+     "verificadaEl": "2026-12-28"
+    }
+   },
+   "transparencia": {
+    "verificadaEl": "2026-12-28",
+    "anadidaEl": "2026-12-28",
+    "supervisada": {
+     "cumple": false,
+     "motivo": "Lofty dice en su web que no es un bróker ni un asesor registrado; no tiene licencia de un supervisor del EEE ni está registrada en la CNMV.",
+     "fuente": {
+      "titulo": "Lofty · aviso legal de la ficha («not a registered broker-dealer or investment advisor»)",
+      "url": "https://www.lofty.ai/property_deal/110-Gardengate-Dr_Harvest-AL-35749"
+     },
+     "consultadaEl": "2026-12-28"
+    },
+    "documentoEspana": {
+     "cumple": false,
+     "motivo": "No hay folleto ni KID: son participaciones de una sociedad de EE. UU. que se compran en el mercado de Lofty.",
+     "fuente": {
+      "titulo": "Lofty · Cómo funciona (participaciones de una LLC, sin folleto ni KID)",
+      "url": "https://www.lofty.ai/how-it-works"
+     },
+     "consultadaEl": "2026-12-28"
+    },
+    "minimoCorto": "Desde 30,75 USD la participación (28/12)",
+    "salidaCorta": "Reventa en Lofty, si hay comprador",
+    "puntos": [
+     {
+      "texto": "Reventa entre inversores en Lofty",
+      "fuente": {
+       "titulo": "Fuente de la ficha · Lofty",
+       "url": "https://www.lofty.ai/property_deal/110-Gardengate-Dr_Harvest-AL-35749"
+      }
+     }
+    ]
+   },
+   "editorial": {}
+  },
+  {
+   "oferta": {
+    "slug": "lofty-723-12th-st-moline",
+    "tipo": "rendimiento",
+    "titulo": "Vivienda 723 12th St · Moline",
+    "plataformaSlug": "lofty",
+    "plataformaNombre": "Lofty",
+    "categoria": "Inmobiliario",
+    "pais": "US",
+    "resumen": "Participaciones de la sociedad (LLC) dueña de una vivienda unifamiliar de 4 dormitorios, sin hipoteca según la ficha, en Moline (Illinois), EE. UU. Se compran y se venden entre inversores en el mercado de Lofty; el 28/12/2026 la ficha marcaba 35,15 USD por participación.",
+    "url": "https://www.lofty.ai/property_deal/723-12th-St_Moline-IL-61265",
+    "cta": "Ver fuente",
+    "imagenAlt": "Vivienda 723 12th St · Moline",
+    "verificadaEl": "2026-12-28",
+    "vigenciaDias": 15,
+    "permanente": false,
+    "disponibleEs": null,
+    "eu": false,
+    "fueraLadrillo": false,
+    "puntuacion": null,
+    "rentabilidad": null,
+    "precio": null,
+    "estadoRevision": "no_verificable",
+    "coleccion": "secundario",
+    "moneda": "USD",
+    "patrocinada": false,
+    "metricas": [
+     {
+      "etiqueta": "Precio en el mercado de Lofty",
+      "valor": "35,15 USD por participación (28/12/2026)"
+     },
+     {
+      "etiqueta": "Tipo de inmueble",
+      "valor": "Vivienda unifamiliar en alquiler"
+     },
+     {
+      "etiqueta": "Valor total declarado",
+      "valor": "146.476,90 USD"
+     },
+     {
+      "etiqueta": "Deuda del inmueble",
+      "valor": "Ninguna, según la ficha"
+     },
+     {
+      "etiqueta": "Comisiones de Lofty",
+      "valor": "2,5 % al comprar y 3 % al vender"
+     },
+     {
+      "etiqueta": "Salida",
+      "valor": "Sin reembolso; solo venta a otro inversor en el mercado de Lofty"
+     },
+     {
+      "etiqueta": "Moneda",
+      "valor": "USD (se opera con USDL, en la red Algorand)"
+     }
+    ],
+    "avisos": [
+     {
+      "texto": "Referencia editorial gratuita. El proveedor comprueba admisión, condiciones y riesgos; RWAdar no recibe dinero de inversiones.",
+      "tono": "warn",
+      "esAntiguedad": false,
+      "verificadaEl": "2026-12-28"
+     },
+     {
+      "texto": "El precio es el que marcaba el mercado entre inversores de Lofty el 28/12/2026 y cambia: compruébalo antes de operar. No hemos leído el libro de órdenes ni sabemos si hay compradores.",
+      "tono": "warn",
+      "esAntiguedad": false,
+      "verificadaEl": "2026-12-28"
+     },
+     {
+      "texto": "El contrato de alquiler que enseña la ficha acabó el 31/03/2026: no hemos comprobado si está alquilada hoy ni por cuánto.",
+      "tono": "warn",
+      "esAntiguedad": false,
+      "verificadaEl": "2026-12-28"
+     },
+     {
+      "texto": "Lofty dice en su web que no es un bróker ni un asesor registrado. El 13/11/2026 el regulador de valores del estado de Washington presentó cargos contra ella por vender participaciones sin registrar; es una acusación, no una resolución firme.",
+      "tono": "warn",
+      "esAntiguedad": false,
+      "verificadaEl": "2026-12-28"
+     },
+     {
+      "texto": "Se opera con USDL, una moneda digital de Lofty en la red Algorand; Lofty avisa de que USDL y USDC pueden cambiar de valor. Cobra un 2,5 % al comprar y un 3 % al vender.",
+      "tono": "warn",
+      "esAntiguedad": false,
+      "verificadaEl": "2026-12-28"
+     },
+     {
+      "texto": "Inviertes en un solo inmueble de otro país y en dólares: si no se alquila, pierde valor o baja el dólar, puedes perder parte o todo. Lofty avisa de retenciones fiscales en EE. UU. para los inversores de fuera.",
+      "tono": "warn",
+      "esAntiguedad": false,
+      "verificadaEl": "2026-12-28"
+     },
+     {
+      "texto": "Sociedad de EE. UU. sin registrar. No tiene folleto ni KID europeos y la CNMV no la supervisa: lo que ofrece se rige por la ley de su país.",
+      "tono": "warn",
+      "esAntiguedad": false,
+      "verificadaEl": "2026-12-28"
+     }
+    ],
+    "fuentesActuales": [
+     "https://www.lofty.ai/property_deal/723-12th-St_Moline-IL-61265",
+     "https://www.lofty.ai/how-it-works",
+     "https://www.lofty.ai/terms",
+     "https://dfi.wa.gov/securities-enforcement-actions/lofty-ai-inc"
+    ]
+   },
+   "documentacion": {
+    "revisadaEl": "2026-12-28",
+    "descripcion": "Participaciones de la sociedad (LLC) dueña de una vivienda unifamiliar de 4 dormitorios, sin hipoteca según la ficha, en Moline (Illinois), EE. UU. Se compran y se venden entre inversores en el mercado de Lofty; el 28/12/2026 la ficha marcaba 35,15 USD por participación. Según Lofty, cada inmueble lo pone a la venta un tercero, que conserva al menos el 10 %, y ningún inversor puede tener más del 15 % de un inmueble. Qué se adquiere: Participaciones de la sociedad (LLC) dueña del inmueble: tu parte de la renta, voto en las decisiones importantes y la posibilidad de venderlas en el mercado de Lofty.",
+    "fuentes": [
+     "https://www.lofty.ai/property_deal/723-12th-St_Moline-IL-61265",
+     "https://www.lofty.ai/how-it-works",
+     "https://www.lofty.ai/terms",
+     "https://dfi.wa.gov/securities-enforcement-actions/lofty-ai-inc"
+    ],
+    "caracteristicas": [
+     {
+      "etiqueta": "Proveedor",
+      "valor": "Lofty (Lofty AI, Inc.)"
+     },
+     {
+      "etiqueta": "Entidad que comercializa",
+      "valor": "Lofty AI, Inc. lleva la web y el mercado; dice que no es un bróker ni un asesor registrado. Los inmuebles los ponen a la venta terceros."
+     },
+     {
+      "etiqueta": "Emisor",
+      "valor": "Una sociedad (LLC) de EE. UU. propia de este inmueble"
+     },
+     {
+      "etiqueta": "Qué se adquiere",
+      "valor": "Participaciones de la sociedad (LLC) dueña del inmueble: tu parte de la renta, voto en las decisiones importantes y la posibilidad de venderlas en el mercado de Lofty."
+     },
+     {
+      "etiqueta": "Moneda",
+      "valor": "USD (USDL en la red Algorand)"
+     },
+     {
+      "etiqueta": "Identificador",
+      "valor": "723 12th St"
+     }
+    ],
+    "referencias": [
+     {
+      "etiqueta": "Precio · 28/12/2026",
+      "valor": "$35.15 /share",
+      "fechaDato": "2026-12-28",
+      "fechaConsulta": "2026-12-28",
+      "fuente": "https://www.lofty.ai/property_deal/723-12th-St_Moline-IL-61265",
+      "alcance": "Ficha del inmueble en Lofty (14:34 UTC). Es el precio del mercado entre inversores y cambia."
+     },
+     {
+      "etiqueta": "Inversores · 28/12/2026",
+      "valor": "180",
+      "fechaDato": "2026-12-28",
+      "fechaConsulta": "2026-12-28",
+      "fuente": "https://www.lofty.ai/property_deal/723-12th-St_Moline-IL-61265",
+      "alcance": "Número que muestra la ficha junto al precio (14:34 UTC)."
+     },
+     {
+      "etiqueta": "Valor total y deuda · consulta 28/12/2026",
+      "valor": "Total Property Value $146,476.9 … Debt None",
+      "fechaDato": null,
+      "fechaConsulta": "2026-12-28",
+      "fuente": "https://www.lofty.ai/property_deal/723-12th-St_Moline-IL-61265",
+      "alcance": "Bloque «Offering Details» de la ficha. Cifras declaradas por el vendedor; no las hemos contrastado con un registro."
+     },
+     {
+      "etiqueta": "Rendimiento por alquiler que muestra Lofty · 28/12/2026",
+      "valor": "Avg Rental Yield 7.94% … Current Rental Yield 7.94%",
+      "fechaDato": "2026-12-28",
+      "fechaConsulta": "2026-12-28",
+      "fuente": "https://www.lofty.ai/property_deal/723-12th-St_Moline-IL-61265",
+      "alcance": "Indicadores de la ficha individual («Avg Rental Yield» y «Current Rental Yield»). Son datos observados ese día, no una previsión ni una promesa."
+     },
+     {
+      "etiqueta": "Qué se adquiere · consulta 28/12/2026",
+      "valor": "Each property on Lofty is held in its own LLC. When you buy shares, you become a fractional member of that LLC",
+      "fechaDato": null,
+      "fechaConsulta": "2026-12-28",
+      "fuente": "https://www.lofty.ai/how-it-works",
+      "alcance": "Página «How it works» de Lofty."
+     },
+     {
+      "etiqueta": "Comisiones · consulta 28/12/2026",
+      "valor": "A 2.5% fee on share purchases and a 3% fee on share sales.",
+      "fechaDato": null,
+      "fechaConsulta": "2026-12-28",
+      "fuente": "https://www.lofty.ai/how-it-works",
+      "alcance": "Página «How it works» de Lofty. Las órdenes a mercado llevan además un 2,5 % para quien da la contrapartida, según la misma página."
+     },
+     {
+      "etiqueta": "Supervisión · consulta 28/12/2026",
+      "valor": "This site is operated by Lofty AI, Inc., which is not a registered broker-dealer or investment advisor.",
+      "fechaDato": null,
+      "fechaConsulta": "2026-12-28",
+      "fuente": "https://www.lofty.ai/property_deal/723-12th-St_Moline-IL-61265",
+      "alcance": "Aviso legal al pie de la ficha. Sus términos añaden que no está registrada ante la SEC."
+     },
+     {
+      "etiqueta": "Procedimiento del regulador · consulta 28/12/2026",
+      "valor": "On November 13, 2026, the Washington State Department of Financial Institutions Division of Securities entered a Statement of Charges (S-22-3480-26-SC01) against Lofty AI, Inc..",
+      "fechaDato": "2026-11-13",
+      "fechaConsulta": "2026-12-28",
+      "fuente": "https://dfi.wa.gov/securities-enforcement-actions/lofty-ai-inc",
+      "alcance": "Regulador de valores del estado de Washington (DFI). Es un pliego de cargos: Lofty puede pedir una vista. No es una resolución firme."
+     },
+     {
+      "etiqueta": "Mínimo de inversión",
+      "valor": "Desde 35,15 USD la participación en reventa (28/12)",
+      "fechaDato": "2026-12-28",
+      "fechaConsulta": "2026-12-28",
+      "fuente": "https://www.lofty.ai/property_deal/723-12th-St_Moline-IL-61265",
+      "alcance": "Redacción en castellano del precio leído en la ficha el 28/12/2026. Lofty dice que el precio de una participación cambia de un inmueble a otro y suele rondar los 50 USD o menos; lo fija el mercado."
+     },
+     {
+      "etiqueta": "Acceso desde España",
+      "valor": "Sin confirmar: Lofty dice que admite inversores de fuera de EE. UU. tras verificar su identidad; ningún registro español lo respalda",
+      "fechaDato": null,
+      "fechaConsulta": "2026-12-28",
+      "fuente": "https://www.lofty.ai/how-it-works",
+      "alcance": "Lofty, «How it works»: «Anyone, both US and international investors, except residents of sanctioned countries. You must be 18 or older and complete identity verification.». Sus términos avisan de que sus productos pueden no estar disponibles en cada país. No hemos comprobado el alta desde España."
+     },
+     {
+      "etiqueta": "Salida",
+      "valor": "Sin reembolso: vendes a otros inversores en el mercado de Lofty si hay comprador (3 % de comisión)",
+      "fechaDato": null,
+      "fechaConsulta": "2026-12-28",
+      "fuente": "https://www.lofty.ai/how-it-works",
+      "alcance": "Lofty, «How it works»: «There is no minimum holding period. List your shares on the 24/7 exchange at any time, at any price you choose. No redemption windows». No hemos leído el libro de órdenes de este inmueble."
+     }
+    ],
+    "disponibilidad": {
+     "admitidos": [],
+     "excluidos": [],
+     "conRequisitos": [
+      {
+       "paises": [
+        "*"
+       ],
+       "requisito": "Ser mayor de edad y pasar la verificación de identidad de Lofty; no admite residentes de países sancionados",
+       "requisitoEn": "Be of legal age and pass Lofty’s identity verification; residents of sanctioned countries are not accepted"
+      }
+     ],
+     "fuentes": [
+      {
+       "url": "https://www.lofty.ai/how-it-works",
+       "titulo": "Lofty · Cómo funciona (quién puede invertir)",
+       "literal": "Anyone, both US and international investors, except residents of sanctioned countries. You must be 18 or older and complete identity verification.",
+       "consultadaEl": "2026-12-28"
+      },
+      {
+       "url": "https://www.lofty.ai/terms",
+       "titulo": "Lofty · Términos de uso",
+       "literal": "One or more of our Products may not be available or appropriate for use in your jurisdiction.",
+       "consultadaEl": "2026-12-28"
+      }
+     ],
+     "nota": "Lofty dice que admite inversores de Estados Unidos y de otros países, salvo los residentes en países sancionados, si son mayores de edad y pasan su verificación de identidad. Sus términos avisan de que sus productos pueden no estar disponibles en tu país. Ningún registro español lo respalda.",
+     "notaEn": "Lofty says it accepts investors from the United States and from other countries, except residents of sanctioned countries, if they are of legal age and pass its identity verification. Its terms warn that its products may not be available in your country. No Spanish register backs this.",
+     "verificadaEl": "2026-12-28"
+    }
+   },
+   "transparencia": {
+    "verificadaEl": "2026-12-28",
+    "anadidaEl": "2026-12-28",
+    "supervisada": {
+     "cumple": false,
+     "motivo": "Lofty dice en su web que no es un bróker ni un asesor registrado; no tiene licencia de un supervisor del EEE ni está registrada en la CNMV.",
+     "fuente": {
+      "titulo": "Lofty · aviso legal de la ficha («not a registered broker-dealer or investment advisor»)",
+      "url": "https://www.lofty.ai/property_deal/723-12th-St_Moline-IL-61265"
+     },
+     "consultadaEl": "2026-12-28"
+    },
+    "documentoEspana": {
+     "cumple": false,
+     "motivo": "No hay folleto ni KID: son participaciones de una sociedad de EE. UU. que se compran en el mercado de Lofty.",
+     "fuente": {
+      "titulo": "Lofty · Cómo funciona (participaciones de una LLC, sin folleto ni KID)",
+      "url": "https://www.lofty.ai/how-it-works"
+     },
+     "consultadaEl": "2026-12-28"
+    },
+    "minimoCorto": "Desde 35,15 USD la participación (28/12)",
+    "salidaCorta": "Reventa en Lofty, si hay comprador",
+    "puntos": [
+     {
+      "texto": "Reventa entre inversores en Lofty",
+      "fuente": {
+       "titulo": "Fuente de la ficha · Lofty",
+       "url": "https://www.lofty.ai/property_deal/723-12th-St_Moline-IL-61265"
+      }
+     }
+    ]
+   },
+   "editorial": {}
+  }
+ ],
+ "textosEnOfertas": {},
+ "noEntran": {
+  "reity-chile": "Reity (Chile): inscripción en la CMF en trámite, sin titularidad tokenizada probada ni países admitidos. Queda en seguimiento interno, como pide el documento.",
+  "stokr-nueve-emisiones": "STOKR marca nueve emisiones como activas, pero no dice que se puedan suscribir hoy ni que se admita a residentes en España.",
+  "spiko-cinco-clases": "Las cinco clases más de Spiko de su API y de la AMF no tienen canal comercial abierto comprobado.",
+  "el-salvador-pmp-aldt-ebonvd": "PMP, ALDT002 y EBONVD 14/15 (El Salvador): sin cupo ni mínimo de hoy comprobados.",
+  "lofty-dallas-huntington-peoria": "Tres inmuebles más de Lofty: votos de recompra o de venta y un contrato vencido, sin condiciones vigentes comprobadas.",
+  "iquo-fwin-trade-xyz": "IQUO no acredita tokenización; el plazo de FWIN acabó hoy; Trade.xyz son derivados, no activos respaldados.",
+  "liqi-mtbill-dbs-hashkey-jx": "Sus webs responden 403 y no se elude: siguen vencidas y sin cifras."
+ }
+}
