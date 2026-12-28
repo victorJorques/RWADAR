@@ -1,0 +1,26 @@
+{
+ "nt-hmrc-75120": {
+  "url": "https://www.gov.uk/hmrc-internal-manuals/cryptoassets-manual/crypto75120",
+  "horaUtc": "2026-12-28T15:45:39Z",
+  "http": 200,
+  "archivo": "fuentes/nt-hmrc-75120.txt",
+  "sha256": "ff1e889fc50ce874d99cb0803a106c4345323d1acc945cd2af45a29885532f90",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "nt-hmrc-75230": {
+  "url": "https://www.gov.uk/hmrc-internal-manuals/cryptoassets-manual/crypto75230",
+  "horaUtc": "2026-12-28T15:46:01Z",
+  "http": 200,
+  "archivo": "fuentes/nt-hmrc-75230.txt",
+  "sha256": "b70b4db222386275345af33090d3d72e33b3bacef9655bced31b4bde98d7c3e2",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "nt-vietnam-dbnd": {
+  "url": "https://daibieunhandan.vn/scex-san-giao-dich-tai-san-ma-hoa-hop-phap-dau-tien-chinh-thuc-duoc-cap-phep-tai-viet-nam-10449469.html",
+  "horaUtc": "2026-12-28T15:45:49Z",
+  "http": 200,
+  "archivo": "fuentes/nt-vietnam-dbnd.txt",
+  "sha256": "d50fb7956e1f94a88205033741fe6dd46f403b2e97483c727a0d292ded821b96",
+  "nota": "texto visible con Chromium, sin sesión"
+ }
+}
