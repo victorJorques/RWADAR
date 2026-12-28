@@ -2385,7 +2385,7 @@ function ventanasInicio(lista, hoy, alta, estado, vigente, en) {
   return grupos;
 }
 function pintarVentanasInicio(sin) {
- const ancla = document.getElementById('iniCats');
+ const ancla = document.getElementById('relNuevas');
  if (!ancla || !ancla.before) return;
  let bloque = document.getElementById('iniVentanas');
  if (sin) { if (bloque) bloque.remove(); return; }
