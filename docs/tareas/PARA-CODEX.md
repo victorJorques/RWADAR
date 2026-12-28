@@ -6,6 +6,12 @@ herramienta sabe dónde está todo sin tener que adivinarlo.
 
 ---
 
+## 28 de diciembre · Codex · Conservar Inicio original
+
+- Sobre la edición de 100 ofertas y 188 plataformas. Propuesta sustitutiva de #503. No plegar ni sustituir ninguna tarjeta. El HTML de Inicio conserva toda su estructura salvo la ampliación de redes. Las dos pestañas se insertan antes de «Para ti». Web 8d917f6, 91e408d, f62450f y 0ad98be. Móvil 67e6199, 47a3270 y 6cc25c4. Prueba 1767e47.
+- Instagram @rwadares y Reel DhfnehvAASD. La foto de portada es provisional y el enlace abre Instagram. Para reproducir dentro de la sección falta el vídeo original con audio facilitado por Víctor. No presentar el enlace como reproducción integrada.
+- Comprobadas las fechas, la paridad del selector, la identidad del radar, el marcado de redes y la sintaxis. Faltan npm test, inspección en dispositivos, reproducción y revisión del inglés. Sin publicación ni avisos.
+
 ## 28 de diciembre de 2026 (145) · Claude · Ciclo del 28/12: 6 ofertas, 12 noticias y lo vencido sin título comercial
 
 - **Catálogo:** entrega `2026-12-28` (revisión `f7a7d802…`, sobre `5fd96d24…`), PR #504. Entran 6 ofertas: ARK Venture (ARKVX), ArCoin y Securitize Stocks,
