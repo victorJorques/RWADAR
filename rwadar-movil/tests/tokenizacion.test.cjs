@@ -996,11 +996,11 @@ test('sin red: la cotización y la pantalla lo dicen y ofrecen reintentar, sin n
   void MercadoPantalla;
 });
 
-test('Inicio: la cotización, las ofertas, las noticias y «Aprende» (versión 22, 25/12/2026); la pantalla «Mercado y noticias» lleva las noticias', () => {
+test('Inicio: las noticias, la cotización, las ofertas y «Aprende» (vídeo de Víctor, 28/12/2026); la pantalla «Mercado y noticias» lleva las noticias', () => {
   const inicio = fs.readFileSync(path.join(RAIZ, 'componentes/Inicio.js'), 'utf8');
   assert.match(inicio, /import \{ MercadoCotizacion, MercadoPantalla \} from '\.\/MercadoBolsa';/);
   const ofertas = inicio.indexOf('testID="inicio-ofertas"'), cot = inicio.indexOf('<MercadoCotizacion'), nt = inicio.indexOf('<NoticiasSector modo="compacta"'), ap = inicio.indexOf("abrir('aprende')");
-  assert.ok(cot > 0 && ofertas > cot && nt > ofertas && ap > nt);
+  assert.ok(nt > 0 && cot > nt && ofertas > cot && ap > ofertas);
   assert.doesNotMatch(inicio, /TokenizacionMundo|seccion === 'noticias'/);
   assert.match(inicio, /<MercadoPantalla onAbrirEnlace=\{onAbrirEnlace\}>\s*<NoticiasSector modo="lista" abrirId=\{noticiaId\} onAbrirEnlace=\{onAbrirEnlace\} \/>\s*<\/MercadoPantalla>/);
   assert.match(inicio, /onAbrir=\{\(noticia\) => abrir\('mercado', \{ noticia: noticia\?\.id \|\| null \}\)\}/);

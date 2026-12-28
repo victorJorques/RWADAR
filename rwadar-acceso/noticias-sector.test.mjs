@@ -86,10 +86,10 @@ test('/datos/noticias-v2.json (y el v1 de la app instalada) se publican como rec
   assert.doesNotMatch(js, /innerHTML|insertAdjacentHTML|outerHTML|document\.write|https?:\/\/(?!www\.w3\.org\/2000\/svg')/);
   assert.deepEqual([...js.matchAll(/'(\/(?:api|datos)\/[^']+)'/g)].map(m => m[1]), ['/datos/noticias-v2.json', '/api/v1/noticias']);
   assert.match(js, /rel = 'noopener noreferrer'/);
-  // En el HTML no hay ninguna noticia: en Inicio, tras el radar y antes de las ofertas (23/12/2026); en /mercado/, la lista.
+  // En el HTML no hay ninguna noticia: en Inicio, tras el radar y las redes, y antes del mercado y las ofertas (28/12/2026); en /mercado/, la lista.
   const html = lee('rwadar-site/index.html');
   const inicio = html.indexOf('<section class="x-sec" id="noticias"'), fin = html.indexOf('</section>', inicio);
-  assert.ok(inicio > html.indexOf('id="relPortada"') && inicio > html.indexOf('id="relNuevas"') && inicio < html.indexOf('id="iniRedesTit"'));
+  assert.ok(inicio > html.indexOf('id="relPortada"') && inicio > html.indexOf('id="iniRedesTit"') && inicio < html.indexOf('id="mercado"') && inicio < html.indexOf('id="relNuevas"'));
   const seccion = html.slice(inicio, fin);
   assert.ok(seccion.includes('id="ntLista"'));
   for (const n of DATOS.noticias) assert.ok(!seccion.includes(n.titulo) && !seccion.includes(n.fuente.url));
@@ -696,9 +696,11 @@ test('en Chromium, con fotos reales: el crédito debajo de cada tarjeta (con enl
     alts: [...document.querySelectorAll('#ntLista img')].map(i => ({ alt: i.getAttribute('alt'), oculta: i.closest('[aria-hidden="true"]') !== null })),
     nota: document.getElementById('ntNota').textContent, anchoPagina: document.documentElement.scrollWidth,
     // Nada se monta: cada crédito, debajo de su tarjeta y dentro de su <li>; la nota, debajo de todos.
+    // En Inicio (28/12/2026) el crédito de una ilustración de IA no se pinta en su fila: lo dice la nota de abajo. El de una foto con licencia, siempre.
+    creditosVistos: [...document.querySelectorAll('#ntLista > li > .nt-credito')].map(c => [c.classList.contains('nt-credito--ia') ? 'ia' : 'foto', getComputedStyle(c).display !== 'none' && c.getBoundingClientRect().height > 0]),
     solapes: [...document.querySelectorAll('#ntLista > li')].filter(li => {
       const c = li.querySelector(':scope > .nt-credito'), t = li.querySelector(':scope > .x-nc');
-      if (!c) return false;
+      if (!c || getComputedStyle(c).display === 'none') return false;
       const bc = c.getBoundingClientRect(), bt = t.getBoundingClientRect(), bl = li.getBoundingClientRect();
       return bc.top < bt.bottom - 0.5 || bc.bottom > bl.bottom + 0.5 || bc.bottom > document.getElementById('ntNota').getBoundingClientRect().top + 0.5;
     }).length,
@@ -720,6 +722,7 @@ test('en Chromium, con fotos reales: el crédito debajo de cada tarjeta (con enl
       assert.equal(i.nota, 'Fotos de archivo con licencia libre e ilustraciones generadas con IA: ilustran el tema, no son de la noticia.');
       assert.equal(i.anchoPagina, ancho, 'sin desplazamiento horizontal');
       assert.equal(i.solapes, 0, `${ancho}: ningún crédito se monta en su tarjeta ni en la nota`);
+      assert.deepEqual(i.creditosVistos, [['foto', true], ['ia', false], ['foto', true], ['ia', false]], `${ancho}: en Inicio se ve el crédito de las fotos con licencia; el de las ilustraciones lo dice la nota`);
       for (const n of edicion.noticias.slice(0, 4)) {
         const cual = modelo.etiquetaReciente(n, HOY);
         assert.equal(await p.getByRole('link', { name: `${modelo.antetitulo(n, 'es')}${cual ? ' ' + cual : ''} ${n.titulo} Por qué te importa: ${n.porQueImporta} ${corta(n)} · ${modelo.fechaCorta(n.fecha)}`, exact: true }).count(), 1, 'el nombre del enlace sigue siendo el titular');

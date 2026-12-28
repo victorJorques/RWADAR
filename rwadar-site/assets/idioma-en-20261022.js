@@ -4216,6 +4216,11 @@
   "Chainterms, dato del 12/12/2026 ↗": "Chainterms, figure from 12/12/2026 ↗",
   "Más titulares del sector": "More headlines from the sector",
   "Se leen solos de cada medio y organismo: titular, fecha y enlace. RWAdar no los ha escrito ni comprobado.": "Read automatically from each outlet and authority: headline, date and link. RWAdar has not written or checked them.",
+  "Ver mi selección": "View my selection",
+  "Ver Reel en Instagram ↗": "Watch on Instagram ↗",
+  "RWAdar en Instagram": "RWAdar on Instagram",
+  "Ver el nuevo Reel de @rwadares en Instagram": "Watch the new @rwadares Reel on Instagram",
+  "En castellano, con su fuente y su fecha. Ábrelas y verás por qué te importa.": "With their source and their date. Open one to see why it matters to you."
 };
 if(typeof module==='object'&&module.exports)module.exports=Object.freeze(diccionario);else raiz.RWAdarEnglish=Object.freeze(diccionario);
 })(typeof globalThis==='object'?globalThis:this);

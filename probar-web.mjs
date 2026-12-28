@@ -1378,7 +1378,8 @@ prueba(`los resultados móviles muestran seis fichas y conservan las ${N_PLATAFO
 prueba('Academy ofrece el tutorial guiado manual sin vídeos ni canvas inventados',
   /id="academy"[^>]*aria-labelledby="academyTit"/.test(html) &&
   /data-movil-action="cerrar-academy"/.test(html) &&
-  /Academy · Tutorial guiado · 4 pasos/.test(html) && !/<video\b|<iframe\b/i.test(html) &&
+  // El único vídeo que puede haber en la portada es el Reel de «Sigue el radar cada día» (28/12/2026), dentro de sus marcas.
+  /Academy · Tutorial guiado · 4 pasos/.test(html) && !/<video\b|<iframe\b/i.test(html.replace(/<!--redes:ini-->[\s\S]*?<!--redes:fin-->/, '')) &&
   /data-ir="explain">Empezar tutorial 3D/.test(html) &&
   /<!--academy:ini-->[\s\S]*href="\/academy\/"[\s\S]*<!--academy:fin-->/.test(html) &&
   (html.match(/\bid=["'](?:explain|scene|gl)["']/g) || []).length === 3 &&
@@ -1558,16 +1559,29 @@ const panelGuardadosHTML = panelHTML('movilPanelGuardados');
 // páginas (en el pie) y la historia en seis capítulos, sus fuentes y la nota legal completa van en /aprende/.
 const aprendeHTML = lee('aprende/index.html');
 {
-  const orden = ['id="relPortada"', 'id="iniHoy"', 'id="iniTira"', 'id="iniCats"', 'id="iniBrief"', 'id="iniSemana"', 'id="inicioRadar"', 'id="iniHerr"', 'id="mercado"', 'id="relNuevas"', 'id="ntLista"', 'id="iniAcademy"', 'id="iniPlat"', 'id="iniRedes"', 'id="calculadora"'].map(x => panelInicioHTML.indexOf(x));
+  // El Inicio del 28/12/2026 (el vídeo que pasó Víctor: «que inicio se vea así»): portada, herramientas, radar, redes con el
+  // Reel, noticias, mercado, lo último con «Ver mi selección», semana (solo con algo guardado), briefing, categorías, Academy,
+  // plataformas, calculadora y, al final, las ventanas «Nos dejan pronto» / «Recién llegadas» (las pinta el JS antes de #finInicio).
+  const orden = ['id="relPortada"', 'id="iniHerr"', 'id="inicioRadar"', 'id="iniRedes"', 'id="ntLista"', 'id="mercado"', 'id="iniHoy"', 'id="iniTira"', 'id="relNuevas"', 'id="iniSemana"', 'id="iniBrief"', 'id="iniCats"', 'id="iniAcademy"', 'id="iniPlat"', 'id="calculadora"', 'id="finInicio"'].map(x => panelInicioHTML.indexOf(x));
+  const redesInicio = panelInicioHTML.slice(panelInicioHTML.indexOf('id="iniRedes"'), panelInicioHTML.indexOf('</section>', panelInicioHTML.indexOf('id="iniRedes"')));
   const aCalc = panelInicioHTML.indexOf('id="calculadora"');
   const inicioSinCalc = panelInicioHTML.slice(0, aCalc);
-  prueba('Inicio sigue el prototipo (versión 22): portada, lo último, categorías, briefing, semana, radar, herramientas, mercado, ofertas de tu país, noticias, Academy, plataformas, redes y la calculadora plegada; sin buscador',
+  prueba('Inicio sigue el vídeo de Víctor (28/12/2026): portada, herramientas, radar, redes con el Reel, noticias, mercado, lo último con «Ver mi selección», semana, briefing, categorías, Academy, plataformas y la calculadora plegada; sin buscador',
     orden.every((x, i) => x > 0 && (i === 0 || x > orden[i - 1])) &&
     ['href="/mercado/#noticias"', 'href="/#emisiones"', 'href="/#tool"', 'href="/mercado/#tokenizacion"', 'href="/comparar/"', 'href="/calculadora/"', 'href="/academy/"'].every(x => panelInicioHTML.includes(x)) &&
     // El país va en el botón y en el título de las ofertas; cambia con el que se elige arriba.
     /href="\/#emisiones" data-movil-ir="emisiones">(?:<span>)?Explorar ofertas/.test(panelInicioHTML) && /id="iniHoyRot"/.test(panelInicioHTML) &&
-    /<span id="relNuevasTxt">Para ti en<\/span> <span data-pais-nombre>España<\/span>/.test(panelInicioHTML) &&
-    /<span>Ver todas las ofertas<\/span>/.test(panelInicioHTML) &&
+    /<details class="x-plegable" id="relNuevas">\s*<summary id="relNuevasTit"><span translate="no" id="relNuevasTxt">Ver mi selección<\/span><\/summary>/.test(panelInicioHTML) &&
+    /<a class="x-b2 x-mini" href="\/#emisiones" data-movil-ir="emisiones"><span>Ver todas las ofertas<\/span>&nbsp;<span aria-hidden="true">›<\/span><\/a>/.test(panelInicioHTML) &&
+    // «Tu semana» nace oculta: solo sale con algo guardado. Las ventanas se pintan antes de #finInicio.
+    /<section class="x-caja" id="iniSemana" hidden /.test(panelInicioHTML) && /<div id="finInicio" hidden><\/div>/.test(panelInicioHTML) &&
+    // Redes: X, LinkedIn y, solo aquí, Instagram (@rwadares) con su Reel. El icono lleva al perfil; el Reel, a su página.
+    (redesInicio.match(/class="x-red"/g) || []).length === 2 && redesInicio.includes('<a class="x-red ig-perfil" href="https://www.instagram.com/rwadares/" target="_blank" rel="noopener noreferrer" aria-label="RWAdar en Instagram">') &&
+    redesInicio.includes('<div class="rw-reel" data-reel="https://www.instagram.com/reel/DhfnehvAASD/">') && redesInicio.includes('src="/assets/inicio/reel-portada-20261228.webp"') &&
+    /<a class="rw-destino" translate="no" href="https:\/\/www\.instagram\.com\/reel\/DhfnehvAASD\/" target="_blank" rel="noopener noreferrer">/.test(redesInicio) &&
+    // El vídeo nunca empieza solo: o no lo hay (la portada enlaza al Reel) o va sin autoplay y con su botón.
+    !/<video[^>]*\sautoplay/.test(redesInicio) && (/<video class="rw-reel-medio" playsinline preload="none"/.test(redesInicio) ? /data-reel-toque/.test(redesInicio) : /<a class="rw-reel-toque" href="https:\/\/www\.instagram\.com\/reel\/DhfnehvAASD\/"/.test(redesInicio)) &&
+    !/instagram\.com/.test(html.slice(html.indexOf('<!--pie:ini-->'), html.indexOf('<!--pie:fin-->'))) &&
     ['calculadora'].every(id => new RegExp(`<details class="x-plegable[^"]*" id="${id}"(?![^>]*\\sopen)`).test(panelInicioHTML)) &&
     !/<(?:textarea|input|form|select)\b/i.test(inicioSinCalc) && !/<(?:textarea|form|select)\b/i.test(panelInicioHTML) && !/<footer\b/.test(panelInicioHTML) &&
     /<section class="movil-menu-grupo" id="perfilComunidad"[^>]*\shidden>/.test(panelPerfilHTML));
@@ -1947,8 +1961,8 @@ prueba('HTML conserva sus recursos con huella sin depender de un precache del wo
   const mercadoHTML = lee('mercado/index.html');
   const a1 = html.search(/<section class="x-caja x-mk" id="mercado"/), bloque = html.slice(a1, html.indexOf('</section>', a1));
   const n1 = html.indexOf('<section class="x-sec" id="noticias"'), bloqueNt = html.slice(n1, html.indexOf('</section>', n1));
-  prueba('Inicio lleva el mercado a la vista antes de las ofertas y las noticias después, cada uno con su enlace a /mercado/; el HTML no trae cifras',
-    n1 > html.indexOf('id="relPortada"') && n1 > html.indexOf('id="relNuevas"') && a1 > html.indexOf('id="iniHerr"') && a1 < html.indexOf('id="relNuevas"') && !html.includes('data-tokenizacion') &&
+  prueba('Inicio lleva las noticias y, debajo, el mercado, los dos a la vista antes de las ofertas (28/12/2026), cada uno con su enlace a /mercado/; el HTML no trae cifras',
+    n1 > html.indexOf('id="iniRedes"') && n1 < a1 && a1 > html.indexOf('id="iniHerr"') && a1 < html.indexOf('id="relNuevas"') && !html.includes('data-tokenizacion') &&
     bloque.includes('id="mkTit">Mercado de activos tokenizados</h2>') && /<div class="mk mk--inicio" data-mercado="inicio">/.test(bloque) &&
     /id="iniMercado" href="\/mercado\/#tokenizacion"/.test(html) &&
     /data-noticias="portada"/.test(bloqueNt) && bloqueNt.includes('<ul class="x-nt x-nt--inicio" id="ntLista" aria-labelledby="ntTit" hidden></ul>') &&
@@ -2019,8 +2033,8 @@ prueba('HTML conserva sus recursos con huella sin depender de un precache del wo
   // Prototipo de Víctor (23/12/2026): en Inicio, cuatro noticias (las pinta el script); todas y su detalle, en /mercado/.
   const mercadoNt = lee('mercado/index.html');
   const enLista = mercadoNt.slice(mercadoNt.indexOf('<section id="noticias"'), mercadoNt.indexOf('</section>', mercadoNt.indexOf('<section id="noticias"')));
-  prueba('las noticias van en Inicio después de las ofertas, y el HTML no trae ninguna',
-    nt.EN_INICIO === 4 && panelInicioHTML.indexOf('id="ntLista"') > 0 && panelInicioHTML.indexOf('id="ntLista"') > panelInicioHTML.indexOf('id="relNuevas"') && !/ntDialogo/.test(panelInicioHTML) &&
+  prueba('las noticias van en Inicio tras el radar y las redes, antes del mercado y de las ofertas (28/12/2026), y el HTML no trae ninguna',
+    nt.EN_INICIO === 4 && panelInicioHTML.indexOf('id="ntLista"') > panelInicioHTML.indexOf('id="iniRedes"') && panelInicioHTML.indexOf('id="iniRedes"') > 0 && panelInicioHTML.indexOf('id="ntLista"') < panelInicioHTML.indexOf('id="relNuevas"') && !/ntDialogo/.test(panelInicioHTML) &&
     panelInicioHTML.includes('<p class="nt-nota" id="ntNota" hidden>Imágenes ilustrativas, no fotos de la noticia.</p>') &&
     datosNt.noticias.every(n => !html.includes(n.titulo)));
   const scriptNt = lee('assets/noticias-sector-20261110.js');

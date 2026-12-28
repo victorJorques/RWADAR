@@ -186,17 +186,20 @@ test('en Chromium: las píldoras resaltan su categoría, el radar lleva a Oferta
     await pagina.waitForTimeout(500);
     assert.equal(await pildora.getAttribute('aria-pressed'), 'false');
     assert.ok((await opacidades()).every(o => o === 1));
-    // Tocar un punto enseña su oferta debajo, con su ficha; y desde ahí, «Ver {tipo}» abre Ofertas con ese tipo.
+    // Tocar un punto enseña su oferta debajo, en una fila corta (28/12/2026, vídeo de Víctor) que es un enlace a su ficha, sin botones dentro.
     const punto = await pagina.evaluate(() => { const p = radarInicioPuntos.find(x => x.k === 'Tesoro y fondos' && x.slug !== radarInicioSel), b = document.getElementById('inicioRadar').getBoundingClientRect();
       return { slug: p.slug, x: b.width * p.x / 440, y: b.height * p.y / 440 }; });
     await pagina.click('#inicioRadar', { position: { x: punto.x, y: punto.y } });
     await pagina.waitForFunction(s => document.querySelector('#iniRadarFicha [data-ficha-oferta]')?.dataset.fichaOferta === s, punto.slug, { timeout: 5000 });
-    await pagina.click('#iniRadarFicha [data-ini-cat]');
-    await pagina.waitForFunction(() => document.body.dataset.movilPestana === 'buscar', null, { timeout: 5000 });
-    assert.deepEqual(await pagina.evaluate(() => [document.body.dataset.movilBuscar, location.hash, emiCat]), ['ofertas', '#emisiones', 'Tesoro y fondos']);
-    await pagina.click('#cbAbajo [data-cb-ir=inicio]');
-    await pagina.waitForFunction(() => document.body.dataset.movilPestana === 'inicio', null, { timeout: 5000 });
+    const fila = await pagina.evaluate(() => { const a = document.querySelector('#iniRadarFicha a.x-radar-fila'), b = a.getBoundingClientRect();
+      return { href: a.getAttribute('href'), slug: a.dataset.fichaOferta, dentro: document.querySelectorAll('#iniRadarFicha button, #iniRadarFicha a').length,
+        alto: b.height, foto: a.querySelector('img').getBoundingClientRect().width, titulo: a.querySelector('b').textContent.length > 0, nombre: a.getAttribute('aria-label') }; });
+    assert.equal(fila.href, '/ofertas/' + punto.slug); assert.equal(fila.slug, punto.slug); assert.equal(fila.dentro, 1, 'la fila es el único enlace: nada dentro');
+    assert.ok(fila.alto >= 56 && fila.alto <= 140 && fila.foto >= 44 && fila.titulo && /^Ver ficha de /.test(fila.nombre), JSON.stringify(fila));
     assert.deepEqual(errores, [], 'sin errores de página');
+    // Y abre la ficha de esa oferta.
+    await pagina.click('#iniRadarFicha a.x-radar-fila');
+    await pagina.waitForURL(u => u.pathname === '/ofertas/' + punto.slug, { timeout: 10000 });
     await contexto.close();
     // Con «reducir movimiento», nada gira.
     const quieta = await abrir(navegador, 390, 844, 'es');

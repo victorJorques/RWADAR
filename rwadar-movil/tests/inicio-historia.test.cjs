@@ -131,16 +131,19 @@ test('cada capítulo acaba en «Fuentes de este apartado» y las 38 fuentes van 
 });
 
 test('el aviso de riesgo va en la portada, con el botón y las cifras, antes del radar (23/12/2026)', () => {
+  // Desde el 28/12/2026 (vídeo de Víctor) las herramientas van entre la portada y el radar.
   const inicio = leer('componentes', 'Inicio.js');
-  const portada = inicio.slice(inicio.indexOf('<View style={e.portada}>'), inicio.indexOf('<RadarOfertas ofertas'));
+  const portada = inicio.slice(inicio.indexOf('<View style={e.portada}>'), inicio.indexOf('<Herramientas onAbrir'));
   assert.ok(portada.length > 100);
   assert.match(portada, /onDestino\('ofertas'\)/);
   assert.match(portada, /verUltimo\(\)/);
   assert.match(portada, /<Text style=\{e\.avisoPortada\}>Invertir tiene riesgos\. RWAdar no asesora, no vende ni custodia tu dinero\.<\/Text>/);
   assert.doesNotMatch(portada.slice(portada.indexOf('e.avisoPortada')), /numberOfLines/, 'el aviso no se corta');
-  // El orden de la versión 22 del prototipo (25/12/2026), el mismo que la web.
-  const orden = ['<View style={e.portada}>', '<LoUltimo', '<Categorias', '<Briefing', '<Semana', '<RadarOfertas ofertas', '<Herramientas', '<MercadoCotizacion',
-    'testID="inicio-ofertas"', '<NoticiasSector modo="compacta"', '<BannerAcademy', '<RedesInicio', '<CalculadoraInicio'].map((x) => inicio.indexOf(x));
+  // El orden del Inicio del 28/12/2026 (el vídeo que pasó Víctor), el mismo que la web.
+  const orden = ['<View style={e.portada}>', '<Herramientas onAbrir', '<RadarOfertas ofertas', '<RedesInicio', '<NoticiasSector modo="compacta"', '<MercadoCotizacion',
+    '<LoUltimo', 'testID="inicio-ofertas"', '<Semana', '<Briefing', '<Categorias', '<BannerAcademy', '<CalculadoraInicio', '<VentanasInicio'].map((x) => inicio.indexOf(x));
+  // «Tu semana» solo sale si hay algo guardado (ofertas o plataformas).
+  assert.match(inicio, /\{guardadas\.length \+ plataformasGuardadas > 0 \? <Semana /);
   assert.ok(orden.every((x) => x > 0)); assert.deepEqual(orden, [...orden].sort((a, b) => a - b));
   // Sin catálogo vigente no se afirma nada: ni cifras ni ofertas elegidas.
   assert.match(inicio, /const elegidas = cifras\.vigente \? ofertasParaInicio\(/);

@@ -96,8 +96,7 @@
      primeras). Aquí no hay ninguna cifra escrita. -->
 <section class="x-panel" id="movilPanelInicio" data-movil-panel="inicio" aria-labelledby="inicioPortadaTit" tabindex="-1">
   <div class="x-wrap" data-inicio-pendiente>
-    <!-- 25/12/2026, versión 22 del prototipo: portada con foto, lo último de verdad, categorías, briefing, semana,
-         radar, herramientas, mercado, ofertas, noticias, Academy, plataformas y redes. -->
+    <!-- Inicio: herramientas, radar y redes tras la portada. Las ventanas de ofertas cierran el contenido. -->
     <section class="x-hero" id="relPortada" aria-labelledby="inicioPortadaTit">
       <picture class="x-hero-foto"><source media="(max-width: 767px)" srcset="/assets/inicio/portada-movil-20261225.webp" width="800" height="665"><img src="/assets/inicio/portada-20261225.webp" alt="" width="1400" height="665" fetchpriority="high" decoding="async"></picture>
       <div class="x-hero-in">
@@ -114,38 +113,18 @@
     </section>
     <p class="x-riesgo">Invertir tiene riesgos. RWAdar no asesora, no vende ni custodia tu dinero.</p>
 
-    <section class="x-caja x-hoy" id="iniHoy" aria-labelledby="iniHoyTit" tabindex="-1">
-      <div class="x-sec-cab"><h2 id="iniHoyTit"><span id="iniHoyRot">Lo último en</span> <span data-pais-nombre>España</span></h2><span class="x-sello" id="iniHoyFecha" translate="no" hidden></span></div>
-      <p class="x-sub">Tres cambios reales, con su fecha. Léelos y estás al día.</p>
-      <div id="iniHoyOferta"></div>
-      <a class="x-tira" id="iniTira" href="/mercado/#noticias" hidden><b id="iniTiraRot">Novedades de hoy</b> <span class="x-tira-t" id="iniTiraTxt" translate="no" lang="es"></span></a>
-      <div id="iniHoyPlat"></div>
-      <button class="x-b x-al-dia" id="iniAlDia" type="button" aria-pressed="false">Ya estoy al día</button>
-    </section>
-
-    <section class="x-sec" id="iniCats" aria-labelledby="iniCatsTit">
-      <div class="x-sec-cab"><h2 id="iniCatsTit">Explora por categoría</h2></div>
-      <p class="x-sub">Toca una y entra directo a lo tuyo.</p>
-      <ul class="x-cats" id="iniCatsLista"></ul>
-    </section>
-
-    <section class="x-caja x-brief" id="iniBrief" aria-labelledby="iniBriefTit">
-      <p class="x-ante">90 segundos · Sin humo</p>
-      <h2 class="x-h2" id="iniBriefTit">Tu briefing, y ya estás al día.</h2>
-      <p class="x-sub">Tres pasos cortos para volver cada día. Sin promesas: disponibilidad, coste, riesgos y fuente.</p>
-      <ol class="x-brief-pasos">
-        <li><a href="#iniHoy" data-brief="1"><b>Qué ha cambiado</b><small>Lo último en tu país, con su fecha y su fuente.</small></a></li>
-        <li><a href="/#guardados" data-brief="2" data-cb-ir="guardados"><b>Lo que vigilas</b><small>Revisa tus guardados y su estado.</small></a></li>
-        <li><a href="/academy/" data-brief="3"><b>Una lección corta</b><small>Aprende una idea y aplícala a una oferta real.</small></a></li>
-      </ol>
-      <p class="x-brief-pie" role="status"><b id="iniBriefN" translate="no">0/3</b> <span id="iniBriefTxt">Sin prisa: esto se acaba, no es una lista infinita.</span></p>
-    </section>
-
-    <section class="x-caja" id="iniSemana" aria-labelledby="iniSemanaTit">
-      <h2 class="x-h2" id="iniSemanaTit">Tu semana en el radar</h2>
-      <p class="x-sub">Volver un minuto vale más que mirar una hora. Se apunta solo en este navegador.</p>
-      <ol class="x-semana" id="iniSemanaDias" aria-label="Los últimos siete días"></ol>
-      <div class="x-hero-b"><button class="x-b" type="button" id="iniCompartir">Compartir RWAdar</button><a class="x-b2" href="#iniHoy">Ver qué ha cambiado</a></div>
+    <section class="x-caja x-herrs" id="iniHerr" aria-labelledby="iniHerrTit">
+      <p class="x-ante">Herramientas · Decide en minutos</p>
+      <h2 class="x-h2" id="iniHerrTit">Todo lo que ofrecemos, a un toque</h2>
+      <p class="x-sub">Compara, calcula tu escenario y vigila cambios. Con fuente y fecha.</p>
+      <ul>
+        <li><a class="x-herr" href="/comparar/"><span class="x-ico"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 8h15M15 4l4 4-4 4M20 16H5M9 12l-4 4 4 4"/></svg></span><span><b>Comparador</b><small>Hasta tres ofertas, lado a lado</small></span></a></li>
+        <li><a class="x-herr" href="/calculadora/"><span class="x-ico"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 6.5A6.5 6.5 0 1 0 17 17.5M4 10.5h9M4 14h7"/></svg></span><span><b>Calculadora</b><small>Lo que cuesta, en euros</small></span></a></li>
+        <li><a class="x-herr" href="/#guardados" data-cb-ir="guardados"><span class="x-ico"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4"/></svg></span><span><b>Mi radar</b><small>Lo que guardas, vigilado</small></span></a></li>
+        <li><a class="x-herr" href="/#tool" data-movil-ir="tool"><span class="x-ico"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2.8l8 4.6v9.2l-8 4.6-8-4.6V7.4z"/></svg></span><span><b>Plataformas</b><small>Quién responde, por escrito</small></span></a></li>
+        <li class="x-ancha"><a class="x-herr" href="/mercado/#noticias"><span class="x-ico"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h11v16H7a2 2 0 0 1-2-2zM16 9h3v9a2 2 0 0 1-2 2M8.5 8h4M8.5 12h4M8.5 16h4"/></svg></span><span><b>Noticias</b><small>Lo que cambia y por qué te importa</small></span></a></li>
+        <li class="x-ancha"><a class="x-herr" href="/academy/"><span class="x-ico"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3.5l2.3 6.2 6.2 2.3-6.2 2.3L12 20.5l-2.3-6.2L3.5 12l6.2-2.3z"/></svg></span><span><b>Academy</b><small>Lecciones cortas, sin jerga</small></span></a></li>
+      </ul>
     </section>
 
     <section class="x-sec" id="iniRadarSec" aria-labelledby="iniRadarTit">
@@ -161,35 +140,60 @@
       </div>
     </section>
 
-    <section class="x-caja x-herrs" id="iniHerr" aria-labelledby="iniHerrTit">
-      <p class="x-ante">Herramientas · Decide en minutos</p>
-      <h2 class="x-h2" id="iniHerrTit">Todo lo que ofrecemos, a un toque</h2>
-      <p class="x-sub">Compara, calcula tu escenario y vigila cambios. Con fuente y fecha.</p>
-      <ul>
-        <li><a class="x-herr" href="/comparar/"><span class="x-ico"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 8h15M15 4l4 4-4 4M20 16H5M9 12l-4 4 4 4"/></svg></span><span><b>Comparador</b><small>Hasta tres ofertas, lado a lado</small></span></a></li>
-        <li><a class="x-herr" href="/calculadora/"><span class="x-ico"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 6.5A6.5 6.5 0 1 0 17 17.5M4 10.5h9M4 14h7"/></svg></span><span><b>Calculadora</b><small>Lo que cuesta, en euros</small></span></a></li>
-        <li><a class="x-herr" href="/#guardados" data-cb-ir="guardados"><span class="x-ico"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4"/></svg></span><span><b>Mi radar</b><small>Lo que guardas, vigilado</small></span></a></li>
-        <li><a class="x-herr" href="/#tool" data-movil-ir="tool"><span class="x-ico"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2.8l8 4.6v9.2l-8 4.6-8-4.6V7.4z"/></svg></span><span><b>Plataformas</b><small>Quién responde, por escrito</small></span></a></li>
-        <li class="x-ancha"><a class="x-herr" href="/mercado/#noticias"><span class="x-ico"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h11v16H7a2 2 0 0 1-2-2zM16 9h3v9a2 2 0 0 1-2 2M8.5 8h4M8.5 12h4M8.5 16h4"/></svg></span><span><b>Noticias</b><small>Lo que cambia y por qué te importa</small></span></a></li>
-        <li class="x-ancha"><a class="x-herr" href="/academy/"><span class="x-ico"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3.5l2.3 6.2 6.2 2.3-6.2 2.3L12 20.5l-2.3-6.2L3.5 12l6.2-2.3z"/></svg></span><span><b>Academy</b><small>Lecciones cortas, sin jerga</small></span></a></li>
-      </ul>
+    <section class="x-redes" id="iniRedes" aria-labelledby="iniRedesTit">
+      <div><h2 id="iniRedesTit">Sigue el radar cada día</h2><p>Novedades, nuevas ofertas y avisos de disponibilidad en tu país, también en redes.</p></div>
+      <!--redes:ini--><div class="x-red-lista"><a class="x-red" href="https://x.com/RWAdarES" target="_blank" rel="noopener" aria-label="RWAdar en X"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path fill="currentColor" stroke="none" d="M4 3h3.2l4.3 5.8L16.7 3H20l-6.9 8.2L20.5 21h-3.2l-4.7-6.3L7 21H3.7l7.4-8.8z"/></svg></a><a class="x-red" href="https://www.linkedin.com/company/rwadar/" target="_blank" rel="noopener" aria-label="RWAdar en LinkedIn"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3.5" y="3.5" width="17" height="17" rx="3.5"/><path d="M8 10.5V17M8 7.4v.1M11.5 17v-3.6c0-1.5 1-2.6 2.4-2.6s2.4 1.1 2.4 2.6V17"/></svg></a><a class="x-red ig-perfil" href="https://www.instagram.com/rwadares/" target="_blank" rel="noopener noreferrer" aria-label="RWAdar en Instagram"><svg width="21" height="21" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7.0301.084c-1.2768.0602-2.1487.264-2.911.5634-.7888.3075-1.4575.72-2.1228 1.3877-.6652.6677-1.075 1.3368-1.3802 2.127-.2954.7638-.4956 1.6365-.552 2.914-.0564 1.2775-.0689 1.6882-.0626 4.947.0062 3.2586.0206 3.6671.0825 4.9473.061 1.2765.264 2.1482.5635 2.9107.308.7889.72 1.4573 1.388 2.1228.6679.6655 1.3365 1.0743 2.1285 1.38.7632.295 1.6361.4961 2.9134.552 1.2773.056 1.6884.069 4.9462.0627 3.2578-.0062 3.668-.0207 4.9478-.0814 1.28-.0607 2.147-.2652 2.9098-.5633.7889-.3086 1.4578-.72 2.1228-1.3881.665-.6682 1.0745-1.3378 1.3795-2.1284.2957-.7632.4966-1.636.552-2.9124.056-1.2809.0692-1.6898.063-4.948-.0063-3.2583-.021-3.6668-.0817-4.9465-.0607-1.2797-.264-2.1487-.5633-2.9117-.3084-.7889-.72-1.4568-1.3876-2.1228C21.2982 1.33 20.628.9208 19.8378.6165 19.074.321 18.2017.1197 16.9244.0645 15.6471.0093 15.236-.005 11.977.0014 8.718.0076 8.31.0215 7.0301.0839m.1402 21.6932c-1.17-.0509-1.8053-.2453-2.2287-.408-.5606-.216-.96-.4771-1.3819-.895-.422-.4178-.6811-.8186-.9-1.378-.1644-.4234-.3624-1.058-.4171-2.228-.0595-1.2645-.072-1.6442-.079-4.848-.007-3.2037.0053-3.583.0607-4.848.05-1.169.2456-1.805.408-2.2282.216-.5613.4762-.96.895-1.3816.4188-.4217.8184-.6814 1.3783-.9003.423-.1651 1.0575-.3614 2.227-.4171 1.2655-.06 1.6447-.072 4.848-.079 3.2033-.007 3.5835.005 4.8495.0608 1.169.0508 1.8053.2445 2.228.408.5608.216.96.4754 1.3816.895.4217.4194.6816.8176.9005 1.3787.1653.4217.3617 1.056.4169 2.2263.0602 1.2655.0739 1.645.0796 4.848.0058 3.203-.0055 3.5834-.061 4.848-.051 1.17-.245 1.8055-.408 2.2294-.216.5604-.4763.96-.8954 1.3814-.419.4215-.8181.6811-1.3783.9-.4224.1649-1.0577.3617-2.2262.4174-1.2656.0595-1.6448.072-4.8493.079-3.2045.007-3.5825-.006-4.848-.0608M16.953 5.5864A1.44 1.44 0 1 0 18.39 4.144a1.44 1.44 0 0 0-1.437 1.4424M5.8385 12.012c.0067 3.4032 2.7706 6.1557 6.173 6.1493 3.4026-.0065 6.157-2.7701 6.1506-6.1733-.0065-3.4032-2.771-6.1565-6.174-6.1498-3.403.0067-6.156 2.771-6.1496 6.1738M8 12.0077a4 4 0 1 1 4.008 3.9921A3.9996 3.9996 0 0 1 8 12.0077"/></svg></a></div><div class="rw-publicacion"><div class="rw-reel" data-reel="https://www.instagram.com/reel/DhfnehvAASD/"><img class="rw-reel-fondo" src="/assets/inicio/reel-portada-20261228.webp" width="720" height="1280" loading="lazy" decoding="async" alt=""><a class="rw-reel-toque" href="https://www.instagram.com/reel/DhfnehvAASD/" target="_blank" rel="noopener noreferrer" aria-label="Ver el nuevo Reel de @rwadares en Instagram"><img class="rw-reel-medio" src="/assets/inicio/reel-portada-20261228.webp" width="720" height="1280" loading="lazy" decoding="async" alt=""><span class="rw-play" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M8 5.2v13.6L19 12z"/></svg></span></a><strong translate="no">@rwadares</strong><a class="rw-destino" translate="no" href="https://www.instagram.com/reel/DhfnehvAASD/" target="_blank" rel="noopener noreferrer"><span lang="es">Ver Reel en Instagram ↗</span><span lang="en">Watch on Instagram ↗</span></a></div></div><!--redes:fin-->
+    </section>
+
+    <section class="x-sec" id="noticias" aria-labelledby="ntTit" data-noticias="portada">
+      <div class="x-sec-cab"><h2 id="ntTit">Novedades de hoy</h2><a class="x-b2 x-mini" href="/mercado/#noticias"><span>Todas las noticias</span>&nbsp;<span aria-hidden="true">›</span></a></div>
+      <p class="x-sub">En castellano, con su fuente y su fecha. Ábrelas y verás por qué te importa.</p>
+      <ul class="x-nt x-nt--inicio" id="ntLista" aria-labelledby="ntTit" hidden></ul>
+      <p class="nt-estado" id="ntEstado" role="status">Cargando las noticias…</p>
+      <p class="nt-nota" id="ntNota" hidden>Imágenes ilustrativas, no fotos de la noticia.</p>
     </section>
 
     <section class="x-caja x-mk" id="mercado" aria-labelledby="mkTit"><h2 class="x-ante" id="mkTit">Mercado de activos tokenizados</h2>
       <div class="mk mk--inicio" data-mercado="inicio"><div class="mk-cuerpo" id="mkCuerpo" aria-busy="true"><p class="mk-estado">Cargando los datos de CoinGecko…</p></div></div></section>
 
-    <section class="x-sec" id="relNuevas" aria-labelledby="relNuevasTit">
-      <div class="x-sec-cab"><h2 id="relNuevasTit"><span id="relNuevasTxt">Para ti en</span> <span data-pais-nombre>España</span></h2><a class="x-b2 x-mini" href="/#emisiones" data-movil-ir="emisiones"><span>Ver todas las ofertas</span>&nbsp;<span aria-hidden="true">›</span></a></div>
+    <section class="x-caja x-hoy" id="iniHoy" aria-labelledby="iniHoyTit" tabindex="-1">
+      <div class="x-sec-cab"><h2 id="iniHoyTit"><span id="iniHoyRot">Lo último en</span> <span data-pais-nombre>España</span></h2><span class="x-sello" id="iniHoyFecha" translate="no" hidden></span></div>
+      <p class="x-sub">Tres cambios reales, con su fecha. Léelos y estás al día.</p>
+      <div id="iniHoyOferta"></div>
+      <a class="x-tira" id="iniTira" href="/mercado/#noticias" hidden><b id="iniTiraRot">Novedades de hoy</b> <span class="x-tira-t" id="iniTiraTxt" translate="no" lang="es"></span></a>
+      <div id="iniHoyPlat"></div>
+      <button class="x-b x-al-dia" id="iniAlDia" type="button" aria-pressed="false">Ya estoy al día</button>
+      <details class="x-plegable" id="relNuevas">
+        <summary id="relNuevasTit"><span translate="no" id="relNuevasTxt">Ver mi selección</span></summary>
+        <a class="x-b2 x-mini" href="/#emisiones" data-movil-ir="emisiones"><span>Ver todas las ofertas</span>&nbsp;<span aria-hidden="true">›</span></a>
       <p class="x-sub" id="relNuevasSub">Lo que sí puedes contratar desde tu país, primero.</p>
       <div class="x-rejilla" id="relNuevasLista"></div>
+    </details>
     </section>
 
-    <section class="x-sec" id="noticias" aria-labelledby="ntTit" data-noticias="portada">
-      <div class="x-sec-cab"><h2 id="ntTit">Novedades de hoy</h2><a class="x-b2 x-mini" href="/mercado/#noticias"><span>Todas las noticias</span>&nbsp;<span aria-hidden="true">›</span></a></div>
-      <p class="x-sub">En castellano, con su fuente, su fecha y por qué te importa.</p>
-      <ul class="x-nt x-nt--inicio" id="ntLista" aria-labelledby="ntTit" hidden></ul>
-      <p class="nt-estado" id="ntEstado" role="status">Cargando las noticias…</p>
-      <p class="nt-nota" id="ntNota" hidden>Imágenes ilustrativas, no fotos de la noticia.</p>
+    <section class="x-caja" id="iniSemana" hidden aria-labelledby="iniSemanaTit">
+      <h2 class="x-h2" id="iniSemanaTit">Tu semana en el radar</h2>
+      <p class="x-sub">Volver un minuto vale más que mirar una hora. Se apunta solo en este navegador.</p>
+      <ol class="x-semana" id="iniSemanaDias" aria-label="Los últimos siete días"></ol>
+      <div class="x-hero-b"><button class="x-b" type="button" id="iniCompartir">Compartir RWAdar</button><a class="x-b2" href="#iniHoy">Ver qué ha cambiado</a></div>
+    </section>
+
+    <section class="x-caja x-brief" id="iniBrief" aria-labelledby="iniBriefTit">
+      <p class="x-ante">90 segundos · Sin humo</p>
+      <h2 class="x-h2" id="iniBriefTit">Tu briefing, y ya estás al día.</h2>
+      <p class="x-sub">Tres pasos cortos para volver cada día. Sin promesas: disponibilidad, coste, riesgos y fuente.</p>
+      <ol class="x-brief-pasos">
+        <li><a href="#iniHoy" data-brief="1"><b>Qué ha cambiado</b><small>Lo último en tu país, con su fecha y su fuente.</small></a></li>
+        <li><a href="/#guardados" data-brief="2" data-cb-ir="guardados"><b>Lo que vigilas</b><small>Revisa tus guardados y su estado.</small></a></li>
+        <li><a href="/academy/" data-brief="3"><b>Una lección corta</b><small>Aprende una idea y aplícala a una oferta real.</small></a></li>
+      </ol>
+      <p class="x-brief-pie" role="status"><b id="iniBriefN" translate="no">0/3</b> <span id="iniBriefTxt">Sin prisa: esto se acaba, no es una lista infinita.</span></p>
+    </section>
+
+    <section class="x-sec" id="iniCats" aria-labelledby="iniCatsTit">
+      <div class="x-sec-cab"><h2 id="iniCatsTit">Explora por categoría</h2></div>
+      <p class="x-sub">Toca una y entra directo a lo tuyo.</p>
+      <ul class="x-cats" id="iniCatsLista"></ul>
     </section>
 
     <section class="x-banner" id="iniAcademy" aria-labelledby="iniAcademyTit">
@@ -200,11 +204,6 @@
     <section class="x-sec" id="iniPlat" aria-labelledby="iniPlatTit">
       <div class="x-sec-cab"><h2 id="iniPlatTit">Plataformas, sin humo</h2><a class="x-b2 x-mini" href="/#tool" data-movil-ir="tool"><span>Ver plataformas</span>&nbsp;<span aria-hidden="true">›</span></a></div>
       <p class="x-sub">Quién responde detrás de cada oferta, con su registro y su dominio para que los compruebes.</p>
-    </section>
-
-    <section class="x-redes" id="iniRedes" aria-labelledby="iniRedesTit">
-      <div><h2 id="iniRedesTit">Sigue el radar cada día</h2><p>Novedades, nuevas ofertas y avisos de disponibilidad en tu país, también en redes.</p></div>
-      <!--redes:ini--><div class="x-red-lista"><a class="x-red" href="https://x.com/RWAdarES" target="_blank" rel="noopener" aria-label="RWAdar en X"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path fill="currentColor" stroke="none" d="M4 3h3.2l4.3 5.8L16.7 3H20l-6.9 8.2L20.5 21h-3.2l-4.7-6.3L7 21H3.7l7.4-8.8z"/></svg></a><a class="x-red" href="https://www.linkedin.com/company/rwadar/" target="_blank" rel="noopener" aria-label="RWAdar en LinkedIn"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3.5" y="3.5" width="17" height="17" rx="3.5"/><path d="M8 10.5V17M8 7.4v.1M11.5 17v-3.6c0-1.5 1-2.6 2.4-2.6s2.4 1.1 2.4 2.6V17"/></svg></a></div><!--redes:fin-->
     </section>
 
     <!-- La calculadora de resultados, plegada: sigue aquí sin alargar la portada. -->
@@ -312,6 +311,7 @@
       </div>
       <p class="ci-legal">Simulación con tus números: no es una previsión ni una oferta. La rentabilidad pasada no garantiza la futura y puedes perder dinero.</p>
       </div></details>
+    <div id="finInicio" hidden></div>
   </div>
 </section>
 
@@ -4218,7 +4218,7 @@
   <aside class="colab wrap" id="colaboradoras" aria-labelledby="colabTit">
     <p class="colab-tit" id="colabTit">Empresas colaboradoras</p>
     <ul class="colab-logos">
-      <li><a href="https://hausera.io/?utm_source=rwadar&amp;utm_medium=referral&amp;utm_campaign=colaboradoras" target="_blank" rel="noopener" aria-label="Hausera (abre su web)"><img src="/assets/hausera-logo-20261201.png" alt="Hausera" width="240" height="69" loading="lazy" decoding="async"></a></li>
+      <li><a href="https://hausera.io/?utm_source=rwadar&amp;utm_medium=referral&amp;utm_campaign=colaboradoras" target="_blank" rel="noopener" aria-label="Hausera (abre su web)"><img src="/assets/hausera-logo-20261228.png" alt="Hausera" width="475" height="138" loading="lazy" decoding="async"></a></li>
     </ul>
     <p class="colab-nota">Nos facilitan su documentación oficial para explicarla con su fuente. No pagan a RWAdar: no cobramos por las fichas ni recibimos dinero de las inversiones. <a href="/transparencia-comercial#colaboradoras">Qué significa</a></p>
   </aside>

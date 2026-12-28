@@ -114,6 +114,8 @@ test('todos los textos de las pantallas nuevas tienen su inglés', () => {
       StringLiteral(r) {
         const v = r.node.value.trim();
         if (r.parentPath.isImportDeclaration() || r.parentPath.isObjectProperty({ key: r.node })) return;
+        // Un par escrito a mano en los dos idiomas (`en ? 'New arrivals' : 'Recién llegadas'`) ya trae su inglés.
+        if (r.findParent((p) => p.isConditionalExpression() && p.get('test').isIdentifier({ name: 'en' }))) return;
         if (/^[A-ZÁÉÍÓÚ¿«]/.test(v) && /[a-záéíóú]{2}/.test(v) && idioma.ingles(v) === v) faltan.add(`${n}: ${v}`);
       },
       JSXText(r) { const v = r.node.value.replace(/\s+/g, ' ').trim(); if (/[a-záéíóú]{3}/.test(v) && idioma.ingles(v) === v) faltan.add(`${n}: ${v}`); },

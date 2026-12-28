@@ -2228,17 +2228,19 @@ function radarInicioSvg(ofertas,sin){
  return s+'<circle id="irSel" class="ir-sel" cx="220" cy="220" r="11" fill="none" stroke="#F7F5F0" stroke-width="2" visibility="hidden"/><path d="M210 206h20l10 14-10 14h-20l-10-14z" fill="#25E39A"/><path d="M200 220h40l-10 14h-20z" fill="#0F7A57"/>';
 }
 /* La oferta elegida en el radar: lo mismo que su tarjeta, con sus tres salidas. */
+function fechaCortaInicio(iso,en){
+ const d=new Date(iso+'T00:00:00Z');
+ return Number.isFinite(d.getTime())?d.toLocaleDateString(en?'en-GB':'es-ES',{day:'numeric',month:'short',timeZone:'UTC'}).replace('.',''):'';
+}
+/* La oferta elegida en el radar (28/12/2026): una fila corta —foto, plataforma, fecha, título y si puedes contratarla— que
+   abre su ficha. Guardar y comparar siguen en la ficha y en «Ver mi selección». */
 function fichaRadarInicio(o){
  if(!o)return '';
- const r=resumenEditorialOferta(o),i=imagenOfertaLocal(o),d=datosCortosOferta(o,r),pais=estadoTextoPais(o,r),f=fechaTarjetaInicio(o),guardada=typeof Favoritos!=='undefined'&&Favoritos.tiene('ofertas',o.slug);
- const minimo=/^\d/.test(d.minimo)?'Desde '+d.minimo:d.minimo==='Sin confirmar'?'Mínimo sin confirmar':d.minimo;
- return '<div class="'+claseCatOferta(o.categoria)+'"><img src="'+escHtml(i.src)+'" alt=""'+respaldoImagen(i)+' width="640" height="440" loading="lazy" decoding="async"><div>'+
-  '<p class="x-of-cat"><span>'+escHtml(catTarjeta(o.categoria))+'</span> · <span class="x-est-'+pais+'">'+escHtml(ETIQUETAS_PAIS[pais])+'</span></p><h3 lang="es" translate="no">'+escHtml(o.titulo)+'</h3>'+
-  '<p class="x-of-datos-l"><span>'+escHtml(minimo)+'</span> · <span>'+escHtml(costeCortoInicio(r,o))+'</span></p>'+
-  '<p class="x-of-emi"><span translate="no" lang="es">'+escHtml(o.plataformaNombre)+'</span>'+(f?' · <time datetime="'+escHtml(f.fecha)+'">'+escHtml(fechaBarras(f.fecha))+'</time>':'')+'</p></div></div>'+
-  '<div class="x-radar-b"><a class="x-b" href="'+escHtml(rutaFichaOferta(o))+'" data-ficha-oferta="'+escHtml(o.slug)+'" aria-label="Ver ficha de '+escHtml(o.titulo)+'">Ver ficha</a>'+
-  '<button class="x-b2 fav-local'+(guardada?' on':'')+'" type="button" data-guardar-oferta="'+escHtml(o.slug)+'" aria-pressed="'+guardada+'" aria-label="'+escHtml((guardada?'Quitar de guardadas: ':'Guardar: ')+o.titulo)+'">'+(guardada?'♥ Guardada':'♡ Guardar')+'</button>'+
-  '<a class="x-b2" href="/#emisiones" data-ini-cat="'+escHtml(o.categoria)+'"><span>Ver</span> <span>'+escHtml(catTarjeta(o.categoria))+'</span></a></div>';
+ const r=resumenEditorialOferta(o),i=imagenOfertaLocal(o),pais=estadoTextoPais(o,r),f=fechaTarjetaInicio(o),en=idiomaInicio()==='en';
+ return '<a class="v-fila x-radar-fila '+claseCatOferta(o.categoria)+'" href="'+escHtml(rutaFichaOferta(o))+'" data-ficha-oferta="'+escHtml(o.slug)+'" aria-label="Ver ficha de '+escHtml(o.titulo)+'">'+
+  '<img src="'+escHtml(i.src)+'" alt=""'+respaldoImagen(i)+' width="56" height="56" loading="lazy" decoding="async">'+
+  '<span><span class="v-dato"><strong translate="no" lang="es">'+escHtml(o.plataformaNombre)+'</strong>'+(f?'<time datetime="'+escHtml(f.fecha)+'" translate="no">'+escHtml(fechaCortaInicio(f.fecha,en))+'</time>':'')+'</span>'+
+  '<b lang="es" translate="no">'+escHtml(o.titulo)+'</b><small><span class="x-est-'+pais+'">'+escHtml(ETIQUETAS_PAIS[pais])+'</span> · <span>'+escHtml(catTarjeta(o.categoria))+'</span></small></span><i aria-hidden="true">›</i></a>';
 }
 function elegirEnRadar(slug){
  const lista=ofertasCatalogoInicio(),caja=document.getElementById('iniRadarFicha');if(!caja)return;
@@ -2350,6 +2352,86 @@ function pintarNombrePais(){
 }
 /* «Lo último en {país}» (versión 22): la oferta más nueva que se puede contratar, la primera noticia (la escribe
    noticias-sector) y las plataformas más nuevas, cada una con su fecha real. Dice «Hoy» solo si algo es de hoy. */
+/* Ventanas de Inicio. Solo fechas explícitas de suscripción, nunca de revisión o reembolso. */
+function ventanasInicio(lista, hoy, alta, estado, vigente, en) {
+  const grupos = [[], []], vistos = new Set();
+  const dia = (s) => Date.parse(s + 'T00:00:00Z') / 86400000;
+  const fecha = (s) => s && Number.isFinite(dia(s)) && new Date(dia(s)*86400000).toISOString().slice(0,10) === s;
+  if (!fecha(hoy)) return grupos;
+  const etiquetas = en ? ['Available','Conditions apply','Access unconfirmed'] : ['Disponible','Con requisitos','Acceso sin confirmar'];
+  for (const o of lista) {
+    if (!o || !o.slug || vistos.has(o.slug) || o.coleccion !== 'principales' || o.estadoRevision !== 'actual' ||
+        o.avisos?.some(a => a?.tono === 'stop') || !vigente(o)) continue;
+    const acceso = ['disponible','con_requisitos','sin_confirmar'].indexOf(estado(o));
+    if (acceso < 0) continue;
+    vistos.add(o.slug);
+    const periodos = (o.metricas || []).filter(m => /^(Suscripción|Fin de suscripción|Cierre de suscripción)$/i.test(m.etiqueta));
+    const valor = periodos.length === 1 ? periodos[0].valor : '';
+    const m = /^(?:Del (\d\d)\/(\d\d)\/(\d{4}) al |(?:Abierta )?hasta (?:el )?)(\d\d)\/(\d\d)\/(\d{4})(?:, o antes si .+)?$/i.exec(valor);
+    const fin = m ? m[6]+'-'+m[5]+'-'+m[4] : '';
+    if (m && m[1]) {
+      const inicio = m[3]+'-'+m[2]+'-'+m[1];
+      if (!fecha(inicio) || inicio > hoy) continue;
+    }
+    if (fin && (!fecha(fin) || fin < hoy)) continue;
+    const f = alta(o);
+    const agregar = (grupo, iso) => {
+      const fechaCorta = new Date(iso+'T00:00:00Z').toLocaleDateString(en?'en-GB':'es-ES',{day:'numeric', month:'short', timeZone:'UTC'});
+      const sello = grupo ? (en?'By ':'Hasta ') + fechaCorta : iso === hoy ? (en?'Today':'Hoy') : fechaCorta;
+      grupos[grupo].push({o, iso, sello, acceso:etiquetas[acceso]});
+    };
+    if (fecha(f) && f <= hoy && dia(hoy)-dia(f) < 14) agregar(0,f);
+    if (fin && dia(fin)-dia(hoy) <= 14) agregar(1,fin);
+  }
+  grupos.forEach((g,k) => g.sort((a,b) => (k?1:-1)*a.iso.localeCompare(b.iso) || a.o.slug.localeCompare(b.o.slug)));
+  return grupos;
+}
+function pintarVentanasInicio(sin) {
+ const ancla = document.getElementById('finInicio');
+ if (!ancla || !ancla.before) return;
+ let bloque = document.getElementById('iniVentanas');
+ if (sin) { if (bloque) bloque.remove(); return; }
+ const en = idiomaInicio() === 'en';
+ const grupos = ventanasInicio(ofertasCatalogoInicio(), hoyEspana(), altaOferta, estadoListaPais,
+   o => estadoVigenciaLocal(o).clase !== 'caducado', en);
+ if (!bloque) {
+   bloque = document.createElement('section');
+   bloque.id = 'iniVentanas';
+   bloque.className = 'x-caja v-inicio';
+   ancla.before(bloque);
+ }
+ bloque.setAttribute('translate','no');
+ bloque.setAttribute('aria-label',en?'Offers':'Ofertas');
+ let k = grupos[1].length ? 1 : 0, todo = false;
+ const nombres = en ? ['New arrivals','Closing soon'] : ['Recién llegadas','Nos dejan pronto'];
+ const vacio = en ? ['No new listings in the past 14 days.','No confirmed deadlines in the next 14 days.'] :
+   ['Sin altas en los últimos 14 días.','Sin cierres confirmados en los próximos 14 días.'];
+ function dibujar(foco) {
+   const color = k ? ' v-fin' : '';
+   const filas = grupos[k].slice(0,todo ? undefined : 3).map(({o,iso,sello,acceso}) => {
+     const img = imagenOfertaLocal(o);
+     return '<a class="v-fila" href="'+escHtml(rutaFichaOferta(o))+'" data-ficha-oferta="'+escHtml(o.slug)+'">'+
+       '<img alt="" width="56" height="56" loading="lazy" src="'+escHtml(img.src)+'"'+respaldoImagen(img)+'>'+
+       '<span><span class="v-dato"><strong>'+escHtml(o.plataformaNombre)+'</strong><time datetime="'+iso+'">'+escHtml(sello)+'</time></span>'+
+       '<b lang="es">'+escHtml(o.titulo)+'</b><small>'+acceso+'</small></span><i aria-hidden="true">›</i></a>';
+   }).join('');
+   bloque.innerHTML = '<div class="v-opciones">'+[1,0].map(i=>'<button type="button" aria-pressed="'+(k===i)+'" data-vista="'+i+'">'+nombres[i]+' · '+grupos[i].length+'</button>').join('')+
+    '</div><div class="v-lista'+color+'" aria-live="polite">'+(filas || '<p>'+vacio[k]+'</p>')+'</div>'+
+    (grupos[k].length>3?'<button type="button" class="v-mas" data-vista="mas" aria-expanded="'+todo+'">'+(todo?(en?'Show less':'Ver menos'):(en?'See all':'Ver todas')+' ('+grupos[k].length+')')+'</button>':'');
+   if (foco != null) bloque.querySelector('[data-vista="'+foco+'"]')?.focus({preventScroll:true});
+ }
+ bloque.onclick = ev => {
+   const boton = ev.target.closest('[data-vista]');
+   if (!boton) return;
+   const valor = boton.dataset.vista;
+   if (valor === 'mas') todo = !todo;
+   else { k = Number(valor); todo = false; }
+   dibujar(valor);
+   if (valor === 'mas' && !todo) bloque.scrollIntoView({block:'nearest'});
+ };
+ dibujar();
+}
+
 function pintarNovedadesInicio(sin){
  const poner=(id,html)=>{const el=document.getElementById(id);if(el)el.innerHTML=html;},hoy=hoyEspana();
  const fila=(href,attr,img,color,rot,fecha,titulo,texto)=>'<a class="x-fila-n" href="'+escHtml(href)+'"'+attr+'><img src="'+escHtml(img.src)+'" alt=""'+respaldoImagen(img)+' width="640" height="440" loading="lazy" decoding="async"><span><small'+(color?' class="'+color+'"':'')+'><span>'+rot+'</span> · <time datetime="'+escHtml(fecha)+'">'+escHtml(fechaBarras(fecha))+'</time></small><b>'+titulo+'</b><span class="x-fila-t">'+texto+'</span></span></a>';
@@ -2396,11 +2478,12 @@ function pintarInicio(){
  pon('iniParaTi',disponibles?' · <b>'+disponibles+'</b> <span>para ti</span>':'');
  const subTxt=document.getElementById('iniSubTxt');if(subTxt)subTxt.textContent=disponibles?'Activos reales tokenizados que puedes contratar desde':'Activos reales tokenizados y su disponibilidad en';
  pintarNovedadesInicio(sin);
+ pintarVentanasInicio(sin);
  pon('iniCatsLista',sin?'':categoriasInicioHtml(lista));{const cc=document.getElementById('iniCats');if(cc)cc.hidden=sin;}
  elegirEnRadar(lista.some(o=>o.slug===radarInicioSel)?radarInicioSel:destacadas[0]&&destacadas[0].slug);
  const caja=document.getElementById('relNuevas');if(caja)caja.hidden=!destacadas.length;
  const tit=document.getElementById('relNuevasTxt'),sub=document.getElementById('relNuevasSub');
- if(tit)tit.textContent=hayDisponibles?'Para ti en':'Ofertas para residentes en';
+ if(tit)tit.textContent=idiomaInicio()==='en'?'View my selection':'Ver mi selección';
  if(sub)sub.textContent=hayDisponibles?'Lo que sí puedes contratar desde tu país, primero.':'Aún no hay ninguna confirmada para tu país: cada tarjeta dice su estado real.';
  pon('relNuevasLista',destacadas.map(o=>tarjetaOfertaLocal(o)).join(''));
  const pendiente=typeof panel.querySelector==='function'&&panel.querySelector('[data-inicio-pendiente]');
@@ -2439,6 +2522,40 @@ function sincronizarRadarPlegado(){
    if(p&&p.d<=tope)elegirEnRadar(p.z.slug);
   }
  });
+})();
+
+function actualizarSemanaGuardada(){
+ const semana=document.getElementById('iniSemana');
+ if(semana)semana.hidden=Favoritos.total()===0;
+}
+Favoritos.alCambiar(actualizarSemanaGuardada);
+actualizarSemanaGuardada();
+
+/* El Reel de Inicio (28/12/2026): solo si la página lleva el vídeo. Un toque lo reproduce o lo para, con sonido; dos
+   toques seguidos abren el Reel en Instagram. Nunca empieza solo, y se para al salir de la vista o de la pestaña. */
+(function reelInicio(){
+ if(typeof document==='undefined'||typeof document.querySelector!=='function')return;
+ const caja=document.querySelector('[data-reel]'),v=caja&&caja.querySelector('video'),toque=caja&&caja.querySelector('[data-reel-toque]');
+ if(!v||!toque||typeof v.play!=='function')return;
+ let ultimo=0;
+ const estado=()=>{
+  const on=!v.paused&&!v.ended;caja.classList.toggle('on',on);toque.setAttribute('aria-pressed',String(on));
+  toque.setAttribute('aria-label',(on?'Parar':'Reproducir')+' el Reel de @rwadares. Con dos toques se abre en Instagram');
+ };
+ toque.addEventListener('click',ev=>{
+  const ahora=Date.now(),doble=ev.detail>1||ahora-ultimo<350;ultimo=doble?0:ahora;
+  if(doble){v.pause();window.open(caja.getAttribute('data-reel'),'_blank','noopener');return;}
+  if(v.paused||v.ended){const p=v.play();if(p&&p.catch)p.catch(()=>{});}else v.pause();
+ });
+ ['play','playing','pause','ended'].forEach(n=>v.addEventListener(n,estado));
+ const sonido=caja.querySelector('[data-reel-sonido]'),completa=caja.querySelector('[data-reel-completa]');
+ if(sonido)sonido.addEventListener('click',()=>{v.muted=!v.muted;sonido.setAttribute('aria-pressed',String(v.muted));sonido.setAttribute('aria-label',v.muted?'Poner el sonido':'Quitar el sonido');});
+ if(completa)completa.addEventListener('click',()=>{
+  const f=v.requestFullscreen||v.webkitEnterFullscreen||v.webkitRequestFullscreen;
+  if(f)try{const r=f.call(v);if(r&&r.catch)r.catch(()=>{});}catch(e){}
+ });
+ if(typeof IntersectionObserver==='function')new IntersectionObserver(l=>{if(!l[0].isIntersecting&&!v.paused)v.pause();},{threshold:.2}).observe(caja);
+ document.addEventListener('visibilitychange',()=>{if(document.hidden&&!v.paused)v.pause();});
 })();
 
 /* Lo tuyo en Inicio (versión 22): «Ya estoy al día», los tres pasos y la semana. Vive solo en este navegador

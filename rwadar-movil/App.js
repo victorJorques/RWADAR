@@ -971,6 +971,7 @@ export default function App() {
         <View style={e.contenido}>
           {pestana === 'inicio' ? (
             <Inicio
+              plataformasGuardadas={sigo.length}
               refrescando={refrescando}
               onActualizar={refrescar}
               onDestino={irA}
