@@ -803,3 +803,13 @@ html.ver-quieto :is(*,*::before,*::after){animation:none!important;transition:no
 .v-inicio :focus-visible{outline:2px solid var(--x-verde);outline-offset:2px}
 @media(min-width:900px){.v-lista{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 20px}.v-fila+.v-fila{border:0}.v-lista p{grid-column:1/-1}.v-opciones{max-width:480px;margin:auto}}
 @media(max-width:480px){.x-caja.v-inicio{padding:10px 10px 4px}.v-fila{grid-template-columns:44px minmax(0,1fr) 10px;gap:9px}.v-opciones button{font-size:.8125rem}.v-fila b{font-size:.9375rem}}
+
+/* Inicio. El Reel abre la publicación original y no carga contenido externo al entrar. */
+.x-red.ig-perfil{color:white;background:radial-gradient(circle at 28% 100%,#ffb341,#e1306c 48%,#7738c1 90%)}
+.x-red.ig-reel{width:auto;padding:0 12px;gap:6px;color:var(--x-tx);font:700 .875rem var(--x-letra);border-radius:24px}
+.x-red-lista:has(.ig-reel){align-items:center}
+html:not(:lang(en)) :is(.ig-reel,.v-personales summary)>[lang=en],html:lang(en) :is(.ig-reel,.v-personales summary)>[lang=es]{display:none}
+.v-personales summary{color:var(--x-verde);cursor:pointer;padding:12px 0;font:700 .9375rem/1.4 var(--x-letra)}
+#relNuevas:has(.v-personales){padding-top:12px}
+#relNuevas:has(.v-personales:not([open])) .x-sub{display:none}
+@media(max-width:365px){#iniRedes .x-red-lista{gap:5px}.x-red.ig-reel{padding:0 8px}}
