@@ -6,6 +6,11 @@ herramienta sabe dónde está todo sin tener que adivinarlo.
 
 ---
 
+## 28 de diciembre · Codex · Orden final de Inicio
+
+- Cambios f5a8756, 282bf2a, 9aa1294, 2e92257, 7a20f2e. Sustituye el orden descrito debajo. Herramientas, radar, redes, noticias y mercado primero. La selección de cuatro ofertas se despliega junto al resumen del país. Semana solo con alguna plataforma u oferta guardada. Después de la calculadora y el resto de funciones, Nos dejan pronto y Recién llegadas, en ese orden. Si no hay cierres se abre la segunda pestaña.
+- Probados el orden web/app, las altas y bajas en Favoritos, vaciar y sintaxis JSX. Pendientes pruebas en dispositivos y vídeo original con audio. Sin despliegue ni avisos.
+
 ## 28 de diciembre · Codex · Conservar Inicio original
 
 - Sobre la edición de 100 ofertas y 188 plataformas. Propuesta sustitutiva de #503. No plegar ni sustituir ninguna tarjeta. El HTML de Inicio conserva toda su estructura salvo la ampliación de redes. Las dos pestañas se insertan antes de «Para ti». Web 8d917f6, 91e408d, f62450f y 0ad98be. Móvil 67e6199, 47a3270 y 6cc25c4. Prueba 1767e47.
