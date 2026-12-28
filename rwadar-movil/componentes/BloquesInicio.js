@@ -273,3 +273,78 @@ const e = StyleSheet.create({
   bannerTit: { fontFamily: F.extra, fontSize: 28, lineHeight: 32, letterSpacing: -0.9, color: C.tx, marginTop: 4 },
   bannerSub: { ...T.menor, fontSize: 15, lineHeight: 22, color: C.tx, marginTop: 6, marginBottom: 14 },
 });
+
+/* Ventanas de Inicio. Solo fechas explícitas de suscripción, nunca de revisión o reembolso. */
+function ventanasInicio(lista, hoy, alta, estado, vigente, en) {
+  const grupos = [[], []], vistos = new Set();
+  const dia = (s) => Date.parse(s + 'T00:00:00Z') / 86400000;
+  const fecha = (s) => s && Number.isFinite(dia(s)) && new Date(dia(s)*86400000).toISOString().slice(0,10) === s;
+  if (!fecha(hoy)) return grupos;
+  const etiquetas = en ? ['Available','Conditions apply','Access unconfirmed'] : ['Disponible','Con requisitos','Acceso sin confirmar'];
+  for (const o of lista) {
+    if (!o || !o.slug || vistos.has(o.slug) || o.coleccion !== 'principales' || o.estadoRevision !== 'actual' ||
+        o.avisos?.some(a => a?.tono === 'stop') || !vigente(o)) continue;
+    const acceso = ['disponible','con_requisitos','sin_confirmar'].indexOf(estado(o));
+    if (acceso < 0) continue;
+    vistos.add(o.slug);
+    const periodos = (o.metricas || []).filter(m => /^(Suscripción|Fin de suscripción|Cierre de suscripción)$/i.test(m.etiqueta));
+    const valor = periodos.length === 1 ? periodos[0].valor : '';
+    const m = /^(?:Del (\d\d)\/(\d\d)\/(\d{4}) al |(?:Abierta )?hasta (?:el )?)(\d\d)\/(\d\d)\/(\d{4})(?:, o antes si .+)?$/i.exec(valor);
+    const fin = m ? m[6]+'-'+m[5]+'-'+m[4] : '';
+    if (m && m[1]) {
+      const inicio = m[3]+'-'+m[2]+'-'+m[1];
+      if (!fecha(inicio) || inicio > hoy) continue;
+    }
+    if (fin && (!fecha(fin) || fin < hoy)) continue;
+    const f = alta(o);
+    const agregar = (grupo, iso) => {
+      const fechaCorta = new Date(iso+'T00:00:00Z').toLocaleDateString(en?'en-GB':'es-ES',{day:'numeric', month:'short', timeZone:'UTC'});
+      const sello = grupo ? (en?'By ':'Hasta ') + fechaCorta : iso === hoy ? (en?'Today':'Hoy') : fechaCorta;
+      grupos[grupo].push({o, iso, sello, acceso:etiquetas[acceso]});
+    };
+    if (fecha(f) && f <= hoy && dia(hoy)-dia(f) < 14) agregar(0,f);
+    if (fin && dia(fin)-dia(hoy) <= 14) agregar(1,fin);
+  }
+  grupos.forEach((g,k) => g.sort((a,b) => (k?1:-1)*a.iso.localeCompare(b.iso) || a.o.slug.localeCompare(b.o.slug)));
+  return grupos;
+}
+
+export function VentanasInicio({ ofertas, idioma, onAbrirOferta }) {
+  const [indice, elegir] = useState(null);
+  const [todo, ampliar] = useState(false);
+  const en = idioma === 'en';
+  const grupos = ventanasInicio(ofertas, hoyEspana(new Date()), fechaAlta, o => estadoOfertaPais(o), o => !datosOferta(o).vencida, en);
+  const k = indice ?? (grupos[0].length || !grupos[1].length ? 0 : 1);
+  const nombres = en ? ['New arrivals','Closing soon'] : ['Recién llegadas','Nos dejan pronto'];
+  const vacio = en ? ['No new listings in the past 14 days.','No confirmed deadlines in the next 14 days.'] :
+    ['Sin altas en los últimos 14 días.','Sin cierres confirmados en los próximos 14 días.'];
+  return <View style={[e.caja, {padding: 10, paddingBottom: 4}]} testID="inicio-ventanas">
+    <View style={{flexDirection:'row', backgroundColor:C.s2, borderRadius:22, padding:4}}>
+      {nombres.map((nombre,i) => <Pressable key={i} accessibilityRole="button" accessibilityState={{selected:k===i}}
+        onPress={() => { tacto.eleccion(); elegir(i); ampliar(false); }}
+        style={{flex:1,minHeight:44,justifyContent:'center',padding:5,borderRadius:18,backgroundColor:k!==i?'transparent':i?'rgba(255,185,69,.12)':'rgba(37,227,154,.11)'}}>
+        <Text noTraducir style={[e.menor,{textAlign:'center',fontFamily:F.negrita,color:k!==i?C.tx2:i?C.aviso:C.senal}]}>{nombre} · {grupos[i].length}</Text>
+      </Pressable>)}
+    </View>
+    {grupos[k].length === 0 ? <Text noTraducir style={[e.menor,{padding:16,textAlign:'center'}]}>{vacio[k]}</Text> : null}
+    {grupos[k].slice(0,todo ? undefined : 3).map(({o,sello,acceso},i) =>
+      <Pressable key={o.slug} accessibilityRole="button" noTraducir accessibilityLabel={[o.plataformaNombre,o.titulo,sello,acceso].join('. ')}
+        onPress={() => { tacto.abrir(); onAbrirOferta?.(o); }}
+        style={({pressed}) => [{flexDirection:'row',gap:9,alignItems:'center',paddingVertical:12,borderTopWidth:i?1:0,borderColor:C.linea2},pressed && e.pulsada]}>
+        <View style={[e.filaFoto,{width:46,height:46}]}><ImagenOferta oferta={o} decorativa estilo={e.fotoLlena} /></View>
+        <View style={e.filaTxt}>
+          <View style={{flexDirection:'row',justifyContent:'space-between',gap:5,flexWrap:'wrap'}}>
+            <Text noTraducir style={e.menor}>{o.plataformaNombre}</Text>
+            <Text noTraducir style={[e.menor,{fontFamily:F.negrita,color:k?C.aviso:C.senal}]}>{sello}</Text>
+          </View>
+          <Text noTraducir numberOfLines={2} style={[e.filaTit,{fontSize:15,lineHeight:19}]}>{o.titulo}</Text>
+          <Text noTraducir style={e.menor}>{acceso}</Text>
+        </View>
+        <Icono nombre="flecha" color={C.tx3} tamano={16} />
+      </Pressable>)}
+    {grupos[k].length>3 ? <Pressable accessibilityRole="button" accessibilityState={{expanded:todo}} onPress={() => ampliar(!todo)}
+      style={{minHeight:44,alignItems:'center',justifyContent:'center',borderTopWidth:1,borderColor:C.linea2}}>
+      <Text noTraducir style={[e.menor,e.verde,{fontFamily:F.negrita}]}>{todo?(en?'Show less':'Ver menos'):(en?'See all':'Ver todas')+' ('+grupos[k].length+')'}</Text>
+    </Pressable> : null}
+  </View>;
+}
