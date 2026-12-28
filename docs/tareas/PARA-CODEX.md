@@ -22,6 +22,11 @@ herramienta sabe dónde está todo sin tener que adivinarlo.
 - **Mapa del sitio:** `lastmod` solo cambia si cambia lo que se lee en la página.
 - **CI:** ocho partes de batería; con la 56, siete pasaban de 40 s.
 - **Fotos de noticias:** los temas de `fotos.json` tienen que coincidir con **todas** las filas de `GUIA-TITULARES.md` en que aparece la escena.
+- **Tarde:** dos noticias más, la primera licencia de mercado cripto de Vietnam (SCEX) y el manual de la Hacienda británica sobre fondos en token (0,5 %).
+- **Avisos:** el de la actualización salió a las 16:39 (173) y quedan tres en la cola (170, 171 y 172), para las 18, 20 y 22 h.
+- **Serie del gráfico:** la primera pasada del día agotó sus 20 minutos y conservó la del 25/12; se relanzó. «Foto diaria» en verde no basta: hay que mirar
+  en su registro si dice «No se pudo reconstruir la serie».
+- **Pasos de una ficha (`fichas.json`):** 32 letras como mucho cada uno, o `generar.mjs` se para después de aplicar.
 - **Fuera:** Reity y STOKR (no consta oferta abierta), las cinco clases de Spiko sin canal, y lo que solo estaba en la SEC (403).
 - **Vencidas sin cifras (su web da 403):** Liqi, mTBILL, DBS y HashKey JX. **Se revisan el 31/12:** EX.IO USTNT, OSL Taikang y Amundi STOXX Europe 600. Es el
   final de nuestra revisión, no el cierre de la oferta.

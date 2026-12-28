@@ -1,0 +1,26 @@
+{
+ "fecha": "2026-12-28",
+ "nota": "Barrido de la tarde: siete fuentes oficiales y cuatro medios.",
+ "entra": [
+  "vietnam-scex-primera-licencia-mercado-cripto-2026-12-28",
+  "reino-unido-hmrc-fondos-token-impuesto-transmision-2026-12-24"
+ ],
+ "sale": [
+  "tesoro-genius-act-regimen-estatal-transicion-2026-12-23",
+  "sbi-jpysc-ethereum-circulacion-2026-12-25"
+ ],
+ "fuera": [
+  {
+   "tema": "Multas a quien opere sin licencia en Vietnam",
+   "motivo": "solo lo cuenta un medio; no lo hemos leído en la norma"
+  },
+  {
+   "tema": "Mt. Gox mueve bitcoins, Strategy, GOPAX",
+   "motivo": "no son de tokenización de activos"
+  },
+  {
+   "tema": "Cripto y cuántica en Corea; Nomura",
+   "motivo": "ya publicadas esta mañana"
+  }
+ ]
+}

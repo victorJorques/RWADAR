@@ -27,6 +27,29 @@
       "consultadaEl": "2026-12-28"
     },
     {
+      "id": "vietnam-scex-primera-licencia-mercado-cripto-2026-12-28",
+      "fecha": "2026-12-28",
+      "seccion": "hoy",
+      "categoria": "regulacion",
+      "ambito": "Mundo",
+      "titulo": "Vietnam da su primera licencia cripto. Y aún no abre",
+      "tituloInformativo": "SCEX recibe la licencia número 1 para llevar un mercado de criptoactivos en Vietnam",
+      "resumen": "La empresa SCEX tiene desde el 24/12 la primera licencia de Vietnam para llevar un mercado de criptoactivos, según ha publicado hoy un diario de su Asamblea Nacional. Declara un capital de 10 billones de dongs. Falta saber cuándo abre y qué venderá. A los extranjeros quiere ofrecerles activos reales en token.",
+      "porQueImporta": "Tener licencia no es estar abierto: sin fecha ni lista de activos, no hay nada que contratar. La licencia es de Vietnam y no vale en España.",
+      "en": {
+        "titulo": "Vietnam grants its first crypto licence. It is not open yet",
+        "tituloInformativo": "SCEX receives licence number 1 to run a crypto-asset market in Vietnam",
+        "resumen": "SCEX has held Vietnam’s first licence to run a crypto-asset market since 24/12, a newspaper of its National Assembly reported today. It states capital of 10 trillion dong. When it opens and what it will sell are still unknown. For foreigners, it wants to offer tokenised real-world assets.",
+        "porQueImporta": "A licence does not mean it is open: with no date and no list of assets, there is nothing to sign up for. The licence is Vietnamese and is not valid in Spain."
+      },
+      "fuente": {
+        "nombre": "Đại biểu Nhân dân (Vietnam), 28/12/2026",
+        "url": "https://daibieunhandan.vn/scex-san-giao-dich-tai-san-ma-hoa-hop-phap-dau-tien-chinh-thuc-duoc-cap-phep-tai-viet-nam-10449469.html",
+        "tipo": "medio"
+      },
+      "consultadaEl": "2026-12-28"
+    },
+    {
       "id": "corea-fsc-seguridad-postcuantica-2026-12-28",
       "fecha": "2026-12-28",
       "seccion": "hoy",
@@ -280,6 +303,29 @@
       "consultadaEl": "2026-12-28"
     },
     {
+      "id": "reino-unido-hmrc-fondos-token-impuesto-transmision-2026-12-24",
+      "fecha": "2026-12-24",
+      "seccion": "hoy",
+      "categoria": "regulacion",
+      "ambito": "Mundo",
+      "titulo": "¿Paga más impuestos un fondo por ir en token? Londres: no",
+      "tituloInformativo": "Hacienda británica aplica a los fondos en token las mismas reglas que a los demás fondos",
+      "resumen": "La Hacienda británica dice en su manual que llevar un fondo a token no cambia, por sí solo, sus impuestos. Al vender participaciones no se paga la tasa del 0,5 % si se avisa al gestor y el registro oficial del fondo cambia de nombre. Si no se actualiza, puede haber que pagarla, igual que en un fondo normal.",
+      "porQueImporta": "Lo que cuenta es el registro oficial del fondo, no que el token cambie de monedero. Es la norma británica: en España se aplican otras.",
+      "en": {
+        "titulo": "Does a fund pay more tax as a token? London says no",
+        "tituloInformativo": "The UK tax authority applies the same rules to tokenised funds as to other funds",
+        "resumen": "The UK tax authority says in its manual that putting a fund into a token does not, by itself, change its tax. Selling units carries no 0.5% charge if the manager is told and the fund’s official register is updated. If it is not updated, the charge can apply, just as in an ordinary fund.",
+        "porQueImporta": "What counts is the fund’s official register, not the token moving between wallets. This is the UK rule: Spain has its own."
+      },
+      "fuente": {
+        "nombre": "HMRC (Reino Unido): manual, 24/12/2026",
+        "url": "https://www.gov.uk/hmrc-internal-manuals/cryptoassets-manual/crypto75230",
+        "tipo": "regulador"
+      },
+      "consultadaEl": "2026-12-28"
+    },
+    {
       "id": "corea-sto-organizaciones-mercado-febrero-2026-12-27",
       "fecha": "2026-12-27",
       "seccion": "importante",
@@ -506,52 +552,6 @@
         "nombre": "The Objective, 26/12/2026",
         "url": "https://theobjective.com/economia/2026-12-26/hacienda-confidencial-fiscalizar-criptomonedas/",
         "tipo": "medio"
-      },
-      "consultadaEl": "2026-12-27"
-    },
-    {
-      "id": "sbi-jpysc-ethereum-circulacion-2026-12-25",
-      "fecha": "2026-12-25",
-      "seccion": "importante",
-      "categoria": "producto",
-      "ambito": "Mundo",
-      "titulo": "Una moneda estable en yenes sale a Ethereum el 6 de enero",
-      "tituloInformativo": "SBI abrirá la circulación de JPYSC en una blockchain pública",
-      "resumen": "JPYSC, la moneda estable en yenes del grupo SBI, solo se movía dentro de las cuentas de SBI VC Trade. Desde el 6/1/2027 se podrá enviar y recibir por Ethereum. A 24/12 había emitidos 32.500 millones de yenes, contando los prestados.",
-      "porQueImporta": "Para pagar activos en token en su propia moneda hace falta dinero digital que circule. No es el yen digital del banco central, y para usarla hará falta cuenta en SBI VC Trade.",
-      "en": {
-        "titulo": "A yen stablecoin moves onto Ethereum on 6 January",
-        "tituloInformativo": "SBI will open JPYSC to circulation on a public blockchain",
-        "resumen": "JPYSC, the SBI group’s yen stablecoin, has only moved inside SBI VC Trade accounts. From 6/1/2027 it can be sent and received on Ethereum. As of 24/12, 32.5 billion yen had been issued, including lent balances.",
-        "porQueImporta": "Paying for tokenised assets in their own currency needs digital money that circulates. This is not the central bank’s digital yen, and you will need an SBI VC Trade account to use it."
-      },
-      "fuente": {
-        "nombre": "SBI VC Trade: comunicado del 25/12/2026",
-        "url": "https://www.sbivc.co.jp/newsview/antclunyhe",
-        "tipo": "empresa"
-      },
-      "consultadaEl": "2026-12-27"
-    },
-    {
-      "id": "tesoro-genius-act-regimen-estatal-transicion-2026-12-23",
-      "fecha": "2026-12-23",
-      "seccion": "importante",
-      "categoria": "regulacion",
-      "ambito": "Mundo",
-      "titulo": "EE. UU. da hasta un año a las monedas estables ya activas",
-      "tituloInformativo": "El Tesoro publica la norma final sobre los regímenes estatales de la ley GENIUS",
-      "resumen": "El Tesoro de EE. UU. publicó el 23/12 la norma que decide cuándo la ley de un estado vale tanto como la federal para las monedas estables. Los emisores de hasta 10.000 millones de dólares podrán elegir la vía estatal, y los que ya tienen licencia estatal seguirán hasta doce meses.",
-      "porQueImporta": "Muchos tokens de activos reales se pagan con monedas estables en dólares. Esta norma evita un corte para las que ya funcionan, pero no autoriza a ninguna en concreto.",
-      "en": {
-        "titulo": "US gives existing stablecoins up to a year to adapt",
-        "tituloInformativo": "The Treasury publishes the final rule on state regimes under the GENIUS Act",
-        "resumen": "On 23/12 the US Treasury published the rule deciding when a state’s law is as good as the federal one for stablecoins. Issuers of up to 10 billion dollars may choose the state route, and those already licensed by a state can carry on for up to twelve months.",
-        "porQueImporta": "Many real-asset tokens are paid for with dollar stablecoins. This rule avoids a cut-off for those already running, but does not authorise any in particular."
-      },
-      "fuente": {
-        "nombre": "Tesoro de EE. UU.: nota del 23/12/2026",
-        "url": "https://home.treasury.gov/news/press-releases/sb0721",
-        "tipo": "regulador"
       },
       "consultadaEl": "2026-12-27"
     }
