@@ -4,7 +4,7 @@ import { SafeAreaProvider, SafeAreaView } from 'react-native-safe-area-context';
 import { Pressable, ScrollView, Text, View, useIdioma } from './Idioma';
 
 import { Icono } from './Navegacion';
-import { BannerAcademy, Briefing, Categorias, Fondo, Herramientas, LoUltimo, Semana, Velo, useRutinaInicio } from './BloquesInicio';
+import { BannerAcademy, Briefing, Categorias, Fondo, Herramientas, LoUltimo, VentanasInicio, Semana, Velo, useRutinaInicio } from './BloquesInicio';
 import CalculadoraCoste from './CalculadoraCoste';
 import RadarOfertas from './RadarOfertas';
 import TarjetaOferta, { estadoOfertaPais } from './TarjetaOferta';
@@ -186,6 +186,7 @@ export default function Inicio({
           onNoticia={() => abrir('mercado', { noticia: titulares.primera?.id || null })} onAbrirOferta={onAbrirOferta} onPlataformas={() => onDestino('plataformas')}
           alDia={rutina.alDia} onAlDia={rutina.alternarAlDia} />
       </View>
+      {cifras.vigente ? <VentanasInicio ofertas={ofertas} idioma={idioma} onAbrirOferta={onAbrirOferta} /> : null}
       <Categorias ofertas={ofertas} vigente={cifras.vigente} onCategoria={(cat) => onDestino('ofertas', cat)} />
       <Briefing pasos={rutina.pasos} onPaso={paso} />
       <Semana semana={rutina.semana} dias={rutina.dias} hoy={rutina.hoy} />
