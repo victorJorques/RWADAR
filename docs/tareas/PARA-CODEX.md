@@ -6,6 +6,50 @@ herramienta sabe dónde está todo sin tener que adivinarlo.
 
 ---
 
+## 28 de diciembre de 2026 (146) · Claude · Inicio como en el vídeo de Víctor, Instagram con su Reel y el logo de Hausera
+
+- **Qué pidió Víctor:** «que inicio se vea así pero funcionando todos los botones con el logo de hausera bien y revisa que las imágenes y todo
+  estén perfectas»; el Reel, «que se vea directamente desde la pestaña y pulsando dos veces o al icono de instagram que te lleve ya a la página de
+  insta»; y un aviso push de Instagram y del vídeo nuevo, diciendo la sección.
+- **De dónde sale:** de la rama de Codex `codex/inicio-original-28dic` (PR #507, sus dos entradas de abajo), unida aquí sin cambiar su historia. Encima:
+  - **Reel:** `REEL` y `reelInicio()` en `rwadar-cabecera.js`. Portada de verdad del Reel (`assets/inicio/reel-portada-20261228.webp`), vertical y
+    centrada sobre ella misma desenfocada. **Hoy la portada abre el Reel en Instagram:** Instagram no deja reproducir sus vídeos dentro de otra página
+    (su incrustado oficial solo enseña la portada, y la CSP de RWAdar no admite marcos). Con el archivo del vídeo en
+    `rwadar-site/assets/inicio/reel-rwadares-20261228.mp4`, `node rwadar-cabecera.js` pone el reproductor (un toque reproduce o para, dos abren
+    Instagram; sonido y pantalla completa), cuyo guion ya está en `rwadar-20260820.js`. **Pendiente de Víctor: el .mp4 original.** Al añadirlo hay que
+    admitirlo en `rwadar-publicacion-segura.js`.
+  - **Instagram:** `@rwadares`, solo en «Sigue el radar cada día» de Inicio (web y app). El icono lleva al perfil; el Reel, a su página.
+  - **Logo de Hausera:** `assets/hausera-logo-20261228.png` (su isotipo en color, leído de su web, y el nombre en blanco), más grande y sin velar, en la
+    web y en la app. El enlace y sus `utm` no cambian. El del 01/12 se sigue sirviendo para las apps sin actualizar.
+  - **Noticias de Inicio, en filas cortas** (foto, rótulo, titular y, en pequeño, fuente y fecha), solo con CSS. El porqué se lee al abrirlas: no se
+    ve, pero sigue en el nombre del enlace para los lectores de pantalla. El crédito de las fotos con licencia se mantiene; el de las ilustraciones
+    lo dice la nota de abajo. La frase del bloque ya no promete el porqué a la vista.
+  - **Radar:** la oferta elegida es una fila corta que abre su ficha (antes, una tarjeta con tres botones). En la app sigue la tarjeta de antes.
+  - **«Ver mi selección» abierta:** sin caja dentro de la caja; antes las tarjetas quedaban estrechas y «Comparar» se cortaba (lo vio la revisión).
+  - **App:** el Reel con su portada, «Ver mi selección» como plegable, el logo nuevo y el inglés de todo. `VentanasInicio` es la de Codex.
+- **Del documento V2 del 28/12** (repasado entero contra lo publicado; las 12 noticias, las 6 ofertas y el gráfico ya estaban):
+  - La noticia de NHN KCP llevaba una foto con la marca de otra empresa de pagos («Spire Payments»): ahora, `seul-oficinas-dia`.
+  - La de México dice la fecha local y la española: «27/12/2026 hora local (28/12 en España)».
+  - **Mapa del sitio:** `lastmod` ponía la fecha del lote del radar (24/12) a páginas creadas o cambiadas después. `rwadar-fichas.js` usa ahora el día de
+    España en que la página cambia, y se han corregido una vez las 238 que estaban atrasadas (día real del último cambio de texto, por Git) y `/mercado/`.
+  - **No entra hoy, y por qué:** Stake US Healthcare (falta decir la exclusión ERISA y que no publica el cupo) y ARKVX (su página dice 3,49 % y el folleto,
+    3,45 %): piden una entrega del catálogo y releer sus fuentes; `sec.gov` dio 403. Stake y TOHKN en el radar: la base exige releer todas las fuentes
+    del radar el mismo día y TOHKN pide un reto anti-bots. Los títulos de Liqi, DBS y HashKey JX en `/api/v1/ofertas` siguen siendo los comerciales
+    (la web y la app ya enseñan el neutro): cambiarlo toca el contrato de la API. El subtítulo de «Por tipo de activo»: el documento no trae el texto.
+    Reity: solo interno, lo dice el documento.
+- **Cómo se comprobó:** los 133 botones y enlaces de Inicio pulsados uno a uno en un navegador a 390 px (los de dentro de los plegables, abiertos);
+  25 imágenes cargadas y ningún desborde a 320, 360, 390, 430, 768 y 1440 px; la app, por `yoga-layout` con `ERRATA_ALL` a 320, 360, 390 y 430.
+- **Pruebas puestas al orden nuevo:** cuatro de la web (`probar-web.mjs`, `probar-web-escritorio.mjs`), seis de la app y tres del servidor
+  (`rwadar-acceso/noticias-sector.test.mjs` y `radar-inicio-navegador.test.mjs`). `interfaz-20261223.test.cjs` admite un par escrito a mano en los
+  dos idiomas (`en ? 'New arrivals' : 'Recién llegadas'`). La paridad web/app de las ventanas se movió de `/tests/` (que `.gitignore` no admite y nadie
+  ejecutaba) a `rwadar-movil/tests/inicio-ventanas.test.cjs`, donde la recoge `npm test`.
+- **Una sola revisión** (cuatro lectores y un verificador por cada uno): de 20 hallazgos, 8 reales, todos arreglados aquí. Lo descartado y por qué no
+  se toca: la app no tiene «Plataformas, sin humo» ni el mismo final que la web (ya era así antes), y la portada del Reel lleva su rótulo y a una persona
+  porque es la del vídeo de RWAdar, no una foto de oferta, plataforma o noticia.
+- **Cuando llegue el .mp4:** además de lo de arriba, `probar-web.mjs` ya admite un `<video>` solo entre las marcas de redes, y el CSS deja sitio a los
+  mandos. En la app el Reel sigue abriendo Instagram: un reproductor ahí pide una versión nueva de la app, no una OTA.
+- **Vencen pronto:** EX.IO USTNT, OSL Taikang y Amundi STOXX 600 hay que releerlas antes del 31/12.
+
 ## 28 de diciembre · Codex · Orden final de Inicio
 
 - Cambios f5a8756, 282bf2a, 9aa1294, 2e92257, 7a20f2e. Sustituye el orden descrito debajo. Herramientas, radar, redes, noticias y mercado primero. La selección de cuatro ofertas se despliega junto al resumen del país. Semana solo con alguna plataforma u oferta guardada. Después de la calculadora y el resto de funciones, Nos dejan pronto y Recién llegadas, en ese orden. Si no hay cierres se abre la segunda pestaña.

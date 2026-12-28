@@ -216,8 +216,10 @@ export default function Inicio({
       {/* Cuatro ofertas de tu país, primero lo que sí se puede contratar. */}
       {elegidas.length ? (
         <View style={e.bloque} testID="inicio-ofertas">
-          <Pressable accessibilityRole="button" accessibilityState={{expanded:verSeleccion}} onPress={() => setVerSeleccion(x => !x)} style={{minHeight:44,justifyContent:'center'}}>
-            <Text noTraducir style={e.verTxt}>{idioma === 'en' ? 'View my selection' : 'Ver mi selección'}{verSeleccion ? ' ↑' : ' ↓'}</Text>
+          <Pressable accessibilityRole="button" accessibilityState={{ expanded: verSeleccion }} onPress={() => { tacto.eleccion(); setVerSeleccion((x) => !x); }}
+            style={({ pressed }) => [e.plegable, pressed && pulsado('b3')]}>
+            <Text style={e.plegableTxt}>Ver mi selección</Text>
+            <Text noTraducir style={e.plegableTxt}>{verSeleccion ? '▴' : '▾'}</Text>
           </Pressable>
           {verSeleccion ? <>
           <Text style={e.bloqueSub}>{hayDisponibles ? 'Lo que sí puedes contratar desde tu país, primero.'
@@ -349,6 +351,9 @@ const e = StyleSheet.create({
   bloqueSub: { ...T.menor, fontSize: 16, lineHeight: 23, color: C.tx2, marginTop: 4 },
   ver: { minHeight: UI.tactil, justifyContent: 'center', alignSelf: 'flex-start', marginLeft: -8, marginTop: 4, paddingHorizontal: 8, borderRadius: R.m },
   verTxt: { fontFamily: F.semi, fontSize: 16, lineHeight: 21, color: C.senal, marginTop: 4 },
+  // «Ver mi selección» (28/12/2026): el mismo plegable que en la web.
+  plegable: { minHeight: 52, flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between', gap: 12, paddingHorizontal: 16, borderRadius: R.l, borderWidth: 1, borderColor: C.linea2, backgroundColor: C.s2 },
+  plegableTxt: { fontFamily: F.semi, fontSize: 15, lineHeight: 20, color: C.tx },
   verTxtPie: { fontFamily: F.semi, fontSize: 15, lineHeight: 20, color: C.senal },
   aprende: { marginTop: 16, padding: 18, borderRadius: R.l, borderWidth: 1, borderColor: C.bd, backgroundColor: C.s1, gap: 8 },
   aprendePulsada: { backgroundColor: C.s2 },

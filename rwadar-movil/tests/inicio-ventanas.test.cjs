@@ -1,7 +1,8 @@
 const assert = require('node:assert/strict');
 const fs = require('node:fs');
-const web = fs.readFileSync('rwadar-site/assets/rwadar-20260820.js','utf8');
-const movil = fs.readFileSync('rwadar-movil/componentes/BloquesInicio.js','utf8');
+const path = require('node:path');
+const web = fs.readFileSync(path.join(__dirname,'..','..','rwadar-site','assets','rwadar-20260820.js'),'utf8');
+const movil = fs.readFileSync(path.join(__dirname,'..','componentes','BloquesInicio.js'),'utf8');
 const logic = web.slice(web.indexOf('function ventanasInicio('),web.indexOf('function pintarVentanasInicio(')).trim();
 assert.ok(logic.length && movil.includes(logic));
 const ventanas = require('node:vm').runInNewContext(logic+';ventanasInicio');

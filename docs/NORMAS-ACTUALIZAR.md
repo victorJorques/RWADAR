@@ -173,7 +173,17 @@ Las palabras exactas de cada orden están en `CLAUDE.md`.
 - **La cabecera se mira también con la campana encendida** (25/12), a 320, 360, 375 y 390 px: solo sale si hay avisos de hoy, y en local no hay.
 - **«Todas» enseña todas las ofertas**, sin nada plegado (Víctor, 23/12: «Que se vean todas las ofertas»).
 - **Hoy no se cobra nada** (Víctor, 23/12): no se escribe que se prepara publicidad ni se le ponen cobros como pendientes.
-- **Redes: solo las que existen** (X y LinkedIn). Instagram, YouTube y Telegram se añaden cuando Víctor dé su dirección.
+- **Redes: solo las que existen** (X, LinkedIn e Instagram). Instagram es `@rwadares` (Víctor la dio el 28/12) y va **solo en Inicio**, en «Sigue el radar
+  cada día»; el pie sigue con X y LinkedIn. YouTube y Telegram se añaden cuando Víctor dé su dirección.
+- **Inicio es el del vídeo de Víctor del 28/12** («que inicio se vea así pero funcionando todos los botones»): portada, herramientas, radar, redes con el
+  Reel, noticias en filas cortas, mercado, «Lo último en {país}» con «Ver mi selección», semana (solo con algo guardado), briefing, categorías, Academy,
+  plataformas, calculadora, «Nos dejan pronto / Recién llegadas» y colaboradoras. Sus cifras de ejemplo no se copian: van los datos reales.
+- **El Reel de Instagram** (Víctor, 28/12: «que se vea directamente desde la pestaña y pulsando dos veces o al icono de Instagram que te lleve ya a la
+  página de insta»). Instagram no deja reproducir sus vídeos dentro de otra página: hace falta **el archivo del vídeo**. Con él en
+  `rwadar-site/assets/inicio/` (nombre en `REEL.video` de `rwadar-cabecera.js`, y en la lista de `rwadar-publicacion-segura.js`),
+  `node rwadar-cabecera.js` pone el reproductor: un toque lo reproduce o lo para, dos abren Instagram. Sin él, la portada abre el Reel en Instagram.
+  El vídeo nunca se saca de Instagram con sus API internas. Un Reel nuevo: cambiar `REEL` (web) y `REDES.reel` con su portada (app).
+- **Antes de publicar Inicio se pulsan todos sus botones** con un navegador (28/12): los de dentro de un plegable, con el plegable abierto.
 - Guardar una oferta funciona sin cuenta. `/para-empresas` sigue sin enlazarse (04/11).
 - Un archivo nuevo en la raíz hay que admitirlo en `.gitignore` (es una lista blanca): si no, no entra en Git.
 - Al terminar una publicación grande, los avisos push de lo nuevo (Víctor, 23/12).

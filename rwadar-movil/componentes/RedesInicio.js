@@ -1,15 +1,18 @@
 import React from 'react';
-import { ImageBackground, StyleSheet } from 'react-native';
+import { Image, StyleSheet } from 'react-native';
 import Svg, { Path, Rect } from 'react-native-svg';
-import { Pressable, Text, View, useIdioma } from './Idioma';
+import { Pressable, Text, View } from './Idioma';
 import { C, F, R, T } from '../lib/tema';
 import { tacto } from '../lib/tacto';
 
 /* ---------------------------------------------------------------------
    «Sigue el radar cada día» (23/12/2026): la misma franja que la web
    (#iniRedes), como en el prototipo de la interfaz: título, una frase y un
-   botón redondo por red. Solo las redes que existen: X, Instagram y LinkedIn. Una red
-   nueva se añade aquí y en `rwadar-cabecera.js` de la web.
+   botón redondo por red. Solo las redes que existen: X, LinkedIn e Instagram
+   (@rwadares, desde el 28/12/2026). Una red nueva se añade aquí y en
+   `rwadar-cabecera.js` de la web.
+   Debajo, el Reel de @rwadares con su portada de verdad: al tocarlo se abre
+   en Instagram; el botón de Instagram lleva al perfil.
    --------------------------------------------------------------------- */
 export const REDES = Object.freeze({
   instagram: 'https://www.instagram.com/rwadares/',
@@ -42,7 +45,8 @@ export function BotonesRedes({ onAbrirEnlace, estilo, inicio = false }) {
       <Pressable testID="redes-linkedin" onPress={() => abrir(REDES.linkedin)} style={({ pressed }) => [e.red, pressed && e.redPulsada]}
         accessibilityRole="link" accessibilityLabel="RWAdar en LinkedIn"><LogoLinkedIn /></Pressable>
       {inicio ? <>
-        <Pressable testID="redes-instagram" accessibilityRole="link" accessibilityLabel="Instagram @rwadares" onPress={() => abrir(REDES.instagram)} style={[e.red,{backgroundColor:'#BC2066'}]}>
+        <Pressable testID="redes-instagram" accessibilityRole="link" accessibilityLabel="RWAdar en Instagram" onPress={() => abrir(REDES.instagram)}
+          style={({ pressed }) => [e.red, e.redInstagram, pressed && e.redPulsada]}>
           <Svg width={21} height={21} viewBox="0 0 24 24" accessible={false}><Path d={IG} fill="#fff" /></Svg>
         </Pressable>
 
@@ -51,22 +55,24 @@ export function BotonesRedes({ onAbrirEnlace, estilo, inicio = false }) {
   );
 }
 
+const PORTADA_REEL = require('../assets/inicio/reel-portada.webp');
+
 export default function RedesInicio({ onAbrirEnlace }) {
-  const idioma = useIdioma();
   return (
     <View style={e.caja} testID="redes-inicio">
       <Text style={e.titulo} accessibilityRole="header">Sigue el radar cada día</Text>
       <Text style={e.texto}>Novedades, nuevas ofertas y avisos de disponibilidad en tu país, también en redes.</Text>
       <BotonesRedes inicio onAbrirEnlace={onAbrirEnlace} />
-      <Pressable testID="redes-reel" accessibilityRole="link" accessibilityLabel="Instagram Reel @rwadares"
-        onPress={() => { tacto.abrir(); onAbrirEnlace?.(REDES.reel); }} style={{marginTop:14,overflow:'hidden',borderRadius:18}}>
-        <ImageBackground source={require('../assets/inicio/portada-movil.webp')} resizeMode="cover" style={{width:'100%',aspectRatio:1.32}}>
-          <View style={{flex:1,justifyContent:'space-between',padding:14,backgroundColor:'rgba(0,0,0,0.36)'}}>
-            <Text noTraducir style={{color:'#fff',fontFamily:F.negrita}}>@rwadares</Text>
-            <Text noTraducir style={{alignSelf:'center',color:'#151515',backgroundColor:'#fff',fontSize:22,textAlign:'center',lineHeight:54,width:54,height:54,borderRadius:27,overflow:'hidden'}}>▶</Text>
-            <Text noTraducir style={{color:'#fff',fontFamily:F.negrita}}>{idioma==='en'?'Watch on Instagram ↗':'Ver Reel en Instagram ↗'}</Text>
-          </View>
-        </ImageBackground>
+      <Pressable testID="redes-reel" accessibilityRole="link" accessibilityLabel="Ver el nuevo Reel de @rwadares en Instagram"
+        onPress={() => { tacto.abrir(); onAbrirEnlace?.(REDES.reel); }} style={({ pressed }) => [e.reel, pressed && e.reelPulsado]}>
+        <View style={StyleSheet.absoluteFill}><Image source={PORTADA_REEL} blurRadius={24} resizeMode="cover" style={e.reelFondo} accessible={false} /></View>
+        <View style={[StyleSheet.absoluteFill, e.reelVelo]} />
+        <Image source={PORTADA_REEL} resizeMode="cover" style={e.reelPortada} accessible={false} />
+        <View style={[StyleSheet.absoluteFill, e.reelCapa]} pointerEvents="none">
+          <Text noTraducir style={e.reelTexto}>@rwadares</Text>
+          <View style={e.reelPlay}><Svg width={24} height={24} viewBox="0 0 24 24" accessible={false}><Path fill="#161615" d="M8 5.2v13.6L19 12z" /></Svg></View>
+          <Text style={e.reelTexto}>Ver Reel en Instagram ↗</Text>
+        </View>
       </Pressable>
     </View>
   );
@@ -78,5 +84,15 @@ const e = StyleSheet.create({
   texto: { ...T.menor, fontSize: 14, lineHeight: 20, color: C.tx2, marginTop: 4 },
   lista: { flexDirection: 'row', flexWrap: 'wrap', gap: 10, marginTop: 14 },
   red: { width: 44, height: 44, borderRadius: 22, borderWidth: 1, borderColor: C.bd, backgroundColor: C.s2, alignItems: 'center', justifyContent: 'center' },
+  redInstagram: { borderColor: '#BC2066', backgroundColor: '#BC2066' },
   redPulsada: { opacity: 0.7 },
+  // El Reel: la portada vertical (9:16) centrada sobre ella misma desenfocada. La altura es fija: no depende de la foto.
+  reel: { marginTop: 14, height: 440, borderRadius: 18, overflow: 'hidden', alignItems: 'center', justifyContent: 'center', backgroundColor: '#121714' },
+  reelPulsado: { opacity: 0.85 },
+  reelFondo: { width: '100%', height: '100%' },
+  reelVelo: { backgroundColor: 'rgba(0,0,0,0.55)' },
+  reelPortada: { height: 440, width: 247.5 },
+  reelCapa: { justifyContent: 'space-between', padding: 14 },
+  reelTexto: { color: '#fff', fontFamily: F.negrita, fontSize: 14, lineHeight: 20, textShadowColor: 'rgba(0,0,0,0.6)', textShadowRadius: 8, textShadowOffset: { width: 0, height: 1 } },
+  reelPlay: { alignSelf: 'center', width: 58, height: 58, borderRadius: 29, paddingLeft: 3, backgroundColor: '#fff', alignItems: 'center', justifyContent: 'center' },
 });

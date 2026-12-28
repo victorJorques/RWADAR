@@ -501,14 +501,17 @@ function construirSalidas({catalogo, paginasPermitidas = permitidas, sinIngles =
   // Lo que usa el menú de país de la cabecera única.
   salidas.set(CABECERA.DATOS,CABECERA.datosCabecera(c));
   salidas.set(COMPARTIDO,fs.readFileSync(path.join(RAIZ,'rwadar-movil/lib/ficha-editorial.js'),'utf8'));
-  /* lastmod (28/12/2026): cambia solo si cambia lo que se lee en la página; si no, se queda con el que tenía. */
+  /* lastmod (28/12/2026): cambia solo si cambia lo que se lee en la página; si no, se queda con el que tenía. Una página
+     nueva o cambiada lleva el día de España en que se genera (o la revisión del catálogo, si es posterior): la revisión sola
+     es la fecha del lote del radar y dejaba con fecha vieja las fichas creadas después. */
+  const diaCambio=[c.revision,require('./rwadar-movil/lib/dia-espana').hoyEspana()].sort().pop();
   const mapaAnterior=fs.readFileSync(path.join(SITIO,'sitemap.xml'),'utf8');
   const fechaAnterior=new Map([...mapaAnterior.matchAll(/<loc>([^<]+)<\/loc>\s*<lastmod>([^<]+)<\/lastmod>/g)].map(m=>[m[1],m[2]]));
   const originales=mapaAnterior.replace(/\s*<!--fichas:ini-->[\s\S]*?<!--fichas:fin-->/,'');
   const urls=[...salidas.keys()].filter(n=>n.endsWith('.html') && n!=='index.html').map(n=>{
     const loc=ORIGEN+'/'+n.slice(0,-5).replace(/(^|\/)index$/,'$1'), antes=fechaAnterior.get(loc), archivo=path.join(SITIO,n);
     const igual=antes && fs.existsSync(archivo) && textoVisible(fs.readFileSync(archivo,'utf8'))===textoVisible(salidas.get(n));
-    return '<url><loc>'+loc+'</loc><lastmod>'+(igual || antes>c.revision ? antes : c.revision)+'</lastmod></url>';
+    return '<url><loc>'+loc+'</loc><lastmod>'+(igual || antes>diaCambio ? antes : diaCambio)+'</lastmod></url>';
   }).join('\n');
   salidas.set('sitemap.xml',originales.replace('</urlset>','  <!--fichas:ini-->\n'+urls+'\n  <!--fichas:fin-->\n</urlset>'));
   return salidas;

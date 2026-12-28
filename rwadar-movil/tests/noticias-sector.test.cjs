@@ -506,10 +506,10 @@ test('con la red caída: lo dice, sin noticias, y «Reintentar» vuelve a pregun
   assert.equal(fotos(arbol).length, 4);
 });
 
-test('Inicio pinta las noticias tras el radar y el mercado, y antes de «Aprende», y abren su pantalla', () => {
+test('Inicio pinta las noticias tras el radar y las redes, antes del mercado y de «Aprende», y abren su pantalla', () => {
   const inicio = fs.readFileSync(path.join(RAIZ, 'componentes/Inicio.js'), 'utf8');
-  const tk = inicio.indexOf('<MercadoCotizacion'), nt = inicio.indexOf('<NoticiasSector modo="compacta"'), ap = inicio.indexOf("abrir('aprende')");
-  assert.ok(tk > 0 && nt > tk && ap > nt, 'el orden de la web desde el 25/12/2026: cotización, noticias, aprende');
+  const radar = inicio.indexOf('<RadarOfertas ofertas'), tk = inicio.indexOf('<MercadoCotizacion'), nt = inicio.indexOf('<NoticiasSector modo="compacta"'), ap = inicio.indexOf("abrir('aprende')");
+  assert.ok(radar > 0 && nt > radar && tk > nt && ap > tk, 'el orden de la web desde el 28/12/2026: radar, redes, noticias, cotización, aprende');
   assert.match(inicio, /onAbrir=\{\(noticia\) => abrir\('mercado', \{ noticia: noticia\?\.id \|\| null \}\)\}/);
   assert.match(inicio, /<NoticiasSector modo="lista" abrirId=\{noticiaId\} onAbrirEnlace=\{onAbrirEnlace\} \/>/);
 });

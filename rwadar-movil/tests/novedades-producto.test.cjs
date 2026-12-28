@@ -796,7 +796,7 @@ test('novedades · App: la ventana espera a Inicio sin nada encima, el detalle l
     'seguridad.preparando', 'seguridad.bloqueado']) assert.ok(principal.includes(x), x);
   // «Mercado y noticias», «Aprende» o una noticia abiertas desde Inicio son Modal a pantalla
   // completa: Inicio avisa a App de cuál hay encima (y de que ya no hay ninguna al salir).
-  assert.match(app, /<Inicio\s+refrescando=\{refrescando\}\s+onActualizar=\{refrescar\}\s+onDestino=\{irA\}\s+onPantalla=\{setPantallaInicio\}/);
+  assert.match(app, /<Inicio\s+plataformasGuardadas=\{sigo\.length\}\s+refrescando=\{refrescando\}\s+onActualizar=\{refrescar\}\s+onDestino=\{irA\}\s+onPantalla=\{setPantallaInicio\}/);
   assert.ok(app.indexOf('const [pantallaInicio, setPantallaInicio] = useState(null);') < app.indexOf('useNovedadesRwadar('));
   const inicio = leer('componentes', 'Inicio.js');
   assert.match(inicio, /irCalculadora = 0, onCalculadoraVista, onPantalla, cubierta = false,\n/);

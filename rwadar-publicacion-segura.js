@@ -191,6 +191,8 @@ const ARCHIVOS_PUBLICABLES = Object.freeze([
   // La página puente hacia el proveedor (01/12/2026).
   // Logo de la primera empresa colaboradora (01/12/2026), en la franja «Empresas colaboradoras».
   'assets/hausera-logo-20261201.png',
+  // 28/12/2026: el mismo logo con su isotipo en color (el de 01/12 sigue para las apps ya instaladas).
+  'assets/hausera-logo-20261228.png',
   // Franja «Nuestras redes» de Inicio (15/12/2026): miniatura del último post de LinkedIn.
   'assets/redes/beneficios-bolsa-2026-640.webp',
   'assets/redes/beneficios-bolsa-2026-1080.webp',
@@ -212,6 +214,8 @@ const ARCHIVOS_PUBLICABLES = Object.freeze([
   'assets/inicio/infraestructura-20261225.webp',
   'assets/inicio/academy-20261225.webp',
   'assets/inicio/alerta-20261225.webp',
+  // Portada del Reel de @rwadares en «Sigue el radar cada día» (28/12/2026).
+  'assets/inicio/reel-portada-20261228.webp',
   // Sello «Ficha en RWAdar» (06/12/2026) para que las plataformas enlacen su ficha.
   'sello/ficha-en-rwadar-oscuro.svg',
   'sello/ficha-en-rwadar-claro.svg',
