@@ -144,6 +144,7 @@ Las palabras exactas de cada orden están en `CLAUDE.md`.
 - **Solo lo de hoy:** un aviso de noticias solo si su fuente la fecha hoy. Si no hay nada de hoy, el turno lleva lo
   que RWAdar hizo hoy o se queda vacío.
 - **La campana solo enseña y cuenta lo de hoy.**
+  - Para abrirla con Playwright, el contexto lleva `serviceWorkers: 'block'` (28/12): si no, el navegador de pruebas se cierra al pulsarla y no es fallo de la web.
 - **La campana no prueba que llegue al móvil** (15/12). Si a Víctor no le salta, «Avisos a registrados (base)» ›
   `prueba-webpush` dice si su móvil está apuntado; si no, se activa en su iPhone **desde la web añadida a la pantalla de
   inicio** (Safari › Compartir › «Añadir a pantalla de inicio»), Perfil › «Activar notificaciones». En iPhone la app
