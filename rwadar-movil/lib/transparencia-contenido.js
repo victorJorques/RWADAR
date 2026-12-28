@@ -4,7 +4,7 @@
    Es una comprobación de la documentación, no una recomendación de inversión.
    Una oferta sin entrada, o cuya verificadaEl no coincida con la del catálogo, no
    enseña puntos fuertes ni entra en la Selección. */
-export const TRANSPARENCIA_REVISADA_EL = "2026-12-27";
+export const TRANSPARENCIA_REVISADA_EL = "2026-12-28";
 
 export const CRITERIOS_TRANSPARENCIA = [
   {
@@ -31,7 +31,7 @@ export const CRITERIOS_TRANSPARENCIA = [
 
 export const TRANSPARENCIA_POR_SLUG = {
   "aktionariat": {
-    "verificadaEl": "2026-12-27",
+    "verificadaEl": "2026-12-28",
     "anadidaEl": "2026-09-30",
     "supervisada": {
       "cumple": false,
@@ -40,7 +40,7 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "FINMA · Registro de entidades autorizadas (búsqueda «Aktionariat»: 0 resultados)",
         "url": "https://www.finma.ch/en/finma-public/authorised-institutions-individuals-and-products/"
       },
-      "consultadaEl": "2026-12-27"
+      "consultadaEl": "2026-12-28"
     },
     "documentoEspana": {
       "cumple": false,
@@ -49,7 +49,7 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "Aktionariat · Aviso legal (oferta en el EEE limitada a 100.000 € en total, sin folleto)",
         "url": "https://www.aktionariat.com/disclaimer"
       },
-      "consultadaEl": "2026-12-27"
+      "consultadaEl": "2026-12-28"
     },
     "minimoCorto": "500 CHF",
     "salidaCorta": "Venta a otros accionistas",
@@ -950,7 +950,7 @@ export const TRANSPARENCIA_POR_SLUG = {
     ]
   },
   "lofty-0-e-45th-st": {
-    "verificadaEl": "2026-12-27",
+    "verificadaEl": "2026-12-28",
     "anadidaEl": "2026-12-12",
     "supervisada": {
       "cumple": false,
@@ -959,7 +959,7 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "Lofty · aviso legal de la ficha («not a registered broker-dealer or investment advisor»)",
         "url": "https://www.lofty.ai/property_deal/0-E-45Th-St_Jacksonville-FL-32208"
       },
-      "consultadaEl": "2026-12-27"
+      "consultadaEl": "2026-12-28"
     },
     "documentoEspana": {
       "cumple": false,
@@ -968,9 +968,9 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "Lofty · Cómo funciona (participaciones de una LLC, sin folleto ni KID)",
         "url": "https://www.lofty.ai/how-it-works"
       },
-      "consultadaEl": "2026-12-27"
+      "consultadaEl": "2026-12-28"
     },
-    "minimoCorto": "Desde 51,25 USD la participación (27/12)",
+    "minimoCorto": "Desde 51,25 USD la participación (28/12)",
     "salidaCorta": "Reventa en Lofty, si hay comprador",
     "puntos": [
       {
@@ -983,7 +983,7 @@ export const TRANSPARENCIA_POR_SLUG = {
     ]
   },
   "lofty-1048-hilton-rd": {
-    "verificadaEl": "2026-12-27",
+    "verificadaEl": "2026-12-28",
     "anadidaEl": "2026-12-12",
     "supervisada": {
       "cumple": false,
@@ -992,7 +992,7 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "Lofty · aviso legal de la ficha («not a registered broker-dealer or investment advisor»)",
         "url": "https://www.lofty.ai/property_deal/1048-Hilton-Rd_Cinnaminson-NJ-08077"
       },
-      "consultadaEl": "2026-12-27"
+      "consultadaEl": "2026-12-28"
     },
     "documentoEspana": {
       "cumple": false,
@@ -1001,9 +1001,9 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "Lofty · Cómo funciona (participaciones de una LLC, sin folleto ni KID)",
         "url": "https://www.lofty.ai/how-it-works"
       },
-      "consultadaEl": "2026-12-27"
+      "consultadaEl": "2026-12-28"
     },
-    "minimoCorto": "Desde 55,35 USD la participación (27/12)",
+    "minimoCorto": "Desde 55,35 USD la participación (28/12)",
     "salidaCorta": "Reventa en Lofty, si hay comprador",
     "puntos": [
       {
@@ -1015,17 +1015,17 @@ export const TRANSPARENCIA_POR_SLUG = {
       }
     ]
   },
-  "lofty-1190-ridgetop-ave": {
-    "verificadaEl": "2026-12-27",
-    "anadidaEl": "2026-12-12",
+  "lofty-110-gardengate-dr-harvest": {
+    "verificadaEl": "2026-12-28",
+    "anadidaEl": "2026-12-28",
     "supervisada": {
       "cumple": false,
       "motivo": "Lofty dice en su web que no es un bróker ni un asesor registrado; no tiene licencia de un supervisor del EEE ni está registrada en la CNMV.",
       "fuente": {
         "titulo": "Lofty · aviso legal de la ficha («not a registered broker-dealer or investment advisor»)",
-        "url": "https://www.lofty.ai/property_deal/1190-Ridgetop-Ave_Las-Cruces-NM-88001"
+        "url": "https://www.lofty.ai/property_deal/110-Gardengate-Dr_Harvest-AL-35749"
       },
-      "consultadaEl": "2026-12-27"
+      "consultadaEl": "2026-12-28"
     },
     "documentoEspana": {
       "cumple": false,
@@ -1034,9 +1034,42 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "Lofty · Cómo funciona (participaciones de una LLC, sin folleto ni KID)",
         "url": "https://www.lofty.ai/how-it-works"
       },
-      "consultadaEl": "2026-12-27"
+      "consultadaEl": "2026-12-28"
     },
-    "minimoCorto": "Desde 40,64 USD la participación (27/12)",
+    "minimoCorto": "Desde 30,75 USD la participación (28/12)",
+    "salidaCorta": "Reventa en Lofty, si hay comprador",
+    "puntos": [
+      {
+        "texto": "Reventa entre inversores en Lofty",
+        "fuente": {
+          "titulo": "Fuente de la ficha · Lofty",
+          "url": "https://www.lofty.ai/property_deal/110-Gardengate-Dr_Harvest-AL-35749"
+        }
+      }
+    ]
+  },
+  "lofty-1190-ridgetop-ave": {
+    "verificadaEl": "2026-12-28",
+    "anadidaEl": "2026-12-12",
+    "supervisada": {
+      "cumple": false,
+      "motivo": "Lofty dice en su web que no es un bróker ni un asesor registrado; no tiene licencia de un supervisor del EEE ni está registrada en la CNMV.",
+      "fuente": {
+        "titulo": "Lofty · aviso legal de la ficha («not a registered broker-dealer or investment advisor»)",
+        "url": "https://www.lofty.ai/property_deal/1190-Ridgetop-Ave_Las-Cruces-NM-88001"
+      },
+      "consultadaEl": "2026-12-28"
+    },
+    "documentoEspana": {
+      "cumple": false,
+      "motivo": "No hay folleto ni KID: son participaciones de una sociedad de EE. UU. que se compran en el mercado de Lofty.",
+      "fuente": {
+        "titulo": "Lofty · Cómo funciona (participaciones de una LLC, sin folleto ni KID)",
+        "url": "https://www.lofty.ai/how-it-works"
+      },
+      "consultadaEl": "2026-12-28"
+    },
+    "minimoCorto": "Desde 40,49 USD la participación (28/12)",
     "salidaCorta": "Reventa en Lofty, si hay comprador",
     "puntos": [
       {
@@ -1049,7 +1082,7 @@ export const TRANSPARENCIA_POR_SLUG = {
     ]
   },
   "lofty-1317-south-solano-dr": {
-    "verificadaEl": "2026-12-27",
+    "verificadaEl": "2026-12-28",
     "anadidaEl": "2026-12-12",
     "supervisada": {
       "cumple": false,
@@ -1058,7 +1091,7 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "Lofty · aviso legal de la ficha («not a registered broker-dealer or investment advisor»)",
         "url": "https://www.lofty.ai/property_deal/1317-South-Solano-Dr_Las-Cruces-NM-88001"
       },
-      "consultadaEl": "2026-12-27"
+      "consultadaEl": "2026-12-28"
     },
     "documentoEspana": {
       "cumple": false,
@@ -1067,9 +1100,9 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "Lofty · Cómo funciona (participaciones de una LLC, sin folleto ni KID)",
         "url": "https://www.lofty.ai/how-it-works"
       },
-      "consultadaEl": "2026-12-27"
+      "consultadaEl": "2026-12-28"
     },
-    "minimoCorto": "Desde 16,40 USD la participación (27/12)",
+    "minimoCorto": "Desde 16,40 USD la participación (28/12)",
     "salidaCorta": "Reventa en Lofty, si hay comprador",
     "puntos": [
       {
@@ -1082,7 +1115,7 @@ export const TRANSPARENCIA_POR_SLUG = {
     ]
   },
   "lofty-217-w-stone-st": {
-    "verificadaEl": "2026-12-27",
+    "verificadaEl": "2026-12-28",
     "anadidaEl": "2026-12-12",
     "supervisada": {
       "cumple": false,
@@ -1091,7 +1124,7 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "Lofty · aviso legal de la ficha («not a registered broker-dealer or investment advisor»)",
         "url": "https://www.lofty.ai/property_deal/217-W-Stone-St_Gibsonburg-OH-43431"
       },
-      "consultadaEl": "2026-12-27"
+      "consultadaEl": "2026-12-28"
     },
     "documentoEspana": {
       "cumple": false,
@@ -1100,9 +1133,9 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "Lofty · Cómo funciona (participaciones de una LLC, sin folleto ni KID)",
         "url": "https://www.lofty.ai/how-it-works"
       },
-      "consultadaEl": "2026-12-27"
+      "consultadaEl": "2026-12-28"
     },
-    "minimoCorto": "Desde 57,95 USD la participación (27/12)",
+    "minimoCorto": "Desde 57,95 USD la participación (28/12)",
     "salidaCorta": "Reventa en Lofty, si hay comprador",
     "puntos": [
       {
@@ -1115,7 +1148,7 @@ export const TRANSPARENCIA_POR_SLUG = {
     ]
   },
   "lofty-2208-murray-ave": {
-    "verificadaEl": "2026-12-27",
+    "verificadaEl": "2026-12-28",
     "anadidaEl": "2026-12-12",
     "supervisada": {
       "cumple": false,
@@ -1124,7 +1157,7 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "Lofty · aviso legal de la ficha («not a registered broker-dealer or investment advisor»)",
         "url": "https://www.lofty.ai/property_deal/2208-Murray-Ave_Atlantic-City-NJ-08401"
       },
-      "consultadaEl": "2026-12-27"
+      "consultadaEl": "2026-12-28"
     },
     "documentoEspana": {
       "cumple": false,
@@ -1133,9 +1166,9 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "Lofty · Cómo funciona (participaciones de una LLC, sin folleto ni KID)",
         "url": "https://www.lofty.ai/how-it-works"
       },
-      "consultadaEl": "2026-12-27"
+      "consultadaEl": "2026-12-28"
     },
-    "minimoCorto": "Desde 15,03 USD la participación (27/12)",
+    "minimoCorto": "Desde 13,75 USD la participación (28/12)",
     "salidaCorta": "Reventa en Lofty, si hay comprador",
     "puntos": [
       {
@@ -1148,7 +1181,7 @@ export const TRANSPARENCIA_POR_SLUG = {
     ]
   },
   "lofty-222-57th-st": {
-    "verificadaEl": "2026-12-27",
+    "verificadaEl": "2026-12-28",
     "anadidaEl": "2026-12-12",
     "supervisada": {
       "cumple": false,
@@ -1157,7 +1190,7 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "Lofty · aviso legal de la ficha («not a registered broker-dealer or investment advisor»)",
         "url": "https://www.lofty.ai/property_deal/222-57th-St_Pittsburgh-PA-15201"
       },
-      "consultadaEl": "2026-12-27"
+      "consultadaEl": "2026-12-28"
     },
     "documentoEspana": {
       "cumple": false,
@@ -1166,9 +1199,9 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "Lofty · Cómo funciona (participaciones de una LLC, sin folleto ni KID)",
         "url": "https://www.lofty.ai/how-it-works"
       },
-      "consultadaEl": "2026-12-27"
+      "consultadaEl": "2026-12-28"
     },
-    "minimoCorto": "Desde 51,25 USD la participación (27/12)",
+    "minimoCorto": "Desde 47,25 USD la participación (28/12)",
     "salidaCorta": "Reventa en Lofty, si hay comprador",
     "puntos": [
       {
@@ -1181,7 +1214,7 @@ export const TRANSPARENCIA_POR_SLUG = {
     ]
   },
   "lofty-29172-oakwood-st": {
-    "verificadaEl": "2026-12-27",
+    "verificadaEl": "2026-12-28",
     "anadidaEl": "2026-12-12",
     "supervisada": {
       "cumple": false,
@@ -1190,7 +1223,7 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "Lofty · aviso legal de la ficha («not a registered broker-dealer or investment advisor»)",
         "url": "https://www.lofty.ai/property_deal/29172-Oakwood-St_Inkster-MI-48141"
       },
-      "consultadaEl": "2026-12-27"
+      "consultadaEl": "2026-12-28"
     },
     "documentoEspana": {
       "cumple": false,
@@ -1199,9 +1232,9 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "Lofty · Cómo funciona (participaciones de una LLC, sin folleto ni KID)",
         "url": "https://www.lofty.ai/how-it-works"
       },
-      "consultadaEl": "2026-12-27"
+      "consultadaEl": "2026-12-28"
     },
-    "minimoCorto": "Desde 26,94 USD la participación (27/12)",
+    "minimoCorto": "Desde 26,94 USD la participación (28/12)",
     "salidaCorta": "Reventa en Lofty, si hay comprador",
     "puntos": [
       {
@@ -1214,7 +1247,7 @@ export const TRANSPARENCIA_POR_SLUG = {
     ]
   },
   "lofty-323-e-9th-st-davenport": {
-    "verificadaEl": "2026-12-27",
+    "verificadaEl": "2026-12-28",
     "anadidaEl": "2026-12-27",
     "supervisada": {
       "cumple": false,
@@ -1223,7 +1256,7 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "Lofty · aviso legal de la ficha («not a registered broker-dealer or investment advisor»)",
         "url": "https://www.lofty.ai/property_deal/323-E-9th-St_Davenport-IA-52803"
       },
-      "consultadaEl": "2026-12-27"
+      "consultadaEl": "2026-12-28"
     },
     "documentoEspana": {
       "cumple": false,
@@ -1232,9 +1265,9 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "Lofty · Cómo funciona (participaciones de una LLC, sin folleto ni KID)",
         "url": "https://www.lofty.ai/how-it-works"
       },
-      "consultadaEl": "2026-12-27"
+      "consultadaEl": "2026-12-28"
     },
-    "minimoCorto": "Desde 32,80 USD la participación (27/12)",
+    "minimoCorto": "Desde 32,80 USD la participación (28/12)",
     "salidaCorta": "Reventa en Lofty, si hay comprador",
     "puntos": [
       {
@@ -1247,7 +1280,7 @@ export const TRANSPARENCIA_POR_SLUG = {
     ]
   },
   "lofty-4506-s-fallwood-ct": {
-    "verificadaEl": "2026-12-27",
+    "verificadaEl": "2026-12-28",
     "anadidaEl": "2026-12-12",
     "supervisada": {
       "cumple": false,
@@ -1256,7 +1289,7 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "Lofty · aviso legal de la ficha («not a registered broker-dealer or investment advisor»)",
         "url": "https://www.lofty.ai/property_deal/4506-S-Fallwood-Ct_Columbia-MO-65203"
       },
-      "consultadaEl": "2026-12-27"
+      "consultadaEl": "2026-12-28"
     },
     "documentoEspana": {
       "cumple": false,
@@ -1265,9 +1298,9 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "Lofty · Cómo funciona (participaciones de una LLC, sin folleto ni KID)",
         "url": "https://www.lofty.ai/how-it-works"
       },
-      "consultadaEl": "2026-12-27"
+      "consultadaEl": "2026-12-28"
     },
-    "minimoCorto": "Desde 45,16 USD la participación (27/12)",
+    "minimoCorto": "Desde 45,16 USD la participación (28/12)",
     "salidaCorta": "Reventa en Lofty, si hay comprador",
     "puntos": [
       {
@@ -1280,7 +1313,7 @@ export const TRANSPARENCIA_POR_SLUG = {
     ]
   },
   "lofty-6601-e-hearn-rd": {
-    "verificadaEl": "2026-12-27",
+    "verificadaEl": "2026-12-28",
     "anadidaEl": "2026-12-12",
     "supervisada": {
       "cumple": false,
@@ -1289,7 +1322,7 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "Lofty · aviso legal de la ficha («not a registered broker-dealer or investment advisor»)",
         "url": "https://www.lofty.ai/property_deal/6601-E-Hearn-Rd_Scottsdale-AZ-85254"
       },
-      "consultadaEl": "2026-12-27"
+      "consultadaEl": "2026-12-28"
     },
     "documentoEspana": {
       "cumple": false,
@@ -1298,9 +1331,9 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "Lofty · Cómo funciona (participaciones de una LLC, sin folleto ni KID)",
         "url": "https://www.lofty.ai/how-it-works"
       },
-      "consultadaEl": "2026-12-27"
+      "consultadaEl": "2026-12-28"
     },
-    "minimoCorto": "Desde 37,28 USD la participación (27/12)",
+    "minimoCorto": "Desde 38,30 USD la participación (28/12)",
     "salidaCorta": "Reventa en Lofty, si hay comprador",
     "puntos": [
       {
@@ -1312,17 +1345,17 @@ export const TRANSPARENCIA_POR_SLUG = {
       }
     ]
   },
-  "lofty-724-3rd-ave-watervliet": {
-    "verificadaEl": "2026-12-27",
-    "anadidaEl": "2026-12-27",
+  "lofty-723-12th-st-moline": {
+    "verificadaEl": "2026-12-28",
+    "anadidaEl": "2026-12-28",
     "supervisada": {
       "cumple": false,
       "motivo": "Lofty dice en su web que no es un bróker ni un asesor registrado; no tiene licencia de un supervisor del EEE ni está registrada en la CNMV.",
       "fuente": {
         "titulo": "Lofty · aviso legal de la ficha («not a registered broker-dealer or investment advisor»)",
-        "url": "https://www.lofty.ai/property_deal/724-3rd-Ave_Watervliet-NY-12189"
+        "url": "https://www.lofty.ai/property_deal/723-12th-St_Moline-IL-61265"
       },
-      "consultadaEl": "2026-12-27"
+      "consultadaEl": "2026-12-28"
     },
     "documentoEspana": {
       "cumple": false,
@@ -1331,9 +1364,42 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "Lofty · Cómo funciona (participaciones de una LLC, sin folleto ni KID)",
         "url": "https://www.lofty.ai/how-it-works"
       },
-      "consultadaEl": "2026-12-27"
+      "consultadaEl": "2026-12-28"
     },
-    "minimoCorto": "Desde 21,92 USD la participación (27/12)",
+    "minimoCorto": "Desde 35,15 USD la participación (28/12)",
+    "salidaCorta": "Reventa en Lofty, si hay comprador",
+    "puntos": [
+      {
+        "texto": "Reventa entre inversores en Lofty",
+        "fuente": {
+          "titulo": "Fuente de la ficha · Lofty",
+          "url": "https://www.lofty.ai/property_deal/723-12th-St_Moline-IL-61265"
+        }
+      }
+    ]
+  },
+  "lofty-724-3rd-ave-watervliet": {
+    "verificadaEl": "2026-12-28",
+    "anadidaEl": "2026-12-27",
+    "supervisada": {
+      "cumple": false,
+      "motivo": "Lofty dice en su web que no es un bróker ni un asesor registrado; no tiene licencia de un supervisor del EEE ni está registrada en la CNMV.",
+      "fuente": {
+        "titulo": "Lofty · aviso legal de la ficha («not a registered broker-dealer or investment advisor»)",
+        "url": "https://www.lofty.ai/property_deal/724-3rd-Ave_Watervliet-NY-12189"
+      },
+      "consultadaEl": "2026-12-28"
+    },
+    "documentoEspana": {
+      "cumple": false,
+      "motivo": "No hay folleto ni KID: son participaciones de una sociedad de EE. UU. que se compran en el mercado de Lofty.",
+      "fuente": {
+        "titulo": "Lofty · Cómo funciona (participaciones de una LLC, sin folleto ni KID)",
+        "url": "https://www.lofty.ai/how-it-works"
+      },
+      "consultadaEl": "2026-12-28"
+    },
+    "minimoCorto": "Desde 21,92 USD la participación (28/12)",
     "salidaCorta": "Reventa en Lofty, si hay comprador",
     "puntos": [
       {
@@ -1346,7 +1412,7 @@ export const TRANSPARENCIA_POR_SLUG = {
     ]
   },
   "lofty-84-madison-ave-albany": {
-    "verificadaEl": "2026-12-27",
+    "verificadaEl": "2026-12-28",
     "anadidaEl": "2026-12-27",
     "supervisada": {
       "cumple": false,
@@ -1355,7 +1421,7 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "Lofty · aviso legal de la ficha («not a registered broker-dealer or investment advisor»)",
         "url": "https://www.lofty.ai/property_deal/84-Madison-Ave_Albany-NY-12202"
       },
-      "consultadaEl": "2026-12-27"
+      "consultadaEl": "2026-12-28"
     },
     "documentoEspana": {
       "cumple": false,
@@ -1364,9 +1430,9 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "Lofty · Cómo funciona (participaciones de una LLC, sin folleto ni KID)",
         "url": "https://www.lofty.ai/how-it-works"
       },
-      "consultadaEl": "2026-12-27"
+      "consultadaEl": "2026-12-28"
     },
-    "minimoCorto": "Desde 36,55 USD la participación (27/12)",
+    "minimoCorto": "Desde 34,77 USD la participación (28/12)",
     "salidaCorta": "Reventa en Lofty, si hay comprador",
     "puntos": [
       {
@@ -1379,7 +1445,7 @@ export const TRANSPARENCIA_POR_SLUG = {
     ]
   },
   "lofty-86-madison-ave": {
-    "verificadaEl": "2026-12-27",
+    "verificadaEl": "2026-12-28",
     "anadidaEl": "2026-12-12",
     "supervisada": {
       "cumple": false,
@@ -1388,7 +1454,7 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "Lofty · aviso legal de la ficha («not a registered broker-dealer or investment advisor»)",
         "url": "https://www.lofty.ai/property_deal/86-Madison-Ave_Albany-NY-12202"
       },
-      "consultadaEl": "2026-12-27"
+      "consultadaEl": "2026-12-28"
     },
     "documentoEspana": {
       "cumple": false,
@@ -1397,9 +1463,9 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "Lofty · Cómo funciona (participaciones de una LLC, sin folleto ni KID)",
         "url": "https://www.lofty.ai/how-it-works"
       },
-      "consultadaEl": "2026-12-27"
+      "consultadaEl": "2026-12-28"
     },
-    "minimoCorto": "Desde 13,46 USD la participación (27/12)",
+    "minimoCorto": "Desde 14,69 USD la participación (28/12)",
     "salidaCorta": "Reventa en Lofty, si hay comprador",
     "puntos": [
       {
@@ -1411,17 +1477,17 @@ export const TRANSPARENCIA_POR_SLUG = {
       }
     ]
   },
-  "lofty-9-country-club-ln-n": {
-    "verificadaEl": "2026-12-27",
-    "anadidaEl": "2026-12-12",
+  "lofty-88-madison-ave-albany": {
+    "verificadaEl": "2026-12-28",
+    "anadidaEl": "2026-12-28",
     "supervisada": {
       "cumple": false,
       "motivo": "Lofty dice en su web que no es un bróker ni un asesor registrado; no tiene licencia de un supervisor del EEE ni está registrada en la CNMV.",
       "fuente": {
         "titulo": "Lofty · aviso legal de la ficha («not a registered broker-dealer or investment advisor»)",
-        "url": "https://www.lofty.ai/property_deal/9-Country-Club-Ln-N_Briarcliff-Manor-NY-10510"
+        "url": "https://www.lofty.ai/property_deal/88-Madison-Ave_Albany-NY-12202"
       },
-      "consultadaEl": "2026-12-27"
+      "consultadaEl": "2026-12-28"
     },
     "documentoEspana": {
       "cumple": false,
@@ -1430,9 +1496,42 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "Lofty · Cómo funciona (participaciones de una LLC, sin folleto ni KID)",
         "url": "https://www.lofty.ai/how-it-works"
       },
-      "consultadaEl": "2026-12-27"
+      "consultadaEl": "2026-12-28"
     },
-    "minimoCorto": "Desde 16,40 USD la participación (27/12)",
+    "minimoCorto": "Desde 23,26 USD la participación (28/12)",
+    "salidaCorta": "Reventa en Lofty, si hay comprador",
+    "puntos": [
+      {
+        "texto": "Reventa entre inversores en Lofty",
+        "fuente": {
+          "titulo": "Fuente de la ficha · Lofty",
+          "url": "https://www.lofty.ai/property_deal/88-Madison-Ave_Albany-NY-12202"
+        }
+      }
+    ]
+  },
+  "lofty-9-country-club-ln-n": {
+    "verificadaEl": "2026-12-28",
+    "anadidaEl": "2026-12-12",
+    "supervisada": {
+      "cumple": false,
+      "motivo": "Lofty dice en su web que no es un bróker ni un asesor registrado; no tiene licencia de un supervisor del EEE ni está registrada en la CNMV.",
+      "fuente": {
+        "titulo": "Lofty · aviso legal de la ficha («not a registered broker-dealer or investment advisor»)",
+        "url": "https://www.lofty.ai/property_deal/9-Country-Club-Ln-N_Briarcliff-Manor-NY-10510"
+      },
+      "consultadaEl": "2026-12-28"
+    },
+    "documentoEspana": {
+      "cumple": false,
+      "motivo": "No hay folleto ni KID: son participaciones de una sociedad de EE. UU. que se compran en el mercado de Lofty.",
+      "fuente": {
+        "titulo": "Lofty · Cómo funciona (participaciones de una LLC, sin folleto ni KID)",
+        "url": "https://www.lofty.ai/how-it-works"
+      },
+      "consultadaEl": "2026-12-28"
+    },
+    "minimoCorto": "Desde 14,38 USD la participación (28/12)",
     "salidaCorta": "Reventa en Lofty, si hay comprador",
     "puntos": [
       {
@@ -1445,7 +1544,7 @@ export const TRANSPARENCIA_POR_SLUG = {
     ]
   },
   "lofty-tepuy-juan-dolio-102b": {
-    "verificadaEl": "2026-12-27",
+    "verificadaEl": "2026-12-28",
     "anadidaEl": "2026-12-27",
     "supervisada": {
       "cumple": false,
@@ -1454,7 +1553,7 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "Lofty · aviso legal de la ficha («not a registered broker-dealer or investment advisor»)",
         "url": "https://www.lofty.ai/property_deal/Tepuy-Juan-Dolio-102-B_Juan-Dolio-San%20Pedro%20de%20Macor%C3%ADs-21000"
       },
-      "consultadaEl": "2026-12-27"
+      "consultadaEl": "2026-12-28"
     },
     "documentoEspana": {
       "cumple": false,
@@ -1463,9 +1562,9 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "Lofty · Cómo funciona (participaciones de una LLC, sin folleto ni KID)",
         "url": "https://www.lofty.ai/how-it-works"
       },
-      "consultadaEl": "2026-12-27"
+      "consultadaEl": "2026-12-28"
     },
-    "minimoCorto": "Desde 45,10 USD la participación (27/12)",
+    "minimoCorto": "Desde 32,80 USD la participación (28/12)",
     "salidaCorta": "Reventa en Lofty, si hay comprador",
     "puntos": [
       {
@@ -1927,25 +2026,25 @@ export const TRANSPARENCIA_POR_SLUG = {
     ]
   },
   "securitize-acred": {
-    "verificadaEl": "2026-12-24",
+    "verificadaEl": "2026-12-28",
     "anadidaEl": "2026-12-24",
     "supervisada": {
       "cumple": false,
       "motivo": "Lo coloca Securitize Markets desde EE. UU.; no consta autorización de un supervisor de la UE ni inscripción en la CNMV para este vehículo.",
       "fuente": {
         "titulo": "Securitize · ficha de ACRED",
-        "url": "https://securitize.io/primary-market/apollo-diversified-credit-securitize-fund"
+        "url": "https://securitize.io/funds/apollo-diversified-credit"
       },
-      "consultadaEl": "2026-12-24"
+      "consultadaEl": "2026-12-28"
     },
     "documentoEspana": {
       "cumple": false,
       "motivo": "No hay folleto ni KID europeos publicados para este vehículo.",
       "fuente": {
         "titulo": "Securitize · ficha de ACRED",
-        "url": "https://securitize.io/primary-market/apollo-diversified-credit-securitize-fund"
+        "url": "https://securitize.io/funds/apollo-diversified-credit"
       },
-      "consultadaEl": "2026-12-24"
+      "consultadaEl": "2026-12-28"
     },
     "minimoCorto": "50.000 USD",
     "salidaCorta": "Recompra trimestral limitada",
@@ -1954,31 +2053,104 @@ export const TRANSPARENCIA_POR_SLUG = {
         "texto": "Gestora conocida: Apollo",
         "fuente": {
           "titulo": "Securitize · ficha de ACRED",
-          "url": "https://securitize.io/primary-market/apollo-diversified-credit-securitize-fund"
+          "url": "https://securitize.io/funds/apollo-diversified-credit"
+        }
+      }
+    ]
+  },
+  "securitize-arca-rcoin": {
+    "verificadaEl": "2026-12-28",
+    "anadidaEl": "2026-12-28",
+    "supervisada": {
+      "cumple": false,
+      "motivo": "Fondo registrado en EE. UU.; no consta autorización de un supervisor de la UE ni inscripción en la CNMV.",
+      "fuente": {
+        "titulo": "Securitize · ficha de ArCoin",
+        "url": "https://securitize.io/funds/arca-rcoin"
+      },
+      "consultadaEl": "2026-12-28"
+    },
+    "documentoEspana": {
+      "cumple": false,
+      "motivo": "No hay folleto ni KID europeos publicados para este fondo.",
+      "fuente": {
+        "titulo": "Securitize · ficha de ArCoin",
+        "url": "https://securitize.io/funds/arca-rcoin"
+      },
+      "consultadaEl": "2026-12-28"
+    },
+    "minimoCorto": "1.000 USD",
+    "salidaCorta": "Recompras mensuales del fondo",
+    "puntos": [
+      {
+        "texto": "Invierte en deuda del Tesoro de EE. UU.",
+        "fuente": {
+          "titulo": "Securitize · ficha de ArCoin",
+          "url": "https://securitize.io/funds/arca-rcoin"
+        }
+      }
+    ]
+  },
+  "securitize-arkvx": {
+    "verificadaEl": "2026-12-28",
+    "anadidaEl": "2026-12-28",
+    "supervisada": {
+      "cumple": false,
+      "motivo": "Fondo registrado en EE. UU. que coloca un intermediario de EE. UU.; no consta autorización de un supervisor de la UE ni inscripción en la CNMV.",
+      "fuente": {
+        "titulo": "Securitize · ficha de ARKVX",
+        "url": "https://securitize.io/funds/arkvx"
+      },
+      "consultadaEl": "2026-12-28"
+    },
+    "documentoEspana": {
+      "cumple": false,
+      "motivo": "No hay folleto ni KID europeos: se ofrece solo en EE. UU.",
+      "fuente": {
+        "titulo": "Securitize · ficha de ARKVX",
+        "url": "https://securitize.io/funds/arkvx"
+      },
+      "consultadaEl": "2026-12-28"
+    },
+    "minimoCorto": "500 USD",
+    "salidaCorta": "Recompra trimestral limitada",
+    "puntos": [
+      {
+        "texto": "Gestora conocida: ARK Invest",
+        "fuente": {
+          "titulo": "Securitize · ficha de ARKVX",
+          "url": "https://securitize.io/funds/arkvx"
+        }
+      },
+      {
+        "texto": "BNY Mellon guarda las participaciones",
+        "fuente": {
+          "titulo": "Securitize · ficha de ARKVX",
+          "url": "https://securitize.io/funds/arkvx"
         }
       }
     ]
   },
   "securitize-buidl": {
-    "verificadaEl": "2026-12-27",
+    "verificadaEl": "2026-12-28",
     "anadidaEl": "2026-12-12",
     "supervisada": {
       "cumple": false,
       "motivo": "Lo ofrece Securitize Markets, LLC, bróker registrado en EE. UU.; para este fondo no consta una entidad supervisada en el EEE ni registro en la CNMV.",
       "fuente": {
         "titulo": "Securitize · BUIDL (aviso legal)",
-        "url": "https://securitize.io/blackrock/buidl"
+        "url": "https://securitize.io/funds/blackrock-buidl"
       },
-      "consultadaEl": "2026-12-27"
+      "consultadaEl": "2026-12-28"
     },
     "documentoEspana": {
       "cumple": false,
       "motivo": "No hay folleto ni KID europeos; es un fondo para inversores institucionales.",
       "fuente": {
         "titulo": "Securitize · BUIDL",
-        "url": "https://securitize.io/blackrock/buidl"
+        "url": "https://securitize.io/funds/blackrock-buidl"
       },
-      "consultadaEl": "2026-12-27"
+      "consultadaEl": "2026-12-28"
     },
     "minimoCorto": "Sin mínimo publicado",
     "salidaCorta": "Sin publicar",
@@ -1987,31 +2159,31 @@ export const TRANSPARENCIA_POR_SLUG = {
         "texto": "Gestiona BlackRock",
         "fuente": {
           "titulo": "Fuente de la ficha · Securitize",
-          "url": "https://securitize.io/blackrock/buidl"
+          "url": "https://securitize.io/funds/blackrock-buidl"
         }
       }
     ]
   },
   "securitize-hinc": {
-    "verificadaEl": "2026-12-27",
+    "verificadaEl": "2026-12-28",
     "anadidaEl": "2026-11-26",
     "supervisada": {
       "cumple": false,
       "motivo": "Lo distribuye Securitize desde EE. UU.; no consta autorización de un supervisor de la UE ni inscripción en la CNMV para este fondo.",
       "fuente": {
         "titulo": "Securitize · HINC",
-        "url": "https://securitize.io/hinc"
+        "url": "https://securitize.io/funds/hinc"
       },
-      "consultadaEl": "2026-12-27"
+      "consultadaEl": "2026-12-28"
     },
     "documentoEspana": {
       "cumple": false,
       "motivo": "No hay folleto ni KID europeos publicados para este fondo.",
       "fuente": {
         "titulo": "Securitize · HINC",
-        "url": "https://securitize.io/hinc"
+        "url": "https://securitize.io/funds/hinc"
       },
-      "consultadaEl": "2026-12-27"
+      "consultadaEl": "2026-12-28"
     },
     "minimoCorto": "100.000 USD",
     "salidaCorta": "Reembolso diario",
@@ -2020,31 +2192,31 @@ export const TRANSPARENCIA_POR_SLUG = {
         "texto": "Reembolso diario",
         "fuente": {
           "titulo": "Securitize · HINC",
-          "url": "https://securitize.io/hinc"
+          "url": "https://securitize.io/funds/hinc"
         }
       }
     ]
   },
   "securitize-hlscope": {
-    "verificadaEl": "2026-12-27",
+    "verificadaEl": "2026-12-28",
     "anadidaEl": "2026-12-17",
     "supervisada": {
       "cumple": false,
       "motivo": "Lo coloca Securitize Markets desde EE. UU. (FINRA y SEC); no consta autorización de un supervisor de la UE ni inscripción en la CNMV para este vehículo.",
       "fuente": {
         "titulo": "Securitize · HLSCOPE",
-        "url": "https://securitize.io/primary-market/hl-scope"
+        "url": "https://securitize.io/funds/hamilton-lane-scope"
       },
-      "consultadaEl": "2026-12-27"
+      "consultadaEl": "2026-12-28"
     },
     "documentoEspana": {
       "cumple": false,
       "motivo": "No hay folleto ni KID europeos publicados para este vehículo.",
       "fuente": {
         "titulo": "Securitize · HLSCOPE",
-        "url": "https://securitize.io/primary-market/hl-scope"
+        "url": "https://securitize.io/funds/hamilton-lane-scope"
       },
-      "consultadaEl": "2026-12-27"
+      "consultadaEl": "2026-12-28"
     },
     "minimoCorto": "10.000 USD",
     "salidaCorta": "Reembolso mensual",
@@ -2053,31 +2225,31 @@ export const TRANSPARENCIA_POR_SLUG = {
         "texto": "Gestora conocida: Hamilton Lane",
         "fuente": {
           "titulo": "Securitize · ficha de HLSCOPE",
-          "url": "https://securitize.io/primary-market/hl-scope"
+          "url": "https://securitize.io/funds/hamilton-lane-scope"
         }
       }
     ]
   },
   "securitize-stac": {
-    "verificadaEl": "2026-12-27",
+    "verificadaEl": "2026-12-28",
     "anadidaEl": "2026-12-17",
     "supervisada": {
       "cumple": false,
       "motivo": "Lo coloca Securitize Markets desde EE. UU. (FINRA y SEC); no consta autorización de un supervisor de la UE ni inscripción en la CNMV para este fondo.",
       "fuente": {
         "titulo": "Securitize · STAC",
-        "url": "https://securitize.io/primary-market/Securitize-BNY-CLO-Fund"
+        "url": "https://securitize.io/funds/bny-clo-fund"
       },
-      "consultadaEl": "2026-12-27"
+      "consultadaEl": "2026-12-28"
     },
     "documentoEspana": {
       "cumple": false,
       "motivo": "No hay folleto ni KID europeos publicados para este fondo.",
       "fuente": {
         "titulo": "Securitize · STAC",
-        "url": "https://securitize.io/primary-market/Securitize-BNY-CLO-Fund"
+        "url": "https://securitize.io/funds/bny-clo-fund"
       },
-      "consultadaEl": "2026-12-27"
+      "consultadaEl": "2026-12-28"
     },
     "minimoCorto": "100.000 USD",
     "salidaCorta": "Reembolso diario",
@@ -2091,35 +2263,68 @@ export const TRANSPARENCIA_POR_SLUG = {
       }
     ]
   },
+  "securitize-stocks-cet": {
+    "verificadaEl": "2026-12-28",
+    "anadidaEl": "2026-12-28",
+    "supervisada": {
+      "cumple": false,
+      "motivo": "En la UE la ofrece una sociedad de valores que Securitize declara supervisada por la CNMV; no consta que ningún supervisor haya aprobado estos tokens.",
+      "fuente": {
+        "titulo": "Securitize · tarifas y aviso legal",
+        "url": "https://securitize.io/legal/fee-schedule"
+      },
+      "consultadaEl": "2026-12-28"
+    },
+    "documentoEspana": {
+      "cumple": false,
+      "motivo": "No hemos encontrado un KID ni un documento en castellano para estos tokens.",
+      "fuente": {
+        "titulo": "Securitize Stocks · página del producto",
+        "url": "https://securitize.io/stocks"
+      },
+      "consultadaEl": "2026-12-28"
+    },
+    "minimoCorto": "Sin publicar; admite fracciones",
+    "salidaCorta": "Venta en horario de mercado",
+    "puntos": [
+      {
+        "texto": "Una acción real guardada por cada token",
+        "fuente": {
+          "titulo": "Securitize Stocks · página del producto",
+          "url": "https://securitize.io/stocks"
+        }
+      }
+    ]
+  },
   "securitize-vbill": {
-    "verificadaEl": "2026-12-24",
+    "verificadaEl": "2026-12-28",
     "anadidaEl": "2026-12-24",
     "supervisada": {
       "cumple": false,
       "motivo": "Fondo de las Islas Vírgenes Británicas que coloca Securitize Markets desde EE. UU.; no consta autorización de un supervisor de la UE ni inscripción en la CNMV.",
       "fuente": {
         "titulo": "Securitize · ficha de VBILL",
-        "url": "https://securitize.io/primary-market/vaneck-vbill"
+        "url": "https://securitize.io/funds/vaneck-vbill"
       },
-      "consultadaEl": "2026-12-24"
+      "consultadaEl": "2026-12-28"
     },
     "documentoEspana": {
       "cumple": false,
       "motivo": "No hay folleto ni KID europeos publicados para este fondo.",
       "fuente": {
         "titulo": "Securitize · ficha de VBILL",
-        "url": "https://securitize.io/primary-market/vaneck-vbill"
+        "url": "https://securitize.io/funds/vaneck-vbill"
       },
-      "consultadaEl": "2026-12-24"
+      "consultadaEl": "2026-12-28"
     },
     "minimoCorto": "100.000 USD",
-    "salidaCorta": "Reembolso inmediato tras 3 días",
+    "salidaCorta": "Reembolso diario tras 3 días",
     "puntos": [
       {
         "texto": "Gestora conocida: VanEck",
         "fuente": {
           "titulo": "Securitize · ficha de VBILL",
-          "url": "https://securitize.io/primary-market/vaneck-vbill"
+          "url": "https://securitize.io/funds/vaneck-vbill"
         }
       }
     ]
@@ -2443,7 +2648,7 @@ export const TRANSPARENCIA_POR_SLUG = {
     ]
   },
   "stake-us-healthcare-assets-stk-gfh-hcf5": {
-    "verificadaEl": "2026-12-27",
+    "verificadaEl": "2026-12-28",
     "anadidaEl": "2026-12-27",
     "supervisada": {
       "cumple": false,
@@ -2452,7 +2657,7 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "VARA · registro de Stake RWA FZE",
         "url": "https://www.vara.ae/en/licenses-and-register/public-register/stake-rwa-fze/"
       },
-      "consultadaEl": "2026-12-27"
+      "consultadaEl": "2026-12-28"
     },
     "documentoEspana": {
       "cumple": false,
@@ -2461,7 +2666,7 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "Stake · folleto del 24/12/2026",
         "url": "https://cdn.getstake.com/whitepapers/us-healthcare-assets/whitepaper_en.pdf"
       },
-      "consultadaEl": "2026-12-27"
+      "consultadaEl": "2026-12-28"
     },
     "minimoCorto": "500 USD",
     "salidaCorta": "Hacia 2030, sin salida anticipada",
