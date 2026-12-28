@@ -11,9 +11,9 @@
     "cobros": false
   },
   "comisionVariableSobreInversion": false,
-  "nota": "Inicio como en el vídeo de Víctor del 28/12: Reel de Instagram, logo de Hausera, filas cortas de noticias y radar, y retoques del documento V2 (foto y fecha de dos noticias, mapa del sitio). El catálogo no cambia: 100 ofertas y 188 plataformas.",
+  "nota": "Solo documentación: el traspaso de lo publicado el 28/12 (Inicio del vídeo, Reel de Instagram y logo de Hausera) y una norma para mirar la campana en las pruebas. La web y las apps no cambian.",
   "revisionAprobada": {
-    "commit": "e9e1a8365218e0a5b42f01007eca1bbf5cb3cec4",
+    "commit": "10e0e7562ac5ad2a9ad5616b0d1875a81be35fb2",
     "contenidoSha256": "sha256:c631bd2d283b45cc9c6d87a962ffa5e2c1edb7e924f2e055847f79f5c5602262",
     "alcanceSha256": "sha256:3b222495da245ad4c2cb649b79f0a870749fc40382b1035b37aa3a5554bb645b"
   },
