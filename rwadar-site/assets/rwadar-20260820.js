@@ -2385,7 +2385,7 @@ function ventanasInicio(lista, hoy, alta, estado, vigente, en) {
   return grupos;
 }
 function pintarVentanasInicio(sin) {
- const ancla = document.getElementById('relNuevas');
+ const ancla = document.getElementById('finInicio');
  if (!ancla || !ancla.before) return;
  let bloque = document.getElementById('iniVentanas');
  if (sin) { if (bloque) bloque.remove(); return; }
@@ -2400,7 +2400,7 @@ function pintarVentanasInicio(sin) {
  }
  bloque.setAttribute('translate','no');
  bloque.setAttribute('aria-label',en?'Offers':'Ofertas');
- let k = grupos[0].length || !grupos[1].length ? 0 : 1, todo = false;
+ let k = grupos[1].length ? 1 : 0, todo = false;
  const nombres = en ? ['New arrivals','Closing soon'] : ['Recién llegadas','Nos dejan pronto'];
  const vacio = en ? ['No new listings in the past 14 days.','No confirmed deadlines in the next 14 days.'] :
    ['Sin altas en los últimos 14 días.','Sin cierres confirmados en los próximos 14 días.'];
@@ -2413,7 +2413,7 @@ function pintarVentanasInicio(sin) {
        '<span><span class="v-dato"><strong>'+escHtml(o.plataformaNombre)+'</strong><time datetime="'+iso+'">'+escHtml(sello)+'</time></span>'+
        '<b lang="es">'+escHtml(o.titulo)+'</b><small>'+acceso+'</small></span><i aria-hidden="true">›</i></a>';
    }).join('');
-   bloque.innerHTML = '<div class="v-opciones">'+nombres.map((n,i)=>'<button type="button" aria-pressed="'+(k===i)+'" data-vista="'+i+'">'+n+' <span>'+grupos[i].length+'</span></button>').join('')+
+   bloque.innerHTML = '<div class="v-opciones">'+[1,0].map(i=>'<button type="button" aria-pressed="'+(k===i)+'" data-vista="'+i+'">'+nombres[i]+' <span>'+grupos[i].length+'</span></button>').join('')+
     '</div><div class="v-lista'+color+'" aria-live="polite">'+(filas || '<p>'+vacio[k]+'</p>')+'</div>'+
     (grupos[k].length>3?'<button type="button" class="v-mas" data-vista="mas" aria-expanded="'+todo+'">'+(todo?(en?'Show less':'Ver menos'):(en?'See all':'Ver todas')+' ('+grupos[k].length+')')+'</button>':'');
    if (foco != null) bloque.querySelector('[data-vista="'+foco+'"]')?.focus({preventScroll:true});
@@ -2481,7 +2481,7 @@ function pintarInicio(){
  elegirEnRadar(lista.some(o=>o.slug===radarInicioSel)?radarInicioSel:destacadas[0]&&destacadas[0].slug);
  const caja=document.getElementById('relNuevas');if(caja)caja.hidden=!destacadas.length;
  const tit=document.getElementById('relNuevasTxt'),sub=document.getElementById('relNuevasSub');
- if(tit)tit.textContent=hayDisponibles?'Para ti en':'Ofertas para residentes en';
+ if(tit)tit.textContent=idiomaInicio()==='en'?'View my selection':'Ver mi selección';
  if(sub)sub.textContent=hayDisponibles?'Lo que sí puedes contratar desde tu país, primero.':'Aún no hay ninguna confirmada para tu país: cada tarjeta dice su estado real.';
  pon('relNuevasLista',destacadas.map(o=>tarjetaOfertaLocal(o)).join(''));
  const pendiente=typeof panel.querySelector==='function'&&panel.querySelector('[data-inicio-pendiente]');
@@ -2521,6 +2521,13 @@ function sincronizarRadarPlegado(){
   }
  });
 })();
+
+function actualizarSemanaGuardada(){
+ const semana=document.getElementById('iniSemana');
+ if(semana)semana.hidden=Favoritos.total()===0;
+}
+Favoritos.alCambiar(actualizarSemanaGuardada);
+actualizarSemanaGuardada();
 
 /* Lo tuyo en Inicio (versión 22): «Ya estoy al día», los tres pasos y la semana. Vive solo en este navegador
    (rwadar-inicio-dia y rwadar-inicio-dias); sin sitio donde guardar, vale para esta visita. */
