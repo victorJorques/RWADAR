@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "actualizadoEl": "2026-12-27",
+  "actualizadoEl": "2026-12-28",
   "publicacionSolicitada": true,
   "perfilPublicacion": "editorial-gratuito",
   "modeloComercial": "publicidad-en-app-pendiente",
@@ -11,10 +11,10 @@
     "cobros": false
   },
   "comisionVariableSobreInversion": false,
-  "nota": "Tarde del 27/12/2026: tres noticias más fechadas hoy (oro en token, Nvidia en Kraken y USA Rare Earth en domingo) y notas del ciclo. Sin cambios en el catálogo ni en la app.",
+  "nota": "Ciclo del 28/12/2026: 6 ofertas nuevas (ARKVX, ArCoin, Securitize Stocks y tres casas de Lofty) y 24 releídas; 12 noticias; lo vencido sin título comercial en la web, la app y al compartir; foto y serie del mercado separadas; nota de Stake (migración 56). El radar no cambia. Sin cobros, publicidad ni cambios de cuentas.",
   "revisionAprobada": {
-    "commit": "a4a1e2183cc3e8930ee42a0df8252817ee058577",
-    "contenidoSha256": "sha256:36c1788248556be1ffa5d7602c611daa2a746ebf74d753dd29ffa98b431712ce",
+    "commit": "4cc3420c24b245bc5c0df0f84329af0abd19c221",
+    "contenidoSha256": "sha256:a39e2c53892aa9818d762cd7e794cb2b156ee39d56c37a1eddbb103e9d1f3a01",
     "alcanceSha256": "sha256:3b222495da245ad4c2cb649b79f0a870749fc40382b1035b37aa3a5554bb645b"
   },
   "controles": {
