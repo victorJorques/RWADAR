@@ -6,6 +6,12 @@ herramienta sabe dónde está todo sin tener que adivinarlo.
 
 ---
 
+## 28 de diciembre de 2026 · Codex · Inicio compacto e Instagram · PR 503
+
+- Prevalece sobre la ubicación anterior. Las pestañas van después del mercado, junto a la selección del país. «Ver mi selección» despliega las cuatro tarjetas. Radar y barra habitual sin cambios. Web 21a4fc1, 7f81870, móvil 5372797 y 2c7aa32, cabecera e Inicio 49508ac y 0fde079.
+- Redes en Inicio enlaza @rwadares y el Reel DhfnehvAASD. La publicación y el autor aparecen en el reproductor oficial. Son enlaces externos. El vídeo no se aloja en RWAdar y el audio queda bajo control de Instagram. No cambiar la política de marcos. Falta archivo autorizado para vídeo local.
+- Comprobadas sintaxis JSX, correspondencia con el generador de redes y lógica de las fechas. Faltan suite completa, revisión visual, prueba de apertura y audio en iOS/Android. Sin publicación ni avisos.
+
 ## 28 de diciembre de 2026 · Codex · Inicio, Recién llegadas y Nos dejan pronto
 
 - Rama codex/inicio-altas-cierres-20261228. Web b4221dd y c480b16, móvil aad58e7 y 9f2bd44, prueba 0fb46b8.
