@@ -4,7 +4,7 @@ import { SafeAreaProvider, SafeAreaView } from 'react-native-safe-area-context';
 import { Pressable, ScrollView, Text, View, useIdioma } from './Idioma';
 
 import { Icono } from './Navegacion';
-import { BannerAcademy, Briefing, Categorias, Fondo, Herramientas, LoUltimo, Semana, Velo, useRutinaInicio } from './BloquesInicio';
+import { BannerAcademy, Briefing, Categorias, Fondo, Herramientas, LoUltimo, VentanasInicio, Semana, Velo, useRutinaInicio } from './BloquesInicio';
 import CalculadoraCoste from './CalculadoraCoste';
 import RadarOfertas from './RadarOfertas';
 import TarjetaOferta, { estadoOfertaPais } from './TarjetaOferta';
@@ -213,6 +213,7 @@ export default function Inicio({
         </Pressable>
       </View>
 
+      {cifras.vigente ? <VentanasInicio ofertas={ofertas} idioma={idioma} onAbrirOferta={onAbrirOferta} /> : null}
       {/* Cuatro ofertas de tu país, primero lo que sí se puede contratar. */}
       {elegidas.length ? (
         <View style={e.bloque} testID="inicio-ofertas">
