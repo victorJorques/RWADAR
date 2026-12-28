@@ -314,16 +314,16 @@ export function VentanasInicio({ ofertas, idioma, onAbrirOferta }) {
   const [todo, ampliar] = useState(false);
   const en = idioma === 'en';
   const grupos = ventanasInicio(ofertas, hoyEspana(new Date()), fechaAlta, o => estadoOfertaPais(o), o => !datosOferta(o).vencida, en);
-  const k = indice ?? (grupos[0].length || !grupos[1].length ? 0 : 1);
+  const k = indice ?? (grupos[1].length ? 1 : 0);
   const nombres = en ? ['New arrivals','Closing soon'] : ['Recién llegadas','Nos dejan pronto'];
   const vacio = en ? ['No new listings in the past 14 days.','No confirmed deadlines in the next 14 days.'] :
     ['Sin altas en los últimos 14 días.','Sin cierres confirmados en los próximos 14 días.'];
   return <View style={[e.caja, {padding: 10, paddingBottom: 4}]} testID="inicio-ventanas">
     <View style={{flexDirection:'row', backgroundColor:C.s2, borderRadius:22, padding:4}}>
-      {nombres.map((nombre,i) => <Pressable key={i} accessibilityRole="button" accessibilityState={{selected:k===i}}
+      {[1,0].map(i => <Pressable key={i} accessibilityRole="button" accessibilityState={{selected:k===i}}
         onPress={() => { tacto.eleccion(); elegir(i); ampliar(false); }}
         style={{flex:1,minHeight:44,justifyContent:'center',padding:5,borderRadius:18,backgroundColor:k!==i?'transparent':i?'rgba(255,185,69,.12)':'rgba(37,227,154,.11)'}}>
-        <Text noTraducir style={[e.menor,{textAlign:'center',fontFamily:F.negrita,color:k!==i?C.tx2:i?C.aviso:C.senal}]}>{nombre} · {grupos[i].length}</Text>
+        <Text noTraducir style={[e.menor,{textAlign:'center',fontFamily:F.negrita,color:k!==i?C.tx2:i?C.aviso:C.senal}]}>{nombres[i]} · {grupos[i].length}</Text>
       </Pressable>)}
     </View>
     {grupos[k].length === 0 ? <Text noTraducir style={[e.menor,{padding:16,textAlign:'center'}]}>{vacio[k]}</Text> : null}
