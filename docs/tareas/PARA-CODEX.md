@@ -49,6 +49,12 @@ herramienta sabe dónde está todo sin tener que adivinarlo.
 - **Cuando llegue el .mp4:** además de lo de arriba, `probar-web.mjs` ya admite un `<video>` solo entre las marcas de redes, y el CSS deja sitio a los
   mandos. En la app el Reel sigue abriendo Instagram: un reproductor ahí pide una versión nueva de la app, no una OTA.
 - **Vencen pronto:** EX.IO USTNT, OSL Taikang y Amundi STOXX 600 hay que releerlas antes del 31/12.
+- **Publicado:** PR #508 unido (`4b3ded85`; el #507 de Codex quedó unido dentro). «Publicar web» en revisión y en producción, vistas en vivo a 390 y
+  1366 px: orden del vídeo, 26 imágenes sin ninguna rota, sin desborde. OTA a las dos apps (iPhone `c296d6ec`, Android `0488cf0b`). Aviso 174 al
+  momento (`anunciar`, 19:10): «Nueva actualización: RWAdar llega a Instagram, con vídeo nuevo. ¿Lo has visto?», con la sección donde está el vídeo.
+  La foto y la serie del gráfico eran las de las 15:32 UTC de hoy (la de las 16:55 conservó la anterior). GitHub borró solo las ramas unidas; no hay cerrojos.
+- **Para mirar la campana con Playwright:** el contexto con `serviceWorkers: 'block'`. Sin eso, al pulsarla el Chromium de pruebas se cierra
+  («Target crashed») por su propia API de avisos push, y parece un fallo de la web sin serlo.
 
 ## 28 de diciembre · Codex · Orden final de Inicio
 
