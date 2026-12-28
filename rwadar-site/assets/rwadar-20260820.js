@@ -2350,6 +2350,86 @@ function pintarNombrePais(){
 }
 /* «Lo último en {país}» (versión 22): la oferta más nueva que se puede contratar, la primera noticia (la escribe
    noticias-sector) y las plataformas más nuevas, cada una con su fecha real. Dice «Hoy» solo si algo es de hoy. */
+/* Ventanas de Inicio. Solo fechas explícitas de suscripción, nunca de revisión o reembolso. */
+function ventanasInicio(lista, hoy, alta, estado, vigente, en) {
+  const grupos = [[], []], vistos = new Set();
+  const dia = (s) => Date.parse(s + 'T00:00:00Z') / 86400000;
+  const fecha = (s) => s && Number.isFinite(dia(s)) && new Date(dia(s)*86400000).toISOString().slice(0,10) === s;
+  if (!fecha(hoy)) return grupos;
+  const etiquetas = en ? ['Available','Conditions apply','Access unconfirmed'] : ['Disponible','Con requisitos','Acceso sin confirmar'];
+  for (const o of lista) {
+    if (!o || !o.slug || vistos.has(o.slug) || o.coleccion !== 'principales' || o.estadoRevision !== 'actual' ||
+        o.avisos?.some(a => a?.tono === 'stop') || !vigente(o)) continue;
+    const acceso = ['disponible','con_requisitos','sin_confirmar'].indexOf(estado(o));
+    if (acceso < 0) continue;
+    vistos.add(o.slug);
+    const periodos = (o.metricas || []).filter(m => /^(Suscripción|Fin de suscripción|Cierre de suscripción)$/i.test(m.etiqueta));
+    const valor = periodos.length === 1 ? periodos[0].valor : '';
+    const m = /^(?:Del (\d\d)\/(\d\d)\/(\d{4}) al |(?:Abierta )?hasta (?:el )?)(\d\d)\/(\d\d)\/(\d{4})(?:, o antes si .+)?$/i.exec(valor);
+    const fin = m ? m[6]+'-'+m[5]+'-'+m[4] : '';
+    if (m && m[1]) {
+      const inicio = m[3]+'-'+m[2]+'-'+m[1];
+      if (!fecha(inicio) || inicio > hoy) continue;
+    }
+    if (fin && (!fecha(fin) || fin < hoy)) continue;
+    const f = alta(o);
+    const agregar = (grupo, iso) => {
+      const fechaCorta = new Date(iso+'T00:00:00Z').toLocaleDateString(en?'en-GB':'es-ES',{day:'numeric', month:'short', timeZone:'UTC'});
+      const sello = grupo ? (en?'By ':'Hasta ') + fechaCorta : iso === hoy ? (en?'Today':'Hoy') : fechaCorta;
+      grupos[grupo].push({o, iso, sello, acceso:etiquetas[acceso]});
+    };
+    if (fecha(f) && f <= hoy && dia(hoy)-dia(f) < 14) agregar(0,f);
+    if (fin && dia(fin)-dia(hoy) <= 14) agregar(1,fin);
+  }
+  grupos.forEach((g,k) => g.sort((a,b) => (k?1:-1)*a.iso.localeCompare(b.iso) || a.o.slug.localeCompare(b.o.slug)));
+  return grupos;
+}
+function pintarVentanasInicio(sin) {
+ const ancla = document.getElementById('relNuevas');
+ if (!ancla || !ancla.before) return;
+ let bloque = document.getElementById('iniVentanas');
+ if (sin) { if (bloque) bloque.remove(); return; }
+ const en = idiomaInicio() === 'en';
+ const grupos = ventanasInicio(ofertasCatalogoInicio(), hoyEspana(), altaOferta, estadoListaPais,
+   o => estadoVigenciaLocal(o).clase !== 'caducado', en);
+ if (!bloque) {
+   bloque = document.createElement('section');
+   bloque.id = 'iniVentanas';
+   bloque.className = 'x-caja v-inicio';
+   ancla.before(bloque);
+ }
+ bloque.setAttribute('translate','no');
+ bloque.setAttribute('aria-label',en?'Offers':'Ofertas');
+ let k = grupos[0].length || !grupos[1].length ? 0 : 1, todo = false;
+ const nombres = en ? ['New arrivals','Closing soon'] : ['Recién llegadas','Nos dejan pronto'];
+ const vacio = en ? ['No new listings in the past 14 days.','No confirmed deadlines in the next 14 days.'] :
+   ['Sin altas en los últimos 14 días.','Sin cierres confirmados en los próximos 14 días.'];
+ function dibujar(foco) {
+   const color = k ? ' v-fin' : '';
+   const filas = grupos[k].slice(0,todo ? undefined : 3).map(({o,iso,sello,acceso}) => {
+     const img = imagenOfertaLocal(o);
+     return '<a class="v-fila" href="'+escHtml(rutaFichaOferta(o))+'" data-ficha-oferta="'+escHtml(o.slug)+'">'+
+       '<img alt="" width="56" height="56" loading="lazy" src="'+escHtml(img.src)+'"'+respaldoImagen(img)+'>'+
+       '<span><span class="v-dato"><strong>'+escHtml(o.plataformaNombre)+'</strong><time datetime="'+iso+'">'+escHtml(sello)+'</time></span>'+
+       '<b lang="es">'+escHtml(o.titulo)+'</b><small>'+acceso+'</small></span><i aria-hidden="true">›</i></a>';
+   }).join('');
+   bloque.innerHTML = '<div class="v-opciones">'+nombres.map((n,i)=>'<button type="button" aria-pressed="'+(k===i)+'" data-vista="'+i+'">'+n+' <span>'+grupos[i].length+'</span></button>').join('')+
+    '</div><div class="v-lista'+color+'" aria-live="polite">'+(filas || '<p>'+vacio[k]+'</p>')+'</div>'+
+    (grupos[k].length>3?'<button type="button" class="v-mas" data-vista="mas" aria-expanded="'+todo+'">'+(todo?(en?'Show less':'Ver menos'):(en?'See all':'Ver todas')+' ('+grupos[k].length+')')+'</button>':'');
+   if (foco != null) bloque.querySelector('[data-vista="'+foco+'"]')?.focus({preventScroll:true});
+ }
+ bloque.onclick = ev => {
+   const boton = ev.target.closest('[data-vista]');
+   if (!boton) return;
+   const valor = boton.dataset.vista;
+   if (valor === 'mas') todo = !todo;
+   else { k = Number(valor); todo = false; }
+   dibujar(valor);
+   if (valor === 'mas' && !todo) bloque.scrollIntoView({block:'nearest'});
+ };
+ dibujar();
+}
+
 function pintarNovedadesInicio(sin){
  const poner=(id,html)=>{const el=document.getElementById(id);if(el)el.innerHTML=html;},hoy=hoyEspana();
  const fila=(href,attr,img,color,rot,fecha,titulo,texto)=>'<a class="x-fila-n" href="'+escHtml(href)+'"'+attr+'><img src="'+escHtml(img.src)+'" alt=""'+respaldoImagen(img)+' width="640" height="440" loading="lazy" decoding="async"><span><small'+(color?' class="'+color+'"':'')+'><span>'+rot+'</span> · <time datetime="'+escHtml(fecha)+'">'+escHtml(fechaBarras(fecha))+'</time></small><b>'+titulo+'</b><span class="x-fila-t">'+texto+'</span></span></a>';
@@ -2396,6 +2476,7 @@ function pintarInicio(){
  pon('iniParaTi',disponibles?' · <b>'+disponibles+'</b> <span>para ti</span>':'');
  const subTxt=document.getElementById('iniSubTxt');if(subTxt)subTxt.textContent=disponibles?'Activos reales tokenizados que puedes contratar desde':'Activos reales tokenizados y su disponibilidad en';
  pintarNovedadesInicio(sin);
+ pintarVentanasInicio(sin);
  pon('iniCatsLista',sin?'':categoriasInicioHtml(lista));{const cc=document.getElementById('iniCats');if(cc)cc.hidden=sin;}
  elegirEnRadar(lista.some(o=>o.slug===radarInicioSel)?radarInicioSel:destacadas[0]&&destacadas[0].slug);
  const caja=document.getElementById('relNuevas');if(caja)caja.hidden=!destacadas.length;
