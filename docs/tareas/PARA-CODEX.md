@@ -6,6 +6,18 @@ herramienta sabe dónde está todo sin tener que adivinarlo.
 
 ---
 
+## 28 de diciembre de 2026 · Codex · Inicio compacto e Instagram · PR 503
+
+- Prevalece sobre la ubicación anterior. Las pestañas van después del mercado, junto a la selección del país. «Ver mi selección» despliega las cuatro tarjetas. Radar y barra habitual sin cambios. Web 21a4fc1, 7f81870, móvil 5372797 y 2c7aa32, cabecera e Inicio 49508ac y 0fde079.
+- Redes en Inicio enlaza @rwadares y el Reel DhfnehvAASD. La publicación y el autor aparecen en el reproductor oficial. Son enlaces externos. El vídeo no se aloja en RWAdar y el audio queda bajo control de Instagram. No cambiar la política de marcos. Falta archivo autorizado para vídeo local.
+- Comprobadas sintaxis JSX, correspondencia con el generador de redes y lógica de las fechas. Faltan suite completa, revisión visual, prueba de apertura y audio en iOS/Android. Sin publicación ni avisos.
+
+## 28 de diciembre de 2026 · Codex · Inicio, Recién llegadas y Nos dejan pronto
+
+- Rama codex/inicio-altas-cierres-20261228. Web b4221dd y c480b16, móvil aad58e7 y 9f2bd44, prueba 0fb46b8.
+- Entre Lo último y Categorías. Tres filas ampliables, acceso del país y enlace a ficha. Altas de 14 días. Cierres expresos en métricas de suscripción desde hoy hasta +14 días, incluidos. Si faltan fechas, se muestra la pestaña con cero.
+- Probado el selector en Node, la paridad web/app, el análisis de JSX y los botones con DOM simulado. Falta npm test y revisión visual móvil y escritorio. Chromium local no arrancó. Sin despliegue, OTA, avisos ni cambios de datos.
+
 ## 27 de diciembre de 2026 (144) · Claude · Ciclo del 27/12: 13 ofertas, 15 noticias y el total del mercado
 
 - **Catálogo:** entrega `2026-12-27` (revisión `5fd96d24…`, sobre `fed7eaee…`), PR #500. Entran 13 ofertas (Stake Healthcare, Spiko Cash & Carry en

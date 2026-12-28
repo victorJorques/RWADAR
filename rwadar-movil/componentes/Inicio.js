@@ -4,7 +4,7 @@ import { SafeAreaProvider, SafeAreaView } from 'react-native-safe-area-context';
 import { Pressable, ScrollView, Text, View, useIdioma } from './Idioma';
 
 import { Icono } from './Navegacion';
-import { BannerAcademy, Briefing, Categorias, Fondo, Herramientas, LoUltimo, Semana, Velo, useRutinaInicio } from './BloquesInicio';
+import { BannerAcademy, Briefing, Categorias, Fondo, Herramientas, LoUltimo, VentanasInicio, Semana, Velo, useRutinaInicio } from './BloquesInicio';
 import CalculadoraCoste from './CalculadoraCoste';
 import RadarOfertas from './RadarOfertas';
 import TarjetaOferta, { estadoOfertaPais } from './TarjetaOferta';
@@ -85,6 +85,7 @@ export default function Inicio({
   guardadas = [], onGuardar, comparadas = [], onComparar,
 }) {
   const idioma = useIdioma();
+  const [mostrarSeleccion, cambiarSeleccion] = useState(false);
   const t = textosInicio(idioma);
   const b = t.bloques;
   const pais = usePais();
@@ -213,19 +214,23 @@ export default function Inicio({
         </Pressable>
       </View>
 
+      {cifras.vigente ? <VentanasInicio ofertas={ofertas} idioma={idioma} onAbrirOferta={onAbrirOferta} /> : null}
       {/* Cuatro ofertas de tu país, primero lo que sí se puede contratar. */}
       {elegidas.length ? (
         <View style={e.bloque} testID="inicio-ofertas">
           <Text style={e.bloqueTit} accessibilityRole="header">
             <Text>{hayDisponibles ? 'Para ti en' : 'Ofertas para residentes en'}</Text> <Text>{pais.nombre}</Text>
           </Text>
-          <Text style={e.bloqueSub}>{hayDisponibles ? 'Lo que sí puedes contratar desde tu país, primero.'
-            : 'Aún no hay ninguna confirmada para tu país: cada tarjeta dice su estado real.'}</Text>
+          {mostrarSeleccion ? <Text style={e.bloqueSub}>{hayDisponibles ? 'Lo que sí puedes contratar desde tu país, primero.'
+            : 'Aún no hay ninguna confirmada para tu país: cada tarjeta dice su estado real.'}</Text> : null}
           <Pressable onPress={() => { tacto.abrir(); onDestino('ofertas'); }} style={({ pressed }) => [e.ver, pressed && pulsado('b3')]} accessibilityRole="button"
             accessibilityLabel="Ver todas las ofertas">
             <Text style={e.verTxt}><Text>Ver todas las ofertas</Text><Text noTraducir>{' →'}</Text></Text>
           </Pressable>
-          {elegidas.map((o) => (
+          <Pressable accessibilityRole="button" accessibilityState={{expanded:mostrarSeleccion}} onPress={() => cambiarSeleccion(v => !v)} style={{minHeight:44,justifyContent:'center'}}>
+            <Text noTraducir style={e.verTxt}>{idioma === 'en' ? (mostrarSeleccion ? 'Hide my selection ↑' : 'View my selection ↓') : (mostrarSeleccion ? 'Ocultar mi selección ↑' : 'Ver mi selección ↓')}</Text>
+          </Pressable>
+          {mostrarSeleccion && elegidas.map((o) => (
             <TarjetaOferta key={o.slug} oferta={o} onAbrir={onAbrirOferta} guardada={guardadas.includes(o.slug)} onGuardar={onGuardar}
               comparada={comparadas.includes(o.slug)} onComparar={onComparar} />
           ))}
@@ -247,7 +252,7 @@ export default function Inicio({
 
       <BannerAcademy onAbrir={() => onDestino('academy')} />
 
-      {/* «Sigue el radar cada día» (23/12/2026): X y LinkedIn, tras las ofertas, como en la web (#iniRedes). */}
+      {/* «Sigue el radar cada día» (23/12/2026): Instagram, X y LinkedIn, tras las ofertas, como en la web (#iniRedes). */}
       <RedesInicio onAbrirEnlace={onAbrirEnlace} />
 
       {/* Calcula tus números: que cada cual ponga sus números. */}
