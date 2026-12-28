@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://rwadar.app/</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
@@ -81,10 +81,13 @@
 <url><loc>https://rwadar.app/ofertas/raiz-milaires-devoto</loc><lastmod>2026-12-24</lastmod></url>
 <url><loc>https://rwadar.app/ofertas/robinhood-classic-stock-tokens</loc><lastmod>2026-12-24</lastmod></url>
 <url><loc>https://rwadar.app/ofertas/schindlersx-silverbits-slvr</loc><lastmod>2026-12-24</lastmod></url>
+<url><loc>https://rwadar.app/ofertas/securitize-stocks-cet</loc><lastmod>2026-12-24</lastmod></url>
 <url><loc>https://rwadar.app/ofertas/securitize-acred</loc><lastmod>2026-12-24</lastmod></url>
+<url><loc>https://rwadar.app/ofertas/securitize-arca-rcoin</loc><lastmod>2026-12-24</lastmod></url>
 <url><loc>https://rwadar.app/ofertas/securitize-buidl</loc><lastmod>2026-12-24</lastmod></url>
 <url><loc>https://rwadar.app/ofertas/securitize-hinc</loc><lastmod>2026-12-24</lastmod></url>
 <url><loc>https://rwadar.app/ofertas/securitize-hlscope</loc><lastmod>2026-12-24</lastmod></url>
+<url><loc>https://rwadar.app/ofertas/securitize-arkvx</loc><lastmod>2026-12-24</lastmod></url>
 <url><loc>https://rwadar.app/ofertas/securitize-stac</loc><lastmod>2026-12-24</lastmod></url>
 <url><loc>https://rwadar.app/ofertas/securitize-vbill</loc><lastmod>2026-12-24</lastmod></url>
 <url><loc>https://rwadar.app/ofertas/spiko-cash-carry-usd</loc><lastmod>2026-12-24</lastmod></url>
@@ -134,6 +137,7 @@
 <url><loc>https://rwadar.app/ofertas/lofty-2208-murray-ave</loc><lastmod>2026-12-24</lastmod></url>
 <url><loc>https://rwadar.app/ofertas/lofty-222-57th-st</loc><lastmod>2026-12-24</lastmod></url>
 <url><loc>https://rwadar.app/ofertas/lofty-6601-e-hearn-rd</loc><lastmod>2026-12-24</lastmod></url>
+<url><loc>https://rwadar.app/ofertas/lofty-88-madison-ave-albany</loc><lastmod>2026-12-24</lastmod></url>
 <url><loc>https://rwadar.app/ofertas/lofty-9-country-club-ln-n</loc><lastmod>2026-12-24</lastmod></url>
 <url><loc>https://rwadar.app/ofertas/lofty-1190-ridgetop-ave</loc><lastmod>2026-12-24</lastmod></url>
 <url><loc>https://rwadar.app/ofertas/lofty-84-madison-ave-albany</loc><lastmod>2026-12-24</lastmod></url>
@@ -143,9 +147,11 @@
 <url><loc>https://rwadar.app/ofertas/lofty-0-e-45th-st</loc><lastmod>2026-12-24</lastmod></url>
 <url><loc>https://rwadar.app/ofertas/lofty-217-w-stone-st</loc><lastmod>2026-12-24</lastmod></url>
 <url><loc>https://rwadar.app/ofertas/lofty-724-3rd-ave-watervliet</loc><lastmod>2026-12-24</lastmod></url>
+<url><loc>https://rwadar.app/ofertas/lofty-110-gardengate-dr-harvest</loc><lastmod>2026-12-24</lastmod></url>
 <url><loc>https://rwadar.app/ofertas/lofty-29172-oakwood-st</loc><lastmod>2026-12-24</lastmod></url>
 <url><loc>https://rwadar.app/ofertas/lofty-323-e-9th-st-davenport</loc><lastmod>2026-12-24</lastmod></url>
 <url><loc>https://rwadar.app/ofertas/lofty-4506-s-fallwood-ct</loc><lastmod>2026-12-24</lastmod></url>
+<url><loc>https://rwadar.app/ofertas/lofty-723-12th-st-moline</loc><lastmod>2026-12-24</lastmod></url>
 <url><loc>https://rwadar.app/ofertas/mtbill</loc><lastmod>2026-12-24</lastmod></url>
 <url><loc>https://rwadar.app/plataformas/1exchange</loc><lastmod>2026-12-24</lastmod></url>
 <url><loc>https://rwadar.app/plataformas/21x</loc><lastmod>2026-12-24</lastmod></url>
@@ -379,6 +385,7 @@
 <url><loc>https://rwadar.app/en/ofertas/local-de-estanco-klagenfurt</loc><lastmod>2026-12-24</lastmod></url>
 <url><loc>https://rwadar.app/en/ofertas/lofty-0-e-45th-st</loc><lastmod>2026-12-24</lastmod></url>
 <url><loc>https://rwadar.app/en/ofertas/lofty-1048-hilton-rd</loc><lastmod>2026-12-24</lastmod></url>
+<url><loc>https://rwadar.app/en/ofertas/lofty-110-gardengate-dr-harvest</loc><lastmod>2026-12-24</lastmod></url>
 <url><loc>https://rwadar.app/en/ofertas/lofty-1190-ridgetop-ave</loc><lastmod>2026-12-24</lastmod></url>
 <url><loc>https://rwadar.app/en/ofertas/lofty-1317-south-solano-dr</loc><lastmod>2026-12-24</lastmod></url>
 <url><loc>https://rwadar.app/en/ofertas/lofty-217-w-stone-st</loc><lastmod>2026-12-24</lastmod></url>
@@ -388,9 +395,11 @@
 <url><loc>https://rwadar.app/en/ofertas/lofty-323-e-9th-st-davenport</loc><lastmod>2026-12-24</lastmod></url>
 <url><loc>https://rwadar.app/en/ofertas/lofty-4506-s-fallwood-ct</loc><lastmod>2026-12-24</lastmod></url>
 <url><loc>https://rwadar.app/en/ofertas/lofty-6601-e-hearn-rd</loc><lastmod>2026-12-24</lastmod></url>
+<url><loc>https://rwadar.app/en/ofertas/lofty-723-12th-st-moline</loc><lastmod>2026-12-24</lastmod></url>
 <url><loc>https://rwadar.app/en/ofertas/lofty-724-3rd-ave-watervliet</loc><lastmod>2026-12-24</lastmod></url>
 <url><loc>https://rwadar.app/en/ofertas/lofty-84-madison-ave-albany</loc><lastmod>2026-12-24</lastmod></url>
 <url><loc>https://rwadar.app/en/ofertas/lofty-86-madison-ave</loc><lastmod>2026-12-24</lastmod></url>
+<url><loc>https://rwadar.app/en/ofertas/lofty-88-madison-ave-albany</loc><lastmod>2026-12-24</lastmod></url>
 <url><loc>https://rwadar.app/en/ofertas/lofty-9-country-club-ln-n</loc><lastmod>2026-12-24</lastmod></url>
 <url><loc>https://rwadar.app/en/ofertas/lofty-tepuy-juan-dolio-102b</loc><lastmod>2026-12-24</lastmod></url>
 <url><loc>https://rwadar.app/en/ofertas/miller-f1-token</loc><lastmod>2026-12-24</lastmod></url>
@@ -407,10 +416,13 @@
 <url><loc>https://rwadar.app/en/ofertas/robinhood-classic-stock-tokens</loc><lastmod>2026-12-24</lastmod></url>
 <url><loc>https://rwadar.app/en/ofertas/schindlersx-silverbits-slvr</loc><lastmod>2026-12-24</lastmod></url>
 <url><loc>https://rwadar.app/en/ofertas/securitize-acred</loc><lastmod>2026-12-24</lastmod></url>
+<url><loc>https://rwadar.app/en/ofertas/securitize-arca-rcoin</loc><lastmod>2026-12-24</lastmod></url>
+<url><loc>https://rwadar.app/en/ofertas/securitize-arkvx</loc><lastmod>2026-12-24</lastmod></url>
 <url><loc>https://rwadar.app/en/ofertas/securitize-buidl</loc><lastmod>2026-12-24</lastmod></url>
 <url><loc>https://rwadar.app/en/ofertas/securitize-hinc</loc><lastmod>2026-12-24</lastmod></url>
 <url><loc>https://rwadar.app/en/ofertas/securitize-hlscope</loc><lastmod>2026-12-24</lastmod></url>
 <url><loc>https://rwadar.app/en/ofertas/securitize-stac</loc><lastmod>2026-12-24</lastmod></url>
+<url><loc>https://rwadar.app/en/ofertas/securitize-stocks-cet</loc><lastmod>2026-12-24</lastmod></url>
 <url><loc>https://rwadar.app/en/ofertas/securitize-vbill</loc><lastmod>2026-12-24</lastmod></url>
 <url><loc>https://rwadar.app/en/ofertas/spiko-cash-carry-eur</loc><lastmod>2026-12-24</lastmod></url>
 <url><loc>https://rwadar.app/en/ofertas/spiko-cash-carry-usd</loc><lastmod>2026-12-24</lastmod></url>

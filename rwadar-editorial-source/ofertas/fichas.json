@@ -1217,7 +1217,7 @@
    "lugar": "Estados Unidos",
    "pasos": [
     "Pagas en USDC a Securitize",
-    "ARK gestiona el fondo",
+    "El fondo lo gestiona ARK",
     "Pides recompra cada trimestre"
    ],
    "concepto": "empresas tecnológicas, representadas por un taller de prototipos"
@@ -1229,7 +1229,7 @@
    "pasos": [
     "Securitize comprueba tu perfil",
     "El fondo compra deuda pública",
-    "Sales con las recompras del fondo"
+    "Sales cuando el fondo recompra"
    ],
    "concepto": "deuda pública de EE. UU., representada por un edificio oficial"
   },
@@ -1240,7 +1240,7 @@
    "pasos": [
     "Pagas en USDC",
     "Securitize guarda la acción",
-    "Vendes el token en horario de bolsa"
+    "Vendes con el mercado abierto"
    ],
    "concepto": "grandes empresas de EE. UU., representadas por torres de oficinas"
   },

@@ -6,6 +6,26 @@ herramienta sabe dónde está todo sin tener que adivinarlo.
 
 ---
 
+## 28 de diciembre de 2026 (145) · Claude · Ciclo del 28/12: 6 ofertas, 12 noticias y lo vencido sin título comercial
+
+- **Catálogo:** entrega `2026-12-28` (revisión `f7a7d802…`, sobre `5fd96d24…`), PR #504. Entran 6 ofertas: ARK Venture (ARKVX), ArCoin y Securitize Stocks,
+  las tres de Securitize, y tres casas de Lofty en reventa (88 Madison, 110 Gardengate, 723 12th St). No sale ninguna; 24 fichas releídas. Quedan 100
+  ofertas (63/32/5) y 188 plataformas.
+- **El radar no cambia:** `zerocap.com` responde 403 y EX.IO corta por región dos fichas; la base exige leer todas las fuentes el mismo día. La nota de Stake
+  sí se corrige, con la **migración 56**. TOHKN no: su web pide un reto anti-bots, así que su texto sigue diciendo que MMLTI1 está abierta. **Pendiente.**
+- **Lo vencido, sin título comercial:** `tituloVigente` y `tituloNeutro` en `ficha-editorial` (app y web, iguales). Liqi, DBS y HashKey JX enseñan un título
+  neutro en H1, `title`, Open Graph, índices, tarjetas, compartir y rótulos, ES/EN. Si otra oferta vence, sale «Plataforma · Categoría» sin tocar nada; la
+  página de la ficha lo hace sola a medianoche. Un título propio se añade en `TITULOS_NEUTROS`, con su inglés en `rwadar-fichas-en.json`.
+- **Foto diaria:** si CoinGecko da una lectura incompleta, se rechaza la foto y la serie se rehace igual; el flujo acaba en rojo. El 28/12 a las 14:47 UTC el
+  crédito privado ya volvía a estar.
+- **`/mercado/`:** RWA.xyz leído hoy, 41.930 millones (y 455.700 «representados», que no se suman).
+- **Mapa del sitio:** `lastmod` solo cambia si cambia lo que se lee en la página.
+- **CI:** ocho partes de batería; con la 56, siete pasaban de 40 s.
+- **Fotos de noticias:** los temas de `fotos.json` tienen que coincidir con **todas** las filas de `GUIA-TITULARES.md` en que aparece la escena.
+- **Fuera:** Reity y STOKR (no consta oferta abierta), las cinco clases de Spiko sin canal, y lo que solo estaba en la SEC (403).
+- **Vencidas sin cifras (su web da 403):** Liqi, mTBILL, DBS y HashKey JX. **Se revisan el 31/12:** EX.IO USTNT, OSL Taikang y Amundi STOXX Europe 600. Es el
+  final de nuestra revisión, no el cierre de la oferta.
+
 ## 27 de diciembre de 2026 (144) · Claude · Ciclo del 27/12: 13 ofertas, 15 noticias y el total del mercado
 
 - **Catálogo:** entrega `2026-12-27` (revisión `5fd96d24…`, sobre `fed7eaee…`), PR #500. Entran 13 ofertas (Stake Healthcare, Spiko Cash & Carry en
