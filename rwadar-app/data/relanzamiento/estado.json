@@ -11,10 +11,10 @@
     "cobros": false
   },
   "comisionVariableSobreInversion": false,
-  "nota": "Ciclo del 28/12/2026: 6 ofertas nuevas (ARKVX, ArCoin, Securitize Stocks y tres casas de Lofty) y 24 releídas; 12 noticias; lo vencido sin título comercial en la web, la app y al compartir; foto y serie del mercado separadas; nota de Stake (migración 56). El radar no cambia. Sin cobros, publicidad ni cambios de cuentas.",
+  "nota": "Tarde del 28/12/2026: dos noticias más (la primera licencia de mercado cripto de Vietnam y el manual de la Hacienda británica sobre fondos en token) y notas del ciclo. Sin cambios en el catálogo ni en la app.",
   "revisionAprobada": {
-    "commit": "4cc3420c24b245bc5c0df0f84329af0abd19c221",
-    "contenidoSha256": "sha256:a39e2c53892aa9818d762cd7e794cb2b156ee39d56c37a1eddbb103e9d1f3a01",
+    "commit": "1e05374cdbee3ef8b13307697aa895a716d417b5",
+    "contenidoSha256": "sha256:8c473c969edb86ce9f2998fad2ab86aeeee7175bf09d8c0f0633b3c8ea2424b3",
     "alcanceSha256": "sha256:3b222495da245ad4c2cb649b79f0a870749fc40382b1035b37aa3a5554bb645b"
   },
   "controles": {
