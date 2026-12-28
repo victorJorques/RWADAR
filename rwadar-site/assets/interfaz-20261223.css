@@ -780,3 +780,26 @@ html.ver-quieto :is(*,*::before,*::after){animation:none!important;transition:no
   .x-cifras b,.x-cifra-mk b{font-size:.75rem}.x-cifra-mk{flex-grow:1}
   .campana:not([hidden])~.cb-pais .cb-pais-btn span{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
 }
+
+/* Inicio · fechas de las ofertas */
+.x-caja.v-inicio{padding:14px 18px 6px}
+.v-opciones{display:flex;gap:4px;padding:4px;background:var(--x-sup2);border-radius:22px;border:1px solid var(--x-linea)}
+.v-opciones button,.v-mas{font:700 .875rem/1.26 var(--x-letra);background:none;color:var(--x-tx2);cursor:pointer;border:0;min-height:44px;border-radius:18px;padding:6px;overflow-wrap:anywhere}
+.v-opciones button{flex:1;min-width:0}
+.v-opciones span{font-size:.8125rem;display:inline-block;background:rgba(127,127,127,.16);border-radius:20px;padding:2px 6px}
+.v-opciones [aria-pressed=true]{color:var(--x-verde);background:rgba(37,227,154,.11)}
+.v-opciones [data-vista="1"][aria-pressed=true]{background:rgba(255,185,69,.12);color:var(--x-ambar)}
+.v-fila{display:grid;grid-template-columns:3.4rem minmax(0,1fr) .65rem;gap:12px;align-items:center;color:var(--x-tx);text-decoration:none;padding:13px 2px}
+.v-fila+.v-fila,.v-mas{border-top:1px solid var(--x-linea)}
+.v-fila img{width:100%;height:auto;aspect-ratio:1;object-fit:cover;border-radius:14px}
+.v-dato{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:2px 8px;font-size:.8125rem;line-height:1.35;color:var(--x-tx2)}
+.v-dato time,.v-mas,.v-fila:hover i{color:var(--x-verde);font-weight:750}
+.v-fin time{color:var(--x-ambar)}
+.v-fila b{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;font:750 1rem/1.28 var(--x-letra);margin:2px 0;overflow-wrap:anywhere}
+.v-fila small,.v-lista p{font-size:.8125rem;line-height:1.4;color:var(--x-tx2)}
+.v-lista p{text-align:center;padding:10px}
+.v-fila i{font:normal 1.5rem/1 var(--x-letra);color:var(--x-tx2)}
+.v-mas{display:block;width:100%;border-radius:0}
+.v-inicio :focus-visible{outline:2px solid var(--x-verde);outline-offset:2px}
+@media(min-width:900px){.v-lista{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 20px}.v-fila+.v-fila{border:0}.v-lista p{grid-column:1/-1}.v-opciones{max-width:480px;margin:auto}}
+@media(max-width:480px){.x-caja.v-inicio{padding:10px 10px 4px}.v-fila{grid-template-columns:44px minmax(0,1fr) 10px;gap:9px}.v-opciones button{font-size:.8125rem}.v-fila b{font-size:.9375rem}}
