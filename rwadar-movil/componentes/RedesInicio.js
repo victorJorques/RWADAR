@@ -46,7 +46,7 @@ export function BotonesRedes({ onAbrirEnlace, estilo, inicio = false }) {
           <Svg width={21} height={21} viewBox="0 0 24 24" accessible={false}><Path d={IG} fill="#fff" /></Svg>
         </Pressable>
         <Pressable testID="redes-reel" accessibilityRole="link" onPress={() => abrir(REDES.reel)} style={[e.red,{width:'auto',paddingHorizontal:12}]}>
-          <Text noTraducir style={{color:C.tx,fontFamily:F.negrita,fontSize:14}}>{idioma==='en'?'▶ Watch Reel':'▶ Ver Reel'}</Text>
+          <Text noTraducir style={{color:C.tx,fontFamily:F.negrita,fontSize:14}}>{idioma==='en'?'▶ Watch new Reel':'▶ Ver Reel nuevo'}</Text>
         </Pressable>
       </> : null}
     </View>
