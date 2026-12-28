@@ -6,6 +6,12 @@ herramienta sabe dónde está todo sin tener que adivinarlo.
 
 ---
 
+## 28 de diciembre de 2026 · Codex · Inicio, Recién llegadas y Nos dejan pronto
+
+- Rama codex/inicio-altas-cierres-20261228. Web b4221dd y c480b16, móvil aad58e7 y 9f2bd44, prueba 0fb46b8.
+- Entre Lo último y Categorías. Tres filas ampliables, acceso del país y enlace a ficha. Altas de 14 días. Cierres expresos en métricas de suscripción desde hoy hasta +14 días, incluidos. Si faltan fechas, se muestra la pestaña con cero.
+- Probado el selector en Node, la paridad web/app, el análisis de JSX y los botones con DOM simulado. Falta npm test y revisión visual móvil y escritorio. Chromium local no arrancó. Sin despliegue, OTA, avisos ni cambios de datos.
+
 ## 27 de diciembre de 2026 (144) · Claude · Ciclo del 27/12: 13 ofertas, 15 noticias y el total del mercado
 
 - **Catálogo:** entrega `2026-12-27` (revisión `5fd96d24…`, sobre `fed7eaee…`), PR #500. Entran 13 ofertas (Stake Healthcare, Spiko Cash & Carry en
