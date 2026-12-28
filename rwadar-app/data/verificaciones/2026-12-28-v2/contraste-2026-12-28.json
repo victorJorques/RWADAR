@@ -1,0 +1,209 @@
+{
+  "tipo": "altas",
+  "fecha": "2026-12-28",
+  "etiqueta": "2026-12-28",
+  "revisionAnterior": "5fd96d24-8a45-99ff-ad2b-74aa328b21c4",
+  "revisionNueva": "f7a7d802-fa5a-1d81-5ab0-363d1211b655",
+  "decision": "Documento maestro del 28/12/2026 de la dirección. Entrega documental: el documento no trae plataformas nuevas y el radar no cambia; sigue el que se comprobó entero el 24/12/2026 (hoy zerocap.com responde 403, EX.IO corta por región dos fichas y tohkn.com pide un reto anti-bots: no se elude). Entran 6 ofertas: el fondo ARK Venture, ArCoin y las acciones de Securitize Stocks, las tres de Securitize, y tres casas de Lofty en reventa (88 Madison, 110 Gardengate y 723 12th St). No sale ninguna. Se releen 24 fichas: las 16 de Lofty, 6 de Securitize con su dirección nueva, DAKS de Aktionariat y el fondo de centros sanitarios de Stake. DBS, HashKey JX, Liqi y mTBILL siguen sin poder leerse: sus fichas se enseñan sin cifras y con un título neutro. Lo que las fuentes no dicen se publica como «sin confirmar».",
+  "archivos": {
+    "altas.json": "6e1a6dd14a9eb3a6de21624f37a4a6254a95abf4e6f345323c902eb33e7cb369",
+    "cambios-radar.json": "cf4c0035a2225a1d69c3dced6d60b1e0ce72ea408c8145b0d88ce37e4093e098",
+    "fuentes/lecturas-akt2.json": "c0254f6ed7cd5f76fc5d259d3929f3b86d6261f6f8263e54f1e2b990f82fedc5",
+    "fuentes/lecturas-akt3.json": "3349fe6a1cc9bb86dbd7b254c14c909d0ad06727a9d4eddd318a335849884ccd",
+    "fuentes/lecturas-ark-arca.json": "edc4d614e2860f3da9ca977d7edaa903ccee1ba11241c9bc382cf2d556a75067",
+    "fuentes/lecturas-g0.json": "98a5bc142d9361de494869359c6832170a7762bb3845a4ed479b5fc09d818f8b",
+    "fuentes/lecturas-g1.json": "8f5a13de8ee14dec484c66c6ead8eca64e57eed637268b42dffb728b33e6f915",
+    "fuentes/lecturas-g2.json": "88abf0087a1b8f57786d7d8751972fb8d2d5fa431c61f205f08030190f6e1f0a",
+    "fuentes/lecturas-g3.json": "99f49f2329aebd183cdece73c6bdfafbd6b7cf55ddeb5144234e0300d7457615",
+    "fuentes/lecturas-html.json": "12c7cbe555c81497b1db3a222cdfacc579f18dc7dade8e0903cdcc9dedaea567",
+    "fuentes/lecturas-noticias-2.json": "0e94b7d297ac59fc87a9faf00bfe4b3e70aed49e620f43c5ab570dcbc9c9d9bb",
+    "fuentes/lecturas-noticias.json": "120b288c06c4dadf214cfab19d853c1acc13d0325c80448013f3ef8bbcc1d955",
+    "fuentes/lecturas-plataformas.json": "ce8466297a0b6e31fd9c98450e277dfa368da750e535db22113bbbed2561a41d",
+    "fuentes/lecturas-radar-curl.json": "13e07cb42a3ebf761a742e44f99f21cd99ddb7061470d612885d44fe26484c2d",
+    "fuentes/lecturas-radar-m1.json": "08a70f35d7265ae8f76827bd31c826fb9a87f9a443eb91a2e68b389c6d7d044d",
+    "fuentes/lecturas-securitize-faq.json": "de02189c652193a256ab0e33c070ba5ff077fa9de82c8cd4142a428d43ab06e0",
+    "fuentes/lecturas-securitize.json": "aec4b19b7ed9bde62eb2be7c14611b05b383bcb92f24e421202f22317b2041c5"
+  },
+  "altas": {
+    "regiones": [],
+    "plataformas": [],
+    "ofertas": [
+      "securitize-arkvx",
+      "securitize-arca-rcoin",
+      "securitize-stocks-cet",
+      "lofty-88-madison-ave-albany",
+      "lofty-110-gardengate-dr-harvest",
+      "lofty-723-12th-st-moline"
+    ]
+  },
+  "actualizaciones": [
+    "aktionariat",
+    "stake-us-healthcare-assets-stk-gfh-hcf5",
+    "lofty-0-e-45th-st",
+    "lofty-217-w-stone-st",
+    "lofty-4506-s-fallwood-ct",
+    "lofty-1190-ridgetop-ave",
+    "lofty-2208-murray-ave",
+    "lofty-86-madison-ave",
+    "lofty-1048-hilton-rd",
+    "lofty-6601-e-hearn-rd",
+    "lofty-1317-south-solano-dr",
+    "lofty-29172-oakwood-st",
+    "lofty-9-country-club-ln-n",
+    "lofty-222-57th-st",
+    "lofty-tepuy-juan-dolio-102b",
+    "lofty-84-madison-ave-albany",
+    "lofty-724-3rd-ave-watervliet",
+    "lofty-323-e-9th-st-davenport",
+    "securitize-acred",
+    "securitize-buidl",
+    "securitize-hinc",
+    "securitize-hlscope",
+    "securitize-stac",
+    "securitize-vbill"
+  ],
+  "notas": {
+    "aktionariat": "La compra directa al emisor dice hoy que no le quedan acciones; en el libro no hay compradores y la venta más barata está a 6,20 ZCHF; comisión de venta del 1,9 % confirmada.",
+    "stake-us-healthcare-assets-stk-gfh-hcf5": "Sigue abierta. Se añade que los tokens se crean tras el cierre (marzo de 2027, según el folleto) y que VARA amplió su licencia el 22/12/2026.",
+    "lofty-0-e-45th-st": "Releída hoy; cambia: inv 38 → 41.",
+    "lofty-217-w-stone-st": "Releída hoy; cambia: precio 61.50 → 57.95; inv 50 → 51; avg 1.61% → 1.56%; cur 1.61% → 1.56%.",
+    "lofty-4506-s-fallwood-ct": "Releída hoy; cambia: precio 44.90 → 45.16; inv 229 → 238; avg 14.27% → 14.19%; cur 14.27% → 14.19%.",
+    "lofty-1190-ridgetop-ave": "Releída hoy; cambia: precio 41.97 → 40.49; inv 199 → 205; avg 1.38% → 12.39%; cur 1.38% → 12.39%.",
+    "lofty-2208-murray-ave": "Releída hoy; cambia: precio 17.83 → 13.75; inv 220 → 216.",
+    "lofty-86-madison-ave": "Releída hoy; cambia: precio 13.83 → 14.69; inv 77 → 79.",
+    "lofty-1048-hilton-rd": "Releída hoy; cambia: inv 86 → 89.",
+    "lofty-6601-e-hearn-rd": "Releída hoy; cambia: precio 39.51 → 38.30; inv 429 → 433; avg 8.84% → 0.92%; cur 8.84% → 0.92%.",
+    "lofty-1317-south-solano-dr": "Releída hoy; cambia: precio 20.80 → 16.40; inv 294 → 291.",
+    "lofty-29172-oakwood-st": "Releída hoy; cambia: precio 27.39 → 26.94; inv 181 → 180.",
+    "lofty-9-country-club-ln-n": "Releída hoy; cambia: precio 16.40 → 14.38; inv 290 → 295.",
+    "lofty-222-57th-st": "Releída hoy; cambia: precio 49.61 → 47.25; inv 141 → 142; deuda '$269,950' → '$268,600'; avg 9.43% → 10.15%; cur 9.43% → 10.15%.",
+    "lofty-tepuy-juan-dolio-102b": "Releída hoy; cambia: precio 45.10 → 32.80.",
+    "lofty-84-madison-ave-albany": "Releída hoy; cambia: precio 36.55 → 34.77.",
+    "lofty-724-3rd-ave-watervliet": "Releída hoy; mismas cifras.",
+    "lofty-323-e-9th-st-davenport": "Releída hoy; mismas cifras.",
+    "securitize-acred": "Enlace directo nuevo de Securitize; mínimo, gastos y recompra trimestral, iguales.",
+    "securitize-buidl": "Enlace directo nuevo de Securitize; sigue enseñando los detalles solo a inversores admitidos; lo leído el 16/12/2026 conserva esa fecha.",
+    "securitize-hinc": "Enlace directo nuevo de Securitize; mínimo, comisiones y público, iguales.",
+    "securitize-hlscope": "Enlace directo nuevo de Securitize; el reembolso inmediato lo puede cerrar el gestor cuando quiera; lo demás, igual.",
+    "securitize-stac": "Enlace directo nuevo de Securitize; vender los CLO suele tardar dos o tres días y no está asegurado; lo demás, igual.",
+    "securitize-vbill": "Enlace directo nuevo de Securitize; mínimos por red y gasto, iguales; el reembolso con el fondo es diario y el inmediato pasa por terceros."
+  },
+  "descartes": {
+    "reity-chile": "Reity (Chile): inscripción en la CMF en trámite, sin titularidad tokenizada probada ni países admitidos. Queda en seguimiento interno, como pide el documento.",
+    "stokr-nueve-emisiones": "STOKR marca nueve emisiones como activas, pero no dice que se puedan suscribir hoy ni que se admita a residentes en España.",
+    "spiko-cinco-clases": "Las cinco clases más de Spiko de su API y de la AMF no tienen canal comercial abierto comprobado.",
+    "el-salvador-pmp-aldt-ebonvd": "PMP, ALDT002 y EBONVD 14/15 (El Salvador): sin cupo ni mínimo de hoy comprobados.",
+    "lofty-dallas-huntington-peoria": "Tres inmuebles más de Lofty: votos de recompra o de venta y un contrato vencido, sin condiciones vigentes comprobadas.",
+    "iquo-fwin-trade-xyz": "IQUO no acredita tokenización; el plazo de FWIN acabó hoy; Trade.xyz son derivados, no activos respaldados.",
+    "liqi-mtbill-dbs-hashkey-jx": "Sus webs responden 403 y no se elude: siguen vencidas y sin cifras."
+  },
+  "retiradas": [],
+  "cierres": {},
+  "cambiosRadar": [],
+  "fuentesRetiradas": [],
+  "radarComprobadoEntero": false,
+  "lecturasNoValidas": [
+    {
+      "id": "arca-web",
+      "url": "https://www.ar.ca/funds/us-treasury-fund",
+      "http": 404,
+      "nota": "texto visible con Chromium, sin sesión"
+    },
+    {
+      "id": "arca-web2",
+      "url": "https://arcaustreasuryfund.com/",
+      "http": 0,
+      "nota": "error: page.goto: net::ERR_TUNNEL_CONNECTION_FAILED at https://arcaustreasuryfund.com/"
+    },
+    {
+      "id": "ark-venture",
+      "url": "https://www.ark-funds.com/ark-venture-fund",
+      "http": 403,
+      "nota": "texto visible con Chromium, sin sesión"
+    },
+    {
+      "id": "ark-web",
+      "url": "https://www.ark-funds.com/funds/arkvx",
+      "http": 403,
+      "nota": "texto visible con Chromium, sin sesión"
+    },
+    {
+      "id": "n04-kantei",
+      "url": "https://www.kantei.go.jp/jp/kakugi/2026/kakugi-2026122501.html",
+      "http": 404,
+      "nota": "texto visible con Chromium, sin sesión"
+    },
+    {
+      "id": "n12-streetinsider",
+      "url": "https://www.streetinsider.com/Globe%2BNewswire/Marex%2Bagrees%2Bto%2Bacquire%2Binstitutional%2Bdigital%2Basset%2Bplatform%2BLaser%2BDigital%2Bto%2Bexpand%2Bits%2Bprime%2Bservices%2Boffering/27515024.html",
+      "http": 403,
+      "nota": "texto visible con Chromium, sin sesión"
+    },
+    {
+      "id": "tohkn-condiciones-hoy",
+      "url": "https://www.tohkn.com/en/legal/terms-and-conditions",
+      "http": 403,
+      "nota": "texto visible con Chromium, sin sesión"
+    },
+    {
+      "id": "tohkn-lista",
+      "url": "https://www.tohkn.com/en/issuances",
+      "http": 403,
+      "nota": "texto visible con Chromium, sin sesión"
+    },
+    {
+      "id": "tohkn-mmlti1",
+      "url": "https://www.tohkn.com/en/issuances/mmlti1",
+      "http": 403,
+      "nota": "texto visible con Chromium, sin sesión"
+    },
+    {
+      "id": "radar-zerocap-web-curl",
+      "url": "https://zerocap.com/",
+      "http": 403,
+      "nota": "texto visible del HTML con curl (agente por defecto), sin sesión"
+    },
+    {
+      "id": "radar-zerocap-web",
+      "url": "https://zerocap.com/",
+      "http": 403,
+      "nota": "texto visible con Chromium, sin sesión"
+    },
+    {
+      "id": "arca-folleto",
+      "url": "https://www.sec.gov/Archives/edgar/data/1758583/000158064226002799/arca-ust_486b.htm",
+      "http": 403,
+      "nota": "texto visible con Chromium, sin sesión"
+    },
+    {
+      "id": "arca-recompra",
+      "url": "https://www.sec.gov/Archives/edgar/data/1758583/000158064226006642/arcaustfund_n23c3a.htm",
+      "http": 403,
+      "nota": "texto visible con Chromium, sin sesión"
+    },
+    {
+      "id": "arkvx-folleto",
+      "url": "https://www.sec.gov/Archives/edgar/data/1905088/000121390026123599/ea0312519-01_486bpos.htm",
+      "http": 403,
+      "nota": "texto visible con Chromium, sin sesión"
+    },
+    {
+      "id": "arkvx-recompra",
+      "url": "https://www.sec.gov/Archives/edgar/data/1905088/000121390026125717/ea0314089-01_n23c3a.htm",
+      "http": 403,
+      "nota": "texto visible con Chromium, sin sesión"
+    },
+    {
+      "id": "stocks-sec",
+      "url": "https://www.sec.gov/Archives/edgar/data/2094496/000162828026072194/exhibit991-secz3q26earning.htm",
+      "http": 403,
+      "nota": "texto visible con Chromium, sin sesión"
+    }
+  ],
+  "colecciones": {
+    "principales": 63,
+    "secundario": 32,
+    "en_camino": 5
+  },
+  "lecturaPublica": "Lectura como visitante (clave publicable, REST de Supabase, solo GET): 2026-12-28T14:30:27Z – 2026-12-28T14:30:30Z"
+}

@@ -430,6 +430,21 @@
   },
   "hanoi-avenida-arboles-dia": {
    "origen": "ia"
+  },
+  "accra-oficinas-dia": {
+   "origen": "ia"
+  },
+  "ciudad-mexico-avenida-dia": {
+   "origen": "ia"
+  },
+  "japon-puerto-logistica-dia": {
+   "origen": "ia"
+  },
+  "seul-edificio-oficial-dia": {
+   "origen": "ia"
+  },
+  "seul-banco-central-dia": {
+   "origen": "ia"
   }
  }
 }

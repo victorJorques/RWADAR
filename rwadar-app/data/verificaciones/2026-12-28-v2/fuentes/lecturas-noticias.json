@@ -1,0 +1,90 @@
+{
+ "n01-fsc": {
+  "url": "https://www.fsc.go.kr/no010101/88474",
+  "horaUtc": "2026-12-28T14:31:57Z",
+  "http": 200,
+  "archivo": "fuentes/n01-fsc.txt",
+  "sha256": "d265ec8d4012b18275a6ecb6713c4ad985ddb3f0ccda44d89c5c97a6c4675ffd",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "n01-herald": {
+  "url": "https://www.koreaherald.com/article/10981826",
+  "horaUtc": "2026-12-28T14:32:10Z",
+  "http": 200,
+  "archivo": "fuentes/n01-herald.txt",
+  "sha256": "146a5f644dec5787bdb4458a029eebdd087a840e1b4e25307e74623bc9da38b8",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "n02-delving": {
+  "url": "https://delvingbitcoin.org/t/regscript-a-formally-verified-register-based-bitcoin-script-upgrade-for-post-quantum-signatures/4052",
+  "horaUtc": "2026-12-28T14:32:17Z",
+  "http": 200,
+  "archivo": "fuentes/n02-delving.txt",
+  "sha256": "11df31e0bc4e606e6f5367ea97fcb038569a8da2212b8fd59456d4c908420252",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "n02-regscript": {
+  "url": "https://jeremyrubin.github.io/regscript/",
+  "horaUtc": "2026-12-28T14:32:21Z",
+  "http": 200,
+  "archivo": "fuentes/n02-regscript.txt",
+  "sha256": "a440a045927d1055d95ff6e1d58850f51e2e0a0d3bcb55b85caf44bfc9f58692",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "n03-elmundo": {
+  "url": "https://www.elmundo.es/economia/dinero-inversion/2026/12/28/6b293029e9cf4a586a8b458f.html",
+  "horaUtc": "2026-12-28T14:32:27Z",
+  "http": 200,
+  "archivo": "fuentes/n03-elmundo.txt",
+  "sha256": "083fb6ed7b4bb7d9f629724d31b24f69ed5e4896a4130a334e6e73e3206ddc4d",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "n03-esma-dic": {
+  "url": "https://www.esma.europa.eu/press-news/esma-news/esma-calls-investors-check-status-their-crypto-providers",
+  "horaUtc": "2026-12-28T14:32:32Z",
+  "http": 200,
+  "archivo": "fuentes/n03-esma-dic.txt",
+  "sha256": "db4ccf32b397c7b4914631d0cb87984f38768cc7ea9ab7222a9480d2eeeeb905",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "n03-esma-sep": {
+  "url": "https://www.esma.europa.eu/press-news/esma-news/esma-calls-changes-make-mica-clearer-safer-and-ready-emerging-services",
+  "horaUtc": "2026-12-28T14:32:36Z",
+  "http": 200,
+  "archivo": "fuentes/n03-esma-sep.txt",
+  "sha256": "301b7db9b443566b67698956ef4390c90ab7a99dfde71fcf7911cb96cbef16ae",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "n12-marex": {
+  "url": "https://www.marex.com/",
+  "horaUtc": "2026-12-28T14:31:17Z",
+  "http": 200,
+  "archivo": "fuentes/n12-marex.txt",
+  "sha256": "89cbcfc1a1f16e4294c89b9154cbb01e0453d8951292540f8e4ae52714f2aa99",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "n12-marex-nota": {
+  "url": "https://www.marex.com/news/2026/12/marex-agrees-to-acquire-institutional-digital-asset-platform-laser-digital-to-expand-its-prime-services-offering",
+  "horaUtc": "2026-12-28T14:31:22Z",
+  "http": 200,
+  "archivo": "fuentes/n12-marex-nota.txt",
+  "sha256": "5ae1e99bc1eb7056e41271e6b761bb86147ce6fb65c5283b0af716690034ffd9",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "n12-streetinsider": {
+  "url": "https://www.streetinsider.com/Globe%2BNewswire/Marex%2Bagrees%2Bto%2Bacquire%2Binstitutional%2Bdigital%2Basset%2Bplatform%2BLaser%2BDigital%2Bto%2Bexpand%2Bits%2Bprime%2Bservices%2Boffering/27515024.html",
+  "horaUtc": "2026-12-28T14:31:26Z",
+  "http": 403,
+  "archivo": "fuentes/n12-streetinsider.txt",
+  "sha256": "f5d00d41e93ddb0d1253e8eae5e23e08b80dac54fdb15de5a17dd39b522d216a",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "n12-theblock": {
+  "url": "https://www.theblock.co/news/business/2026-12-28-nomura-to-sell-crypto-subsidiary-laser-digital-457905",
+  "horaUtc": "2026-12-28T14:31:33Z",
+  "http": 200,
+  "archivo": "fuentes/n12-theblock.txt",
+  "sha256": "2e60b179fad338fa54cecf5e25a42aa84634ee2bb4776b6aa1a1dfcca07e0d01",
+  "nota": "texto visible con Chromium, sin sesión"
+ }
+}

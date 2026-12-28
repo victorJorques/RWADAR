@@ -1,0 +1,34 @@
+{
+ "stake-tokenized-hoy": {
+  "url": "https://getstake.com/tokenized",
+  "horaUtc": "2026-12-28T14:43:31Z",
+  "http": 200,
+  "archivo": "fuentes/stake-tokenized-hoy.txt",
+  "sha256": "9bac98d751208d6693eb91cfab5a3dfb1bba4263075f9adb2657a88dc9638e72",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "tohkn-condiciones-hoy": {
+  "url": "https://www.tohkn.com/en/legal/terms-and-conditions",
+  "horaUtc": "2026-12-28T14:43:43Z",
+  "http": 403,
+  "archivo": "fuentes/tohkn-condiciones-hoy.txt",
+  "sha256": "e3ca5295f069c5636c35002be9b0a44cd3ec32841b262cd01a96c6d85fa16859",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "tohkn-lista": {
+  "url": "https://www.tohkn.com/en/issuances",
+  "horaUtc": "2026-12-28T14:43:35Z",
+  "http": 403,
+  "archivo": "fuentes/tohkn-lista.txt",
+  "sha256": "5c3a6147b42b2d8b3525c9913773cdf953dcceef8052ecd43e9776de22449017",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "tohkn-mmlti1": {
+  "url": "https://www.tohkn.com/en/issuances/mmlti1",
+  "horaUtc": "2026-12-28T14:43:39Z",
+  "http": 403,
+  "archivo": "fuentes/tohkn-mmlti1.txt",
+  "sha256": "6139d902d94c55e44887496e1b88e9915a4ecb104878a5eb2f578af941386a72",
+  "nota": "texto visible con Chromium, sin sesión"
+ }
+}

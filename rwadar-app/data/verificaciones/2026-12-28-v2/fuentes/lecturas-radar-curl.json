@@ -1,0 +1,10 @@
+{
+ "radar-zerocap-web-curl": {
+  "url": "https://zerocap.com/",
+  "horaUtc": "2026-12-28T14:42:24Z",
+  "http": 403,
+  "archivo": "fuentes/radar-zerocap-web-curl.txt",
+  "sha256": "b29c30603eb18e8a14fd329682b45c25690efdbd28e1a135f83c748afa18e6d2",
+  "nota": "texto visible del HTML con curl (agente por defecto), sin sesión"
+ }
+}

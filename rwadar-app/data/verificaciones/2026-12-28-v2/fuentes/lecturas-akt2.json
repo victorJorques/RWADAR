@@ -1,0 +1,10 @@
+{
+ "akt-invest2": {
+  "url": "https://shares.aktionariat.com/invest",
+  "horaUtc": "2026-12-28T14:37:15Z",
+  "http": 200,
+  "archivo": "fuentes/akt-invest2.txt",
+  "sha256": "af926820034b050d82cfe9a1b32ebeb6dca01831a4c40dcecfc9e93382df8d3a",
+  "nota": "texto visible con Chromium, sin sesión"
+ }
+}

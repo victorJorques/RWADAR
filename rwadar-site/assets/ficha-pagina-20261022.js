@@ -56,10 +56,19 @@
     pintarGuardar();
   });
   pintarGuardar();
+  /* Si la revisión vence con la página ya publicada, el título comercial se cambia por el neutro (28/12/2026). */
+  function pintarTitulo() {
+    const f=globalThis.RWAdarFichaEditorial, h1=pagina.querySelector('h1');
+    if (!h1 || !f.tituloNeutro || f.tituloVigente(oferta,true)===oferta.titulo) return;
+    const neutro=f.tituloNeutro(oferta), categoria=String(oferta.categoria || '');
+    h1.textContent=T(neutro)!==neutro || !neutro.endsWith(' · '+categoria) ? T(neutro) : neutro.slice(0,-categoria.length)+T(categoria);
+    document.title=h1.textContent+' · RWAdar';
+  }
   document.addEventListener('rwadar:pais',()=>pintar());
   function pintar() {
     const resumen=globalThis.RWAdarFichaEditorial.resumenOferta(oferta);
     pintarEstado(resumen.vencida===true);
+    if (resumen.vencida===true) pintarTitulo();
     for (const nombre of ['minimo','accesoEspana','salida','costes','estado']) {
       const nodo=pagina.querySelector('[data-campo="'+nombre+'"]');
       const campo=resumen[nombre];

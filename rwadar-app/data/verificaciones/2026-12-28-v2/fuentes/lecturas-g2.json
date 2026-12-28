@@ -1,0 +1,82 @@
+{
+ "akt-home": {
+  "url": "https://shares.aktionariat.com/",
+  "horaUtc": "2026-12-28T14:34:43Z",
+  "http": 200,
+  "archivo": "fuentes/akt-home.txt",
+  "sha256": "ec24fc12831df0912bfaa57a530e1c8dfe5f7c46913d49a3ed4918e09599ac8a",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "akt-trade": {
+  "url": "https://shares.aktionariat.com/trade",
+  "horaUtc": "2026-12-28T14:34:37Z",
+  "http": 200,
+  "archivo": "fuentes/akt-trade.txt",
+  "sha256": "060443cc18c61bc411afe627260dbfef72a5cbbb7e0a5c523e5bab9f4e3bef84",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "finma-control": {
+  "url": "https://www.finma.ch/en/finma-public/authorised-institutions-individuals-and-products/",
+  "horaUtc": "2026-12-28T14:34:50Z",
+  "http": 200,
+  "archivo": "fuentes/finma-control.txt",
+  "sha256": "5923e8d826a83479d65bad845747dec25deee622d0b1110f45b46d0b340b1acb",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "lofty-1048-hilton-rd": {
+  "url": "https://www.lofty.ai/property_deal/1048-Hilton-Rd_Cinnaminson-NJ-08077",
+  "horaUtc": "2026-12-28T14:34:27Z",
+  "http": 200,
+  "archivo": "fuentes/lofty-1048-hilton-rd.txt",
+  "sha256": "6eb327738b304f7b71bf30a1a1d878808cca78b7c986cf7a36d10d019d6da079",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "lofty-323-e-9th-st-davenport": {
+  "url": "https://www.lofty.ai/property_deal/323-E-9th-St_Davenport-IA-52803",
+  "horaUtc": "2026-12-28T14:34:15Z",
+  "http": 200,
+  "archivo": "fuentes/lofty-323-e-9th-st-davenport.txt",
+  "sha256": "648e69704f05fb6a7caf7560e87cddb7bd4e82c0208953027386158a2f86b0fb",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "lofty-4506-s-fallwood-ct": {
+  "url": "https://www.lofty.ai/property_deal/4506-S-Fallwood-Ct_Columbia-MO-65203",
+  "horaUtc": "2026-12-28T14:34:21Z",
+  "http": 200,
+  "archivo": "fuentes/lofty-4506-s-fallwood-ct.txt",
+  "sha256": "1ec1d6f4b6ea83246167076b44763bc5a7a525c92b38366e1558aeaa783e98d5",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "lofty-9-country-club-ln-n": {
+  "url": "https://www.lofty.ai/property_deal/9-Country-Club-Ln-N_Briarcliff-Manor-NY-10510",
+  "horaUtc": "2026-12-28T14:34:32Z",
+  "http": 200,
+  "archivo": "fuentes/lofty-9-country-club-ln-n.txt",
+  "sha256": "623cae6c090c3a78a6d38b2639a13d21b720d760fcb3385ba7b714af0d2baa5e",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "lofty-terms": {
+  "url": "https://www.lofty.ai/terms",
+  "horaUtc": "2026-12-28T14:34:10Z",
+  "http": 200,
+  "archivo": "fuentes/lofty-terms.txt",
+  "sha256": "25db5501e05116e7fbcf20758e882a0fe516232b9a7042cb6ff599fa834be6c1",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "stake-costes": {
+  "url": "https://help.getstake.com/en/articles/19206153-what-fees-apply-to-tokenized-investments",
+  "horaUtc": "2026-12-28T14:34:05Z",
+  "http": 200,
+  "archivo": "fuentes/stake-costes.txt",
+  "sha256": "25586c17258fa4e5060e7117c25ec1fe1c95a123393c23be39b25f57de339ce7",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "stake-vara": {
+  "url": "https://www.vara.ae/en/licenses-and-register/public-register/stake-rwa-fze/",
+  "horaUtc": "2026-12-28T14:34:00Z",
+  "http": 200,
+  "archivo": "fuentes/stake-vara.txt",
+  "sha256": "2c108a4e5dc95d6d03b8aa06679bfec3d78dd911ed6851b8fe149e8c5b983db2",
+  "nota": "texto visible con Chromium, sin sesión"
+ }
+}

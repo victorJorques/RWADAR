@@ -1,0 +1,82 @@
+{
+ "akt-api": {
+  "url": "https://shares.aktionariat.com/api/brokerbotsettings?ticker=DAKS",
+  "horaUtc": "2026-12-28T14:34:37Z",
+  "http": 200,
+  "archivo": "fuentes/akt-api.txt",
+  "sha256": "6052dce60df129990cc3f43709f9c9192129e52788129e1006f675f3dc1a388c",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "akt-disclaimer": {
+  "url": "https://www.aktionariat.com/disclaimer",
+  "horaUtc": "2026-12-28T14:34:32Z",
+  "http": 200,
+  "archivo": "fuentes/akt-disclaimer.txt",
+  "sha256": "8e556d74c5c9d5a52d742f42c9864c817295576399d509e107fe1c202ce05777",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "injective-3fondos": {
+  "url": "https://injective.com/blog/securitize-tokenizes-three-funds-on-injective",
+  "horaUtc": "2026-12-28T14:34:11Z",
+  "http": 200,
+  "archivo": "fuentes/injective-3fondos.txt",
+  "sha256": "ed26be88e07516785d9991397c91f3e92fc94ee9ba84ca4e7671b8f696784437",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "lofty-1190-ridgetop-ave": {
+  "url": "https://www.lofty.ai/property_deal/1190-Ridgetop-Ave_Las-Cruces-NM-88001",
+  "horaUtc": "2026-12-28T14:34:17Z",
+  "http": 200,
+  "archivo": "fuentes/lofty-1190-ridgetop-ave.txt",
+  "sha256": "9c3c7b21ae554e997fe5ca30527b34e8d88a9e2d3d627a09df9046e98860ca0f",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "lofty-222-57th-st": {
+  "url": "https://www.lofty.ai/property_deal/222-57th-St_Pittsburgh-PA-15201",
+  "horaUtc": "2026-12-28T14:34:27Z",
+  "http": 200,
+  "archivo": "fuentes/lofty-222-57th-st.txt",
+  "sha256": "1c267b6c263ab485753241e9966c10797ece8df9285d4ce75658e5ef42a002d2",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "lofty-6601-e-hearn-rd": {
+  "url": "https://www.lofty.ai/property_deal/6601-E-Hearn-Rd_Scottsdale-AZ-85254",
+  "horaUtc": "2026-12-28T14:34:22Z",
+  "http": 200,
+  "archivo": "fuentes/lofty-6601-e-hearn-rd.txt",
+  "sha256": "f775cee7e99f89ac026d9018ecabeeab743918827ae8ad0546116fd3a42cb006",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "lofty-88-madison-ave-albany": {
+  "url": "https://www.lofty.ai/property_deal/88-Madison-Ave_Albany-NY-12202",
+  "horaUtc": "2026-12-28T14:34:42Z",
+  "http": 200,
+  "archivo": "fuentes/lofty-88-madison-ave-albany.txt",
+  "sha256": "da4c897ec1c8326cf0c2a9150be48f40f965d4afe95292d660d52ed8b9acfddf",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "lofty-dfi": {
+  "url": "https://dfi.wa.gov/securities-enforcement-actions/lofty-ai-inc",
+  "horaUtc": "2026-12-28T14:34:06Z",
+  "http": 200,
+  "archivo": "fuentes/lofty-dfi.txt",
+  "sha256": "03fa3e092eb56cdd793b005c741164e701c6afc802b9363b5196517e718d49b1",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "stake-quien": {
+  "url": "https://help.getstake.com/en/articles/19255065-who-can-invest-in-tokenized-investments",
+  "horaUtc": "2026-12-28T14:34:00Z",
+  "http": 200,
+  "archivo": "fuentes/stake-quien.txt",
+  "sha256": "8099f6d6400ba0fdc20d67380a7f911ac9bac5e34172c30258b40b0c85c2b863",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "stake-terminos": {
+  "url": "https://cdn.getstake.com/legal/rwa/Terms%20and%20Conditions.pdf",
+  "horaUtc": "2026-12-28T14:34:01Z",
+  "http": 200,
+  "archivo": "fuentes/stake-terminos.txt",
+  "sha256": "36cff94e0c38aec1c6cd1931bdb19a2d7eec57e17e590d8934552e6acb415fdc",
+  "nota": "PDF público, texto con pdftotext"
+ }
+}

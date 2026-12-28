@@ -278,7 +278,8 @@ const FOTOS_IA = Object.freeze(['alerta-fraude', 'acciones-eeuu', 'red-europea',
   'paris-barrio-negocios-dia', 'medellin-calle-arboles', 'francia-calle-casas', 'hong-kong-oficinas-atardecer', 'oficina-financiera-dia', 'hong-kong-centro-financiero-manana',
   'dubai-oficinas-dia', 'sala-mercados-dia', 'seul-oficinas-dia', 'tokio-banco-central-piedra',
   'mesa-analisis-carpetas-dia', 'japon-pyme-bono-tokenizado', 'credito-maritimo-puerto-indonesia', 'viena-licencia-casp',
-  'hanoi-avenida-arboles-dia', 'osaka-rio-edificios-dia', 'patio-maquinaria-excavadoras', 'seul-distrito-financiero-tarde', 'seul-edificio-bancario-piedra', 'singapur-bahia-oficinas-dia', 'tokio-calle-oficinas-manana']);
+  'hanoi-avenida-arboles-dia', 'osaka-rio-edificios-dia', 'patio-maquinaria-excavadoras', 'seul-distrito-financiero-tarde', 'seul-edificio-bancario-piedra', 'singapur-bahia-oficinas-dia', 'tokio-calle-oficinas-manana',
+  'accra-oficinas-dia', 'ciudad-mexico-avenida-dia', 'japon-puerto-logistica-dia', 'seul-banco-central-dia', 'seul-edificio-oficial-dia']);
 /* Las licencias que se aceptan (la misma lista que importar-foto.py: una
    prueba las compara). «atribucion»: si la licencia obliga a nombrar al autor. */
 const LICENCIAS_FOTO = Object.freeze({
@@ -528,6 +529,8 @@ const FUENTES_EN = Object.freeze({
   'Banco de Pagos Internacionales': 'Bank for International Settlements', 'Fondo Monetario Internacional': 'International Monetary Fund',
   'Junta de Estabilidad Financiera': 'Financial Stability Board', 'Organización Internacional de Comisiones de Valores': 'International Organization of Securities Commissions',
   'Banco Mundial': 'World Bank', 'Foro Económico Mundial': 'World Economic Forum',
+  // 28/12/2026: la unidad antiblanqueo coreana.
+  'FIU de Corea del Sur': 'South Korea FIU',
   // 15/12/2026: las fuentes nuevas de la edición de ese día.
   'Comité del Tesoro de la Cámara de los Comunes': 'House of Commons Treasury Committee',
   'Asamblea Nacional de Francia': 'French National Assembly', 'Partido Liberal Democrático de Japón': 'Liberal Democratic Party of Japan',

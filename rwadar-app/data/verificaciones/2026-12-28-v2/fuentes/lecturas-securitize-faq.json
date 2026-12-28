@@ -1,0 +1,18 @@
+{
+ "arkvx-faq": {
+  "url": "https://securitize.io/funds/arkvx",
+  "horaUtc": "2026-12-28T14:33:15Z",
+  "http": 200,
+  "archivo": "fuentes/arkvx-faq.txt",
+  "sha256": "09442dd4e4ca3560edb3d54611ca1db07fd269636885d038bc5add9608f64a1f",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "stocks-faq": {
+  "url": "https://securitize.io/stocks",
+  "horaUtc": "2026-12-28T14:33:20Z",
+  "http": 200,
+  "archivo": "fuentes/stocks-faq.txt",
+  "sha256": "4a4baefd86f66a6a6e6ee88b0b33bfbf9071aaf5ddcfec6d3feb65b91bc5f393",
+  "nota": "texto visible con Chromium, sin sesión"
+ }
+}

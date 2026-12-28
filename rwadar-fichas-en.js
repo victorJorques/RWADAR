@@ -104,7 +104,7 @@ const DINAMICOS = ['Disponible', 'Con requisitos', 'No disponible', 'Sin confirm
   'Sí: la revisión está vigente y las fuentes coinciden.',
   'No: la revisión semanal ha caducado o no se pudo confirmar; consulta las condiciones en la fuente.'];
 function textosDinamicos(oferta, traductor) {
-  const textos = new Set(DINAMICOS), dia = Date.parse(oferta.verificadaEl || '') || Date.now();
+  const textos = new Set([...DINAMICOS, oferta.categoria].filter(Boolean)), dia = Date.parse(oferta.verificadaEl || '') || Date.now();
   for (const momento of [dia + 43200000, Date.now(), dia + 400 * 86400000]) {
     const resumen = resumenOferta(oferta, [], new Date(momento));
     for (const nombre of ['minimo', 'accesoEspana', 'salida', 'costes', 'estado']) {

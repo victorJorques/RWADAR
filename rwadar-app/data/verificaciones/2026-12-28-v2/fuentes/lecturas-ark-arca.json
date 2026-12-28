@@ -1,0 +1,34 @@
+{
+ "arca-web": {
+  "url": "https://www.ar.ca/funds/us-treasury-fund",
+  "horaUtc": "2026-12-28T14:33:24Z",
+  "http": 404,
+  "archivo": "fuentes/arca-web.txt",
+  "sha256": "6203b2aebb378cc4b7d30916ed687a9be128a9f0972f14b3b485681b712808c1",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "arca-web2": {
+  "url": "https://arcaustreasuryfund.com/",
+  "horaUtc": "2026-12-28T14:33:25Z",
+  "http": 0,
+  "archivo": "fuentes/arca-web2.txt",
+  "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "nota": "error: page.goto: net::ERR_TUNNEL_CONNECTION_FAILED at https://arcaustreasuryfund.com/"
+ },
+ "ark-venture": {
+  "url": "https://www.ark-funds.com/ark-venture-fund",
+  "horaUtc": "2026-12-28T14:33:19Z",
+  "http": 403,
+  "archivo": "fuentes/ark-venture.txt",
+  "sha256": "defa0a74fc8de144445b1f313154391a82198b7763306940268cd16cef29a511",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "ark-web": {
+  "url": "https://www.ark-funds.com/funds/arkvx",
+  "horaUtc": "2026-12-28T14:33:14Z",
+  "http": 403,
+  "archivo": "fuentes/ark-web.txt",
+  "sha256": "d6c8a4bb2743c44e2fe11a29c1b8f657fc370a071cf47c03c2c6b8f3ae0061e3",
+  "nota": "texto visible con Chromium, sin sesión"
+ }
+}

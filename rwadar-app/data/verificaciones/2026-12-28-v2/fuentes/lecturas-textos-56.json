@@ -1,0 +1,20 @@
+{
+ "textos56-stake-oferta": {
+  "url": "https://getstake.com/us-tokenized-asset",
+  "horaUtc": "2026-12-28T14:34:01Z",
+  "http": 200,
+  "archivo": "fuentes/textos56-stake-oferta.txt",
+  "sha256": "73702767eb4d68567fe88c32716338f9bac063879a47aa53fdb5b2fa4a587681",
+  "sha256CopiaEntera": "1cb2a5b571866b358f1bd97234c0b55727630515980dfa2e945f2ff720fa5cd7",
+  "nota": "texto visible con Chromium, sin sesión; recorte de los pasajes que se citan"
+ },
+ "textos56-stake-folleto": {
+  "url": "https://cdn.getstake.com/whitepapers/us-healthcare-assets/whitepaper_en.pdf",
+  "horaUtc": "2026-12-28T14:33:56Z",
+  "http": 200,
+  "archivo": "fuentes/textos56-stake-folleto.txt",
+  "sha256": "eec519a3c6abcd8ddcad7fe9af055a322a4c9e6587657ee28bb68babb35b06af",
+  "sha256CopiaEntera": "9fc1ec9332c516265a916beae64520a92c8e7d45e1e3fef73bb1ca6e5b026cd9",
+  "nota": "PDF público, texto con pdftotext; recorte de los pasajes que se citan"
+ }
+}

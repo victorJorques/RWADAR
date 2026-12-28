@@ -1,0 +1,90 @@
+{
+ "akt-invest": {
+  "url": "https://shares.aktionariat.com/invest",
+  "horaUtc": "2026-12-28T14:34:34Z",
+  "http": 200,
+  "archivo": "fuentes/akt-invest.txt",
+  "sha256": "29198d205a5f1f3a86ca009b27472fcd36bc9484f0abdd512312a4c3a2555959",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "akt-raiz": {
+  "url": "https://shares.aktionariat.com",
+  "horaUtc": "2026-12-28T14:34:40Z",
+  "http": 200,
+  "archivo": "fuentes/akt-raiz.txt",
+  "sha256": "ec24fc12831df0912bfaa57a530e1c8dfe5f7c46913d49a3ed4918e09599ac8a",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "akt-tos": {
+  "url": "https://www.aktionariat.com/terms-of-service",
+  "horaUtc": "2026-12-28T14:34:44Z",
+  "http": 200,
+  "archivo": "fuentes/akt-tos.txt",
+  "sha256": "df79dc8ab096e37fc95f223f6bbf82720de1a317e20b7bc141b1a359e0d26124",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "lofty-217-w-stone-st": {
+  "url": "https://www.lofty.ai/property_deal/217-W-Stone-St_Gibsonburg-OH-43431",
+  "horaUtc": "2026-12-28T14:34:17Z",
+  "http": 200,
+  "archivo": "fuentes/lofty-217-w-stone-st.txt",
+  "sha256": "f128bf739928b73be1668312279e0bb21f918a7f091409b1c7848898731364eb",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "lofty-29172-oakwood-st": {
+  "url": "https://www.lofty.ai/property_deal/29172-Oakwood-St_Inkster-MI-48141",
+  "horaUtc": "2026-12-28T14:34:29Z",
+  "http": 200,
+  "archivo": "fuentes/lofty-29172-oakwood-st.txt",
+  "sha256": "0697acbe2f1ed13187b1f6455300c4be719ada1cadb513c73fcbd93727497174",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "lofty-723-12th-st-moline": {
+  "url": "https://www.lofty.ai/property_deal/723-12th-St_Moline-IL-61265",
+  "horaUtc": "2026-12-28T14:34:49Z",
+  "http": 200,
+  "archivo": "fuentes/lofty-723-12th-st-moline.txt",
+  "sha256": "53016203125ddcd2c90a937e696e62481b7127538ee530a2993f0f53495f5a76",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "lofty-724-3rd-ave-watervliet": {
+  "url": "https://www.lofty.ai/property_deal/724-3rd-Ave_Watervliet-NY-12189",
+  "horaUtc": "2026-12-28T14:34:12Z",
+  "http": 200,
+  "archivo": "fuentes/lofty-724-3rd-ave-watervliet.txt",
+  "sha256": "0fd06fde138a70eeb664a446cdab25c3df1b3ab383109e0e0fc5f250b5efdffd",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "lofty-86-madison-ave": {
+  "url": "https://www.lofty.ai/property_deal/86-Madison-Ave_Albany-NY-12202",
+  "horaUtc": "2026-12-28T14:34:23Z",
+  "http": 200,
+  "archivo": "fuentes/lofty-86-madison-ave.txt",
+  "sha256": "58b5be5733dccac727c7cfffab4b1c4721950ed45e4c68763ab3b39c0f40e141",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "lofty-como-funciona": {
+  "url": "https://www.lofty.ai/how-it-works",
+  "horaUtc": "2026-12-28T14:34:06Z",
+  "http": 200,
+  "archivo": "fuentes/lofty-como-funciona.txt",
+  "sha256": "6ac46e93d363753e533a9a493e910f838044599d206f44b97e1e97854f26dd79",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "stake-que": {
+  "url": "https://help.getstake.com/en/articles/19206073-what-is-a-tokenized-investment",
+  "horaUtc": "2026-12-28T14:34:01Z",
+  "http": 200,
+  "archivo": "fuentes/stake-que.txt",
+  "sha256": "20a1fd90a89f0dc19eb1620fad057ae29cf5eaf6944a70ec4cbcdc61c37ad97c",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "stake-wp": {
+  "url": "https://cdn.getstake.com/whitepapers/us-healthcare-assets/whitepaper_en.pdf",
+  "horaUtc": "2026-12-28T14:33:56Z",
+  "http": 200,
+  "archivo": "fuentes/stake-wp.txt",
+  "sha256": "9fc1ec9332c516265a916beae64520a92c8e7d45e1e3fef73bb1ca6e5b026cd9",
+  "nota": "PDF público, texto con pdftotext"
+ }
+}

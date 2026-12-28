@@ -1,0 +1,178 @@
+{
+ "n01-fsc": {
+  "url": "https://www.fsc.go.kr/no010101/88474",
+  "horaUtc": "2026-12-28T14:31:57Z",
+  "http": 200,
+  "archivo": "fuentes/n01-fsc.txt",
+  "sha256": "d265ec8d4012b18275a6ecb6713c4ad985ddb3f0ccda44d89c5c97a6c4675ffd",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "n01-herald": {
+  "url": "https://www.koreaherald.com/article/10981826",
+  "horaUtc": "2026-12-28T14:32:10Z",
+  "http": 200,
+  "archivo": "fuentes/n01-herald.txt",
+  "sha256": "146a5f644dec5787bdb4458a029eebdd087a840e1b4e25307e74623bc9da38b8",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "n02-delving": {
+  "url": "https://delvingbitcoin.org/t/regscript-a-formally-verified-register-based-bitcoin-script-upgrade-for-post-quantum-signatures/4052",
+  "horaUtc": "2026-12-28T14:32:17Z",
+  "http": 200,
+  "archivo": "fuentes/n02-delving.txt",
+  "sha256": "11df31e0bc4e606e6f5367ea97fcb038569a8da2212b8fd59456d4c908420252",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "n02-regscript": {
+  "url": "https://jeremyrubin.github.io/regscript/",
+  "horaUtc": "2026-12-28T14:32:21Z",
+  "http": 200,
+  "archivo": "fuentes/n02-regscript.txt",
+  "sha256": "a440a045927d1055d95ff6e1d58850f51e2e0a0d3bcb55b85caf44bfc9f58692",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "n03-elmundo": {
+  "url": "https://www.elmundo.es/economia/dinero-inversion/2026/12/28/6b293029e9cf4a586a8b458f.html",
+  "horaUtc": "2026-12-28T14:32:27Z",
+  "http": 200,
+  "archivo": "fuentes/n03-elmundo.txt",
+  "sha256": "083fb6ed7b4bb7d9f629724d31b24f69ed5e4896a4130a334e6e73e3206ddc4d",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "n03-esma-dic": {
+  "url": "https://www.esma.europa.eu/press-news/esma-news/esma-calls-investors-check-status-their-crypto-providers",
+  "horaUtc": "2026-12-28T14:32:32Z",
+  "http": 200,
+  "archivo": "fuentes/n03-esma-dic.txt",
+  "sha256": "db4ccf32b397c7b4914631d0cb87984f38768cc7ea9ab7222a9480d2eeeeb905",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "n03-esma-sep": {
+  "url": "https://www.esma.europa.eu/press-news/esma-news/esma-calls-changes-make-mica-clearer-safer-and-ready-emerging-services",
+  "horaUtc": "2026-12-28T14:32:36Z",
+  "http": 200,
+  "archivo": "fuentes/n03-esma-sep.txt",
+  "sha256": "301b7db9b443566b67698956ef4390c90ab7a99dfde71fcf7911cb96cbef16ae",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "n04-nada": {
+  "url": "https://www.nadanews.com/398570/",
+  "horaUtc": "2026-12-28T14:31:30Z",
+  "http": 200,
+  "archivo": "fuentes/n04-nada.txt",
+  "sha256": "a9abfd8122d9d7cf46a906dfdfd5424f9b3349a808692fbf2bc116577b214cd8",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "n05-edaily": {
+  "url": "https://www.edaily.co.kr/News/Read?mediaCodeNo=257&newsId=03230806645683112",
+  "horaUtc": "2026-12-28T14:31:47Z",
+  "http": 200,
+  "archivo": "fuentes/n05-edaily.txt",
+  "sha256": "ed9a0d33654c5584d49eec025b08bea4973cfee35bd72c4283e6f54b380e67a4",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "n05-kbipa": {
+  "url": "https://www.kbipa.org/board/view?boardId=notice&id=1675",
+  "horaUtc": "2026-12-28T14:31:36Z",
+  "http": 200,
+  "archivo": "fuentes/n05-kbipa.txt",
+  "sha256": "33e0a02f404021f4a13a80fbf415b23d56bf35526ae7fb032fcef96e368b7485",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "n06-edaily": {
+  "url": "https://www.edaily.co.kr/News/Read?newsId=02450166645683112",
+  "horaUtc": "2026-12-28T14:32:24Z",
+  "http": 200,
+  "archivo": "fuentes/n06-edaily.txt",
+  "sha256": "8cf0f8268bdea8f3df421fdc9819649e2e0450aded649aa8cc86cbd76b7793ad",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "n07-fiu": {
+  "url": "https://www.fsc.go.kr/no010101/88475",
+  "horaUtc": "2026-12-28T14:32:47Z",
+  "http": 200,
+  "archivo": "fuentes/n07-fiu.txt",
+  "sha256": "70911f915128097a96f624abe41376e228732f09640e80425773e69859035df9",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "n08-joy": {
+  "url": "https://www.myjoyonline.com/regulatory-clarity-key-to-tokenisation-growth-in-african-capital-markets-sims-md/",
+  "horaUtc": "2026-12-28T14:32:59Z",
+  "http": 200,
+  "archivo": "fuentes/n08-joy.txt",
+  "sha256": "3f7f7011f5a7b604e76d6c2d079c665476da5b5ecaf1a7259821e0cb835d71a8",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "n08-sims": {
+  "url": "https://www.sims.com.gh/ghanasims/management-investment-services/news/regulatory-clarity-key-to-tokenization-growth-in-african-capital-markets",
+  "horaUtc": "2026-12-28T14:32:54Z",
+  "http": 200,
+  "archivo": "fuentes/n08-sims.txt",
+  "sha256": "ae5c8049050705fe6cc25bb8b9d88f055e91ca4e60cc10db38f6fc2bc0b02bf4",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "n09-edaily": {
+  "url": "https://en.edaily.co.kr/news/eda202612285344/",
+  "horaUtc": "2026-12-28T14:33:23Z",
+  "http": 200,
+  "archivo": "fuentes/n09-edaily.txt",
+  "sha256": "41892c0327cdb740f06bd0479b2f6fc8dc9c74e503a8c7fb836b4e9f9fe1dabe",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "n09-newswire": {
+  "url": "https://www.newswire.co.kr/newsRead.php?no=1050255",
+  "horaUtc": "2026-12-28T14:33:12Z",
+  "http": 200,
+  "archivo": "fuentes/n09-newswire.txt",
+  "sha256": "f359d59f0a1d8a110d17da6d36a494618877875a1b08d551331a898e332faa7d",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "n10-banxico": {
+  "url": "https://www.banxico.org.mx/marco-normativo/normativa-emitida-por-el-banco-de-mexico/circular-4-2019/circular-4-2019.html",
+  "horaUtc": "2026-12-28T14:33:33Z",
+  "http": 200,
+  "archivo": "fuentes/n10-banxico.txt",
+  "sha256": "382bf6b91aa2a386e29b1321f8e45a52dbdde2b21943eabc6637bb0a42bf092c",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "n10-economista": {
+  "url": "https://www.eleconomista.com.mx/sectorfinanciero/regulacion-marcara-futuro-stablecoins-pagos-internacionales-20261227-850869.html",
+  "horaUtc": "2026-12-28T14:33:28Z",
+  "http": 200,
+  "archivo": "fuentes/n10-economista.txt",
+  "sha256": "38e503fe52ebf1163d7f87dd9c273dbe837d9029dc9c7701964fcc86859af3ff",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "n11-bok": {
+  "url": "https://www.bok.or.kr/eng/bbs/E0000634/view.do?menuNo=400423&nttId=11068192",
+  "horaUtc": "2026-12-28T14:33:46Z",
+  "http": 200,
+  "archivo": "fuentes/n11-bok.txt",
+  "sha256": "b480d8dd1b9cf274d6e5fced959b51174bc032bc01766e24e2221b9ff774118a",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "n11-pdf": {
+  "url": "https://www.bok.or.kr/fileSrc/eng/e2156b7ae6044632b6e2443e0610fe68/1/64cbde24b72b4fc1a45164dc8c60dd57.pdf",
+  "horaUtc": "2026-12-28T14:33:49Z",
+  "http": 200,
+  "archivo": "fuentes/n11-pdf.txt",
+  "sha256": "926533b6295d5b49c07a2d1ea4abbcbad95f1962e090e1da0b188fa3396e87ea",
+  "nota": "PDF público, texto con pdftotext"
+ },
+ "n12-marex": {
+  "url": "https://www.marex.com/",
+  "horaUtc": "2026-12-28T14:31:17Z",
+  "http": 200,
+  "archivo": "fuentes/n12-marex.txt",
+  "sha256": "89cbcfc1a1f16e4294c89b9154cbb01e0453d8951292540f8e4ae52714f2aa99",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "n12-theblock": {
+  "url": "https://www.theblock.co/news/business/2026-12-28-nomura-to-sell-crypto-subsidiary-laser-digital-457905",
+  "horaUtc": "2026-12-28T14:31:33Z",
+  "http": 200,
+  "archivo": "fuentes/n12-theblock.txt",
+  "sha256": "2e60b179fad338fa54cecf5e25a42aa84634ee2bb4776b6aa1a1dfcca07e0d01",
+  "nota": "texto visible con Chromium, sin sesión"
+ }
+}

@@ -1,0 +1,146 @@
+{
+ "acred": {
+  "url": "https://securitize.io/funds/apollo-diversified-credit",
+  "horaUtc": "2026-12-28T14:32:10Z",
+  "http": 200,
+  "archivo": "fuentes/acred.txt",
+  "sha256": "51bf51261489a3329842a3b5e146c885673487f0afce532c790cc8ab416b6142",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "arca": {
+  "url": "https://securitize.io/funds/arca-rcoin",
+  "horaUtc": "2026-12-28T14:31:31Z",
+  "http": 200,
+  "archivo": "fuentes/arca.txt",
+  "sha256": "ee399bbfe98d24922f2656f0dc274bb3ce60dad1fe5b1e838829b1057d63f587",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "arca-folleto": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1758583/000158064226002799/arca-ust_486b.htm",
+  "horaUtc": "2026-12-28T14:31:36Z",
+  "http": 403,
+  "archivo": "fuentes/arca-folleto.txt",
+  "sha256": "7475fc0b9b26882a1d854374fcc272c37b3a3608585c979ab991ec1f97df56e0",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "arca-recompra": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1758583/000158064226006642/arcaustfund_n23c3a.htm",
+  "horaUtc": "2026-12-28T14:31:40Z",
+  "http": 403,
+  "archivo": "fuentes/arca-recompra.txt",
+  "sha256": "dfa4b0f8fef7fabe0cb70ccd08ac222045c5e89ddcc5e04ef0adf3ece583faa4",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "arkvx": {
+  "url": "https://securitize.io/funds/arkvx",
+  "horaUtc": "2026-12-28T14:31:17Z",
+  "http": 200,
+  "archivo": "fuentes/arkvx.txt",
+  "sha256": "2be615483da3cee4eb9749eb3929b14a7787e84ff9d9102c3f2a7b16e1e71b1e",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "arkvx-folleto": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1905088/000121390026123599/ea0312519-01_486bpos.htm",
+  "horaUtc": "2026-12-28T14:31:21Z",
+  "http": 403,
+  "archivo": "fuentes/arkvx-folleto.txt",
+  "sha256": "69c6f3dcb56ba3f833ee923ba1f275b5d0115aafc42cdac0f191975b91ddd76e",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "arkvx-recompra": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1905088/000121390026125717/ea0314089-01_n23c3a.htm",
+  "horaUtc": "2026-12-28T14:31:26Z",
+  "http": 403,
+  "archivo": "fuentes/arkvx-recompra.txt",
+  "sha256": "48f2b18a0ec703f1dcf0c20ffcb26eb5af796a8cc4f10f393f6f90f035d10e05",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "buidl": {
+  "url": "https://securitize.io/funds/blackrock-buidl",
+  "horaUtc": "2026-12-28T14:32:15Z",
+  "http": 200,
+  "archivo": "fuentes/buidl.txt",
+  "sha256": "81e08cc5ec38a716718d62c23ad966c4c03806143fc730087b263e64de76df8a",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "finra-crs": {
+  "url": "https://files.brokercheck.finra.org/crs_283256.pdf",
+  "horaUtc": "2026-12-28T14:31:26Z",
+  "http": 200,
+  "archivo": "fuentes/finra-crs.txt",
+  "sha256": "7d203c214a8a236984a2e9dbb4cb0e9ef1cf9684f1ac51a3d1650b7fd32095f2",
+  "nota": "PDF público, texto con pdftotext"
+ },
+ "hinc": {
+  "url": "https://securitize.io/funds/hinc",
+  "horaUtc": "2026-12-28T14:32:20Z",
+  "http": 200,
+  "archivo": "fuentes/hinc.txt",
+  "sha256": "053fcd7a4d90cc25f66abada65e5487d4a720eac764d8016332883fd3a108815",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "hlscope": {
+  "url": "https://securitize.io/funds/hamilton-lane-scope",
+  "horaUtc": "2026-12-28T14:32:25Z",
+  "http": 200,
+  "archivo": "fuentes/hlscope.txt",
+  "sha256": "eb62bbab2a5a54e3879ebdab5a850d1bc37e0ef8386687e193b0482c47355be9",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "stac": {
+  "url": "https://securitize.io/funds/bny-clo-fund",
+  "horaUtc": "2026-12-28T14:32:30Z",
+  "http": 200,
+  "archivo": "fuentes/stac.txt",
+  "sha256": "135384e2ec3e3059885e8e11927a7c66de126bd48c2021b4d7645ee844839136",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "stocks": {
+  "url": "https://securitize.io/stocks",
+  "horaUtc": "2026-12-28T14:31:46Z",
+  "http": 200,
+  "archivo": "fuentes/stocks.txt",
+  "sha256": "6e1324b13a3f6a13945a68d151ece29f8de828fc00bc477f8f46ad74146797c6",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "stocks-condiciones": {
+  "url": "https://securitize.io/legal/terms-markets",
+  "horaUtc": "2026-12-28T14:32:01Z",
+  "http": 200,
+  "archivo": "fuentes/stocks-condiciones.txt",
+  "sha256": "3eeb5fb06fa6e34a5e872867f84b4cca763db906c1cebe7f4130f5050ff2562d",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "stocks-mercado": {
+  "url": "https://stocks.securitize.io/",
+  "horaUtc": "2026-12-28T14:31:51Z",
+  "http": 200,
+  "archivo": "fuentes/stocks-mercado.txt",
+  "sha256": "0bb2a56aa4cc8dd88791535dc8797a2add4f8a89094a336614e0e2408454c3ba",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "stocks-sec": {
+  "url": "https://www.sec.gov/Archives/edgar/data/2094496/000162828026072194/exhibit991-secz3q26earning.htm",
+  "horaUtc": "2026-12-28T14:32:05Z",
+  "http": 403,
+  "archivo": "fuentes/stocks-sec.txt",
+  "sha256": "cdd5fd8def19b4afbbd706be5b9c14c3be4f83c00120dc154f99425dfc10b247",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "stocks-tarifas": {
+  "url": "https://securitize.io/legal/fee-schedule",
+  "horaUtc": "2026-12-28T14:31:56Z",
+  "http": 200,
+  "archivo": "fuentes/stocks-tarifas.txt",
+  "sha256": "68ab915d0b8d03c1b649b91300de45c5bd245aa78cba062c95a633f9e6c18cea",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "vbill": {
+  "url": "https://securitize.io/funds/vaneck-vbill",
+  "horaUtc": "2026-12-28T14:32:35Z",
+  "http": 200,
+  "archivo": "fuentes/vbill.txt",
+  "sha256": "e33509d1828e2cd94874f090b52fe1286a635f9b12f6b0fbd16ef68ac95a77f7",
+  "nota": "texto visible con Chromium, sin sesión"
+ }
+}

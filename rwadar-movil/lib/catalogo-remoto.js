@@ -5,6 +5,8 @@ const { validarLotePublico, validarLotePublicoV2, MANIFIESTO_CATALOGO_V2, MAX_VI
 // «Hoy» y la medianoche son los de España (Europe/Madrid), como en la base.
 const { hoyEspana, inicioDelDiaEspana, msHastaCambioDeDia, sumarDias } = require('./dia-espana');
 
+const { tituloVigente } = require('./ficha-editorial');
+
 // Una sola entrada: nunca combinar el radar antiguo con ofertas de otra revisión.
 const CACHE_CATALOGO = 'rwadar.cache.catalogo.v2';
 const texto = valor => typeof valor === 'string' ? valor.trim() : '';
@@ -53,7 +55,9 @@ function adaptarFilas(lote, revision, ahora) {
     const vigente = coleccion === 'principales' && o.estado_revision === 'actual' && !!hoy && hoy <= vence;
     return {
       catalogo: true, revisionId: o.revision_id, slug: o.slug, tipo: o.tipo, coleccion,
-      titulo: o.titulo, plataformaSlug: o.plataforma_slug,
+      // Sin revisión vigente, ni cifras ni título comercial (28/12/2026): el neutro, como en la web.
+      titulo: vigente ? o.titulo : tituloVigente({ slug: o.slug, titulo: o.titulo, plataformaNombre: o.plataforma_nombre, categoria: o.categoria, coleccion }, true),
+      plataformaSlug: o.plataforma_slug,
       plataformaNombre: o.plataforma_nombre, categoria: o.categoria,
       pais: texto(o.pais), url: o.url, verificadaEl: o.verificada_el,
       vigenciaDias: o.vigencia_dias, permanente: o.permanente === true,

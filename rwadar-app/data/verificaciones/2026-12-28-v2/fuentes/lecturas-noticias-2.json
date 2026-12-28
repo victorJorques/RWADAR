@@ -1,0 +1,122 @@
+{
+ "n04-kantei": {
+  "url": "https://www.kantei.go.jp/jp/kakugi/2026/kakugi-2026122501.html",
+  "horaUtc": "2026-12-28T14:31:16Z",
+  "http": 404,
+  "archivo": "fuentes/n04-kantei.txt",
+  "sha256": "fb99cbf5ef940863bd2df8735fdaff8ad56bc6ab1d7d8ae5f3e3fa5c93eb1b18",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "n04-nada": {
+  "url": "https://www.nadanews.com/398570/",
+  "horaUtc": "2026-12-28T14:31:30Z",
+  "http": 200,
+  "archivo": "fuentes/n04-nada.txt",
+  "sha256": "a9abfd8122d9d7cf46a906dfdfd5424f9b3349a808692fbf2bc116577b214cd8",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "n05-edaily": {
+  "url": "https://www.edaily.co.kr/News/Read?mediaCodeNo=257&newsId=03230806645683112",
+  "horaUtc": "2026-12-28T14:31:47Z",
+  "http": 200,
+  "archivo": "fuentes/n05-edaily.txt",
+  "sha256": "ed9a0d33654c5584d49eec025b08bea4973cfee35bd72c4283e6f54b380e67a4",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "n05-fsc": {
+  "url": "https://www.fsc.go.kr/eng/pr010101/87834",
+  "horaUtc": "2026-12-28T14:32:16Z",
+  "http": 200,
+  "archivo": "fuentes/n05-fsc.txt",
+  "sha256": "0a901430fc57795c8b3222063074645ed861239c708c2e0496a30af398e7f9f7",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "n05-kbipa": {
+  "url": "https://www.kbipa.org/board/view?boardId=notice&id=1675",
+  "horaUtc": "2026-12-28T14:31:36Z",
+  "http": 200,
+  "archivo": "fuentes/n05-kbipa.txt",
+  "sha256": "33e0a02f404021f4a13a80fbf415b23d56bf35526ae7fb032fcef96e368b7485",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "n06-edaily": {
+  "url": "https://www.edaily.co.kr/News/Read?newsId=02450166645683112",
+  "horaUtc": "2026-12-28T14:32:24Z",
+  "http": 200,
+  "archivo": "fuentes/n06-edaily.txt",
+  "sha256": "8cf0f8268bdea8f3df421fdc9819649e2e0450aded649aa8cc86cbd76b7793ad",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "n07-fiu": {
+  "url": "https://www.fsc.go.kr/no010101/88475",
+  "horaUtc": "2026-12-28T14:32:47Z",
+  "http": 200,
+  "archivo": "fuentes/n07-fiu.txt",
+  "sha256": "70911f915128097a96f624abe41376e228732f09640e80425773e69859035df9",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "n08-joy": {
+  "url": "https://www.myjoyonline.com/regulatory-clarity-key-to-tokenisation-growth-in-african-capital-markets-sims-md/",
+  "horaUtc": "2026-12-28T14:32:59Z",
+  "http": 200,
+  "archivo": "fuentes/n08-joy.txt",
+  "sha256": "3f7f7011f5a7b604e76d6c2d079c665476da5b5ecaf1a7259821e0cb835d71a8",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "n08-sims": {
+  "url": "https://www.sims.com.gh/ghanasims/management-investment-services/news/regulatory-clarity-key-to-tokenization-growth-in-african-capital-markets",
+  "horaUtc": "2026-12-28T14:32:54Z",
+  "http": 200,
+  "archivo": "fuentes/n08-sims.txt",
+  "sha256": "ae5c8049050705fe6cc25bb8b9d88f055e91ca4e60cc10db38f6fc2bc0b02bf4",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "n09-edaily": {
+  "url": "https://en.edaily.co.kr/news/eda202612285344/",
+  "horaUtc": "2026-12-28T14:33:23Z",
+  "http": 200,
+  "archivo": "fuentes/n09-edaily.txt",
+  "sha256": "41892c0327cdb740f06bd0479b2f6fc8dc9c74e503a8c7fb836b4e9f9fe1dabe",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "n09-newswire": {
+  "url": "https://www.newswire.co.kr/newsRead.php?no=1050255",
+  "horaUtc": "2026-12-28T14:33:12Z",
+  "http": 200,
+  "archivo": "fuentes/n09-newswire.txt",
+  "sha256": "f359d59f0a1d8a110d17da6d36a494618877875a1b08d551331a898e332faa7d",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "n10-banxico": {
+  "url": "https://www.banxico.org.mx/marco-normativo/normativa-emitida-por-el-banco-de-mexico/circular-4-2019/circular-4-2019.html",
+  "horaUtc": "2026-12-28T14:33:33Z",
+  "http": 200,
+  "archivo": "fuentes/n10-banxico.txt",
+  "sha256": "382bf6b91aa2a386e29b1321f8e45a52dbdde2b21943eabc6637bb0a42bf092c",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "n10-economista": {
+  "url": "https://www.eleconomista.com.mx/sectorfinanciero/regulacion-marcara-futuro-stablecoins-pagos-internacionales-20261227-850869.html",
+  "horaUtc": "2026-12-28T14:33:28Z",
+  "http": 200,
+  "archivo": "fuentes/n10-economista.txt",
+  "sha256": "38e503fe52ebf1163d7f87dd9c273dbe837d9029dc9c7701964fcc86859af3ff",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "n11-bok": {
+  "url": "https://www.bok.or.kr/eng/bbs/E0000634/view.do?menuNo=400423&nttId=11068192",
+  "horaUtc": "2026-12-28T14:33:46Z",
+  "http": 200,
+  "archivo": "fuentes/n11-bok.txt",
+  "sha256": "b480d8dd1b9cf274d6e5fced959b51174bc032bc01766e24e2221b9ff774118a",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "n11-pdf": {
+  "url": "https://www.bok.or.kr/fileSrc/eng/e2156b7ae6044632b6e2443e0610fe68/1/64cbde24b72b4fc1a45164dc8c60dd57.pdf",
+  "horaUtc": "2026-12-28T14:33:49Z",
+  "http": 200,
+  "archivo": "fuentes/n11-pdf.txt",
+  "sha256": "926533b6295d5b49c07a2d1ea4abbcbad95f1962e090e1da0b188fa3396e87ea",
+  "nota": "PDF público, texto con pdftotext"
+ }
+}

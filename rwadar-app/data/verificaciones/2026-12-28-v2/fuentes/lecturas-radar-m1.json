@@ -1,0 +1,50 @@
+{
+ "radar-ex-io-epxc": {
+  "url": "https://www.ex.io/en/rwa-market/product/EPXC",
+  "horaUtc": "2026-12-28T14:42:47Z",
+  "http": 200,
+  "archivo": "fuentes/radar-ex-io-epxc.txt",
+  "sha256": "dcaea0e0601aff610609ba3f3a21965906779912dedefaf878cde65a5312c360",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "radar-ex-io-grbenji": {
+  "url": "https://www.ex.io/en/rwa-market/product/grBENJI",
+  "horaUtc": "2026-12-28T14:42:41Z",
+  "http": 200,
+  "archivo": "fuentes/radar-ex-io-grbenji.txt",
+  "sha256": "df192ebf1843a0ec9101df1a66a07a32b206f0b0b6bcb7c01f4e8035a6a50363",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "radar-ex-io-tkusd": {
+  "url": "https://www.ex.io/en/rwa-market/product/TKUSD",
+  "horaUtc": "2026-12-28T14:42:36Z",
+  "http": 200,
+  "archivo": "fuentes/radar-ex-io-tkusd.txt",
+  "sha256": "a0ba93d5bdf9d4e3d3eb611e420d438b273252f2e8e3c4fe77ae945d42e1b88c",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "radar-ex-io-wtsix": {
+  "url": "https://www.ex.io/en/rwa-market/product/WTSIX",
+  "horaUtc": "2026-12-28T14:42:53Z",
+  "http": 200,
+  "archivo": "fuentes/radar-ex-io-wtsix.txt",
+  "sha256": "fd6a5fbfc505f24a8be595b7dc6394bde057313de261bf3159131b4e6b99c757",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "radar-tendencia-avenkira": {
+  "url": "https://www.tendenciatotal.com/avenkira/",
+  "horaUtc": "2026-12-28T14:43:05Z",
+  "http": 200,
+  "archivo": "fuentes/radar-tendencia-avenkira.txt",
+  "sha256": "ce3e5195857608f1edaccb661b77c572d90488e3c47c22bc37a35f8143382dac",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "radar-zerocap-web": {
+  "url": "https://zerocap.com/",
+  "horaUtc": "2026-12-28T14:42:29Z",
+  "http": 403,
+  "archivo": "fuentes/radar-zerocap-web.txt",
+  "sha256": "4007cd13fc7953cd927eec183f572faba2e2f089b6954bbaf9bf9626c4f51f3f",
+  "nota": "texto visible con Chromium, sin sesión"
+ }
+}

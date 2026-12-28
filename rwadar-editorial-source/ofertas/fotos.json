@@ -687,6 +687,48 @@
    "encuadre": "60% 55%",
    "concepto": "casa unifamiliar de madera con porche en el Medio Oeste de EE. UU.; imagen genérica, no es la casa de la ficha",
    "prompt": "two-storey wooden single-family house with a front porch in an Iowa neighbourhood, green lawn, new shingle roof, sunny day, documentary photo, no people, no signs, no logos, no lettering"
+  },
+  "securitize-arkvx": {
+   "modelo": "realvisxl",
+   "semilla": 2801,
+   "encuadre": "60% 50%",
+   "concepto": "taller de ingeniería de una empresa tecnológica joven, con prototipos sobre las mesas, de día; imagen genérica, no es una empresa del fondo",
+   "prompt": "bright engineering workshop of a young technology company, prototype robotic arm and tools on workbenches, large windows, daytime, documentary photo, no people, no signs, no logos, no lettering"
+  },
+  "securitize-arca-rcoin": {
+   "modelo": "realvisxl",
+   "semilla": 2802,
+   "encuadre": "60% 50%",
+   "concepto": "edificio oficial de piedra con columnas en una avenida arbolada de EE. UU., de día; imagen genérica, no es la sede del fondo",
+   "prompt": "neoclassical granite federal building with columns on a tree-lined avenue in an American city, overcast morning, documentary photo, no people, no signs, no logos, no lettering"
+  },
+  "securitize-stocks-cet": {
+   "modelo": "realvisxl",
+   "semilla": 2803,
+   "encuadre": "60% 50%",
+   "concepto": "torres de oficinas del centro de una ciudad de EE. UU. vistas desde una plaza vacía, de día; imagen genérica, no es ninguna de las empresas",
+   "prompt": "downtown American office towers of glass and stone seen from an empty plaza with trees, clear morning, documentary photo, no people, no signs, no logos, no lettering"
+  },
+  "lofty-88-madison-ave-albany": {
+   "modelo": "realvisxl",
+   "semilla": 2804,
+   "encuadre": "60% 50%",
+   "concepto": "edificio de ladrillo de varias viviendas en una calle antigua del estado de Nueva York; imagen genérica, no es el edificio de la ficha",
+   "prompt": "three-story red brick apartment building with a cornice on a historic street corner in upstate New York, winter daylight, bare trees, documentary photo, no people, no signs, no logos, no lettering"
+  },
+  "lofty-110-gardengate-dr-harvest": {
+   "modelo": "realvisxl",
+   "semilla": 2805,
+   "encuadre": "60% 50%",
+   "concepto": "casa unifamiliar de ladrillo de una planta con jardín en una urbanización de Alabama; imagen genérica, no es la casa de la ficha",
+   "prompt": "single-story brick suburban house with a front lawn and driveway in northern Alabama, mild daylight, tall pine trees, documentary photo, no people, no signs, no logos, no lettering"
+  },
+  "lofty-723-12th-st-moline": {
+   "modelo": "realvisxl",
+   "semilla": 2806,
+   "encuadre": "60% 50%",
+   "concepto": "casa de madera de dos plantas con porche en una calle residencial de Illinois; imagen genérica, no es la casa de la ficha",
+   "prompt": "modest two-story white wooden house with a front porch on a residential street in a small Illinois town, autumn daylight, documentary photo, no people, no signs, no logos, no lettering"
   }
  }
 }
