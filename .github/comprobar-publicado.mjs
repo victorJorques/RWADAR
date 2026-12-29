@@ -167,8 +167,10 @@ if (produccion) ok('el índice de la Academy responde 200 y se puede indexar',
   indiceIndexable && !/noindex/i.test(indice.cabeceras.get('x-robots-tag') || ''));
 else ok('el índice de la Academy responde 200 y su HTML se puede indexar (en la vista previa, la cabecera noindex es de Pages)',
   indiceIndexable);
+/* Desde el 28/12/2026 (boceto de Víctor) lo dice cada fila de «Tu recorrido» («Cuenta gratuita») y el recuadro de la cuenta. */
 if (conCuenta) ok('el índice dice que es gratis con cuenta y enlaza el alta con vuelta a la Academy',
-  indice.texto.includes('Gratis con tu cuenta') && indice.texto.includes(`href="${academyMod.ALTA_ACADEMY}"`));
+  indice.texto.includes('<span data-academy-sin-cuenta>Cuenta gratuita</span>') && indice.texto.includes('con tu cuenta gratuita</h2>') &&
+  indice.texto.includes(`href="${academyMod.ALTA_ACADEMY}"`));
 /* Desde el 23/12/2026 el índice se lee entero sin sesión; el recuadro de la
    cuenta sigue y su hoja y su script responden. */
 if (conCuenta) {
@@ -184,7 +186,8 @@ if (conCuenta) {
 }
 ok(`el índice muestra ${publicadas.length} lecciones disponibles y ${pendientes.length} «Próximamente»`,
   indice.texto.includes(`<progress class="x-prog" max="${publicadas.length}"`) &&
-  (indice.texto.match(/ac-tarjeta ac-tarjeta-pronto/g) || []).length === pendientes.length);
+  publicadas.every(l => indice.texto.includes(`href="/academy/${l.slug}" data-academy-tarjeta="${l.slug}"`)) &&
+  (indice.texto.match(/<div class="ac-rec-fila ac-rec-pronto">/g) || []).length === pendientes.length);
 const sinBarra = await pedir('/academy');
 ok('/academy redirige a /academy/', [301, 308].includes(sinBarra.estado) &&
   /\/academy\/$/.test(sinBarra.cabeceras.get('location') || ''));

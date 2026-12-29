@@ -21,7 +21,7 @@ function componentes(capacidad) {
     e: {}, C: {}, URL_PRIVACIDAD: 'https://example.test/privacidad', abrirEnlace() {},
   };
   for (const nombre of ['View', 'Text', 'Pressable', 'Icono', 'Marca', 'ActivityIndicator', 'Modal', 'SafeAreaProvider', 'SafeAreaView', 'ScrollView',
-    'RefreshControl', 'GrupoMenu', 'FilaMenu', 'Colabora', 'Colaboradoras']) entorno[nombre] = nombre;
+    'RefreshControl', 'GrupoMenu', 'FilaMenu', 'Colabora', 'Colaboradoras', 'CabeceraPerfil', 'PreferenciasPerfil']) entorno[nombre] = nombre;
   return new Function(...Object.keys(entorno), `${js}; return { ${funciones.join(', ')} };`)(...Object.values(entorno));
 }
 function nodos(arbol) {
@@ -57,8 +57,14 @@ test('Perfil editorial anuncia avisos y cuentas como próximamente, sin ofrecer 
   const ui = componentes(false);
   const perfil = ui.PantallaPerfil({ seguidas: [], ofertasGuardadas: [] });
   assert.match(texto(perfil), /Los avisos llegarán a la app en una próxima actualización/);
-  assert.match(texto(perfil), /Las cuentas llegarán a la app en una próxima actualización/);
-  assert.match(texto(perfil), /Lo que guardas se queda en este dispositivo/);
+  // La frase de las cuentas va en la tarjeta de arriba (componentes/Perfil.js, 28/12/2026).
+  const tarjeta = nodos(perfil).find((n) => n.type === 'CabeceraPerfil');
+  assert.equal(tarjeta.props.sobrelinea, 'Tu perfil');
+  assert.match(tarjeta.props.frase, /Las cuentas llegarán a la app en una próxima actualización/);
+  assert.match(tarjeta.props.frase, /Lo que guardas se queda en este dispositivo/);
+  // Y la fila «Alertas» de Preferencias tampoco promete nada que elegir.
+  assert.equal(nodos(perfil).find((n) => n.type === 'PreferenciasPerfil').props.textoAlertas,
+    'Los avisos llegarán a la app en una próxima actualización.');
   assert.ok(nodos(perfil).every((n) => n.type !== 'PanelAvisos'), 'no debe pintar el panel de activación');
   assert.doesNotMatch(texto(perfil), /pedir permiso|Avisos push activos/);
 });
@@ -72,4 +78,5 @@ test('las explicaciones con y sin servicios remotos siguen separadas por capacid
   // Solo con la capacidad remota encendida, Perfil vuelve a usar el panel real.
   const perfilRemoto = remoto.PantallaPerfil({ seguidas: [], ofertasGuardadas: [] });
   assert.ok(nodos(perfilRemoto).some((n) => n.type === remoto.PanelAvisos));
+  assert.equal(nodos(perfilRemoto).find((n) => n.type === 'PreferenciasPerfil').props.textoAlertas, 'Elige qué avisos recibes');
 });

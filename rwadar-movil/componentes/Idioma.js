@@ -22,7 +22,9 @@ export function cargarIdiomaGuardado(){
   if(!carga)carga=idioma.cargarIdioma(AsyncStorage).catch(()=>idioma.obtenerIdioma());
   return carga;
 }
-export function SelectorIdioma(){
+// El idioma elegido, si falló al guardarlo y cómo cambiarlo: lo comparten la
+// fila de la pantalla de acceso y la de «Preferencias» de Perfil (28/12/2026).
+export function useElegirIdioma(){
   const actual=useIdioma();
   const [error,setError]=useState(false);
   useEffect(()=>{cargarIdiomaGuardado();},[]);
@@ -30,6 +32,10 @@ export function SelectorIdioma(){
     setError(false);
     try{await idioma.cambiarIdioma(valor);}catch{setError(true);}
   }
+  return {actual,error,elegir};
+}
+export function SelectorIdioma(){
+  const {actual,error,elegir}=useElegirIdioma();
   // Como la fila de la web del móvil (.idioma-selector, 07/12/2026): «Idioma»
   // en gris y las dos opciones, centradas, con una raya fina debajo.
   return <Native.View style={e.contenedor}>

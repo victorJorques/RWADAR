@@ -4,6 +4,7 @@
   "abiertas": ["que-significa-tokenizar-un-activo"],
   "nota_abiertas": "Lecciones que se leen sin cuenta aunque el acceso sea \"cuenta\" (plan «Escalón 2» de Víctor, 23/12/2026: el índice a la vista y la primera lección de muestra). Van sin noindex y al mapa del sitio.",
   "nota_acceso": "Quién abre las lecciones en la web: \"cuenta\" (cada lección pide una cuenta confirmada; el índice sigue público) o \"publico\" (como antes del 05/11/2026). Lo aplica el worker (rwadar-acceso/compilar.cjs) y lo refleja el generador: noindex, sitemap y textos. Ver docs/tareas/AVISOS-Y-ACADEMY-REGISTRO-2026-11-05.md.",
+  "nota_titulo_corto": "\"tituloCorto\" de cada lección: el título breve de las filas de «Tu recorrido» (portada de la Academy en la web y en la app, boceto de Víctor del 28/12/2026). El título largo sigue siendo el de la página de la lección.",
   "nota": "Configuración editorial de RWAdar Academy. Las lecciones viven en lecciones/*.md (fuente de verdad, tal como las entregó Eric). Aquí solo se decide qué se publica, cómo se agrupan y adónde llevan los botones. Después de cambiar algo: node rwadar-academy.js",
   "niveles": [
     {
@@ -28,39 +29,48 @@
   "lecciones": [
     {
       "slug": "que-significa-tokenizar-un-activo",
-      "estado": "publicado"
+      "estado": "publicado",
+      "tituloCorto": "¿Qué significa tokenizar un activo?"
     },
     {
       "slug": "quien-es-quien-actores-tokenizacion",
-      "estado": "publicado"
+      "estado": "publicado",
+      "tituloCorto": "Quién es quién en una tokenización"
     },
     {
       "slug": "es-tu-activo-tokenizable",
-      "estado": "publicado"
+      "estado": "publicado",
+      "tituloCorto": "¿Puedes tokenizar tu activo?"
     },
     {
       "slug": "marco-legal-cuando-tu-token-es-un-valor",
-      "estado": "publicado"
+      "estado": "publicado",
+      "tituloCorto": "¿Cuándo tu token es un valor?"
     },
     {
       "slug": "cuanto-cuesta-tokenizar",
-      "estado": "publicado"
+      "estado": "publicado",
+      "tituloCorto": "Cuánto cuesta y cuánto tarda"
     },
     {
       "slug": "liquidez-como-evaluarla",
-      "estado": "publicado"
+      "estado": "publicado",
+      "tituloCorto": "Liquidez: ¿podrás vender?"
     },
     {
       "slug": "como-leer-el-radar",
-      "estado": "publicado"
+      "estado": "publicado",
+      "tituloCorto": "Compara proveedores con RWAdar"
     },
     {
       "slug": "expediente-de-tokenizacion",
-      "estado": "publicado"
+      "estado": "publicado",
+      "tituloCorto": "Los doce documentos que te pedirán"
     },
     {
       "slug": "despues-de-emitir-ciclo-de-vida",
-      "estado": "publicado"
+      "estado": "publicado",
+      "tituloCorto": "Después de emitir: qué viene"
     }
   ],
   "destinos": {

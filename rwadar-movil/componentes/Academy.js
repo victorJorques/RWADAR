@@ -1,6 +1,7 @@
 import React, { useEffect, useMemo, useRef, useState } from 'react';
 import { StyleSheet } from 'react-native';
-import { FuenteOriginal, Pressable, ScrollView, Text, View } from './Idioma';
+import Svg, { Defs, LinearGradient, Path, Rect, Stop } from 'react-native-svg';
+import { FuenteOriginal, Image, Pressable, ScrollView, Text, View } from './Idioma';
 import { C, F, R, T, UI } from '../lib/tema';
 import { tacto } from '../lib/tacto';
 import { Icono } from './Navegacion';
@@ -8,6 +9,7 @@ import { AVISO_COMUN, DESTINOS, LECCIONES, NIVELES } from '../lib/academy-conten
 import { leerProgresoAcademy, guardarProgresoAcademy } from '../lib/datos';
 import { alternarLeida, progresoVacio, registrarTest } from '../lib/academy-progreso';
 import Colaboradoras from './Colaboradoras';
+import { PASOS } from './ExplicadorNativo';
 
 /* ---------------------------------------------------------------------
    RWAdar Academy, nativa
@@ -34,6 +36,13 @@ import Colaboradoras from './Colaboradoras';
    web habla de «este navegador» o de crear la cuenta, aquí se dice lo que
    es verdad en la app: se entra con cuenta y el progreso vive en el
    dispositivo.
+
+   28/12/2026 · Víctor, con el boceto de la pestaña: «Y esto actualízalo así
+   y que funcione todo a la perfección». El índice pasa a ser: «Academy» y
+   cuántas lecciones hay, la tarjeta con foto de la primera lección, la fila
+   del tutorial 3D, «Tu recorrido» con una pestaña por nivel y «Ver mi
+   progreso», que despliega lo leído en este dispositivo. La lección abierta
+   no cambia. Todas las cifras salen de las lecciones, nunca del boceto.
    --------------------------------------------------------------------- */
 
 const LETRAS = 'ABCD';
@@ -41,11 +50,13 @@ const SLUGS = LECCIONES.map((l) => l.slug);
 const PUBLICADAS = LECCIONES.filter((l) => l.publicado);
 const nivelDe = (id) => NIVELES.find((n) => n.id === id);
 const numeroNivel = (id) => NIVELES.findIndex((n) => n.id === id) + 1;
-/* El índice de la web con todas las lecciones (/academy/), sacado de la
-   dirección de una lección para no escribir el dominio dos veces. */
-const URL_INDICE = (PUBLICADAS[0] || LECCIONES[0] || { url: '' }).url.replace(/[^/]+$/, '');
+/* La foto de la tarjeta de arriba: la misma del banner de Academy de Inicio. */
+const FOTO_ACADEMY = require('../assets/inicio/academy.webp');
+const dosCifras = (n) => String(n).padStart(2, '0');
+/* El título de las filas y de la tarjeta: el corto si la lección lo trae; si no, el entero. */
+const tituloCorto = (l) => l.tituloCorto || l.titulo;
 /* La frase de la app sobre dónde vive el progreso (la web dice «en este
-   navegador»): la misma en la tarjeta de arriba y bajo «Marcar como leída». */
+   navegador»): la misma en «Ver mi progreso» y bajo «Marcar como leída». */
 const NOTA_PROGRESO = 'Accedes con tu cuenta. Tu progreso se guarda solo en este dispositivo, separado por cuenta; no se sincroniza. «Borrar datos del dispositivo» también lo borra.';
 const textoPlano = (tramos) => tramos.map((t) => t.v || '').join('');
 
@@ -69,6 +80,10 @@ const soloAcciones = (tramos) => tramos.some((t) => t.a) &&
 export default function Academy({ slug, onAbrirLeccion, onVolver, onCerrar, onAccion, onExplicar }) {
   const [progreso, setProgreso] = useState(progresoVacio);
   const [guardadoFallido, setGuardadoFallido] = useState(false);
+  /* El nivel elegido en «Tu recorrido» vive aquí y no en el índice: el índice se
+     desmonta al abrir una lección, y al volver tiene que seguir en el nivel que
+     se estaba mirando (si no, tras leer la 7 había que volver a tocar «Avanzado»). */
+  const [nivel, setNivel] = useState(NIVELES[0].id);
   const desplazamiento = useRef(null);
 
   useEffect(() => {
@@ -154,8 +169,7 @@ export default function Academy({ slug, onAbrirLeccion, onVolver, onCerrar, onAc
             onBajar={bajarA}
           />
         ) : (
-          <Indice progreso={progreso} onAbrirLeccion={onAbrirLeccion} onExplicar={onExplicar}
-            onTodas={URL_INDICE ? () => { tacto.abrir(); onAccion?.({ app: 'web', url: URL_INDICE }); } : null} />
+          <Indice progreso={progreso} nivel={nivel} onNivel={setNivel} onAbrirLeccion={onAbrirLeccion} onExplicar={onExplicar} />
         )}
         {/* Empresas colaboradoras (01/12/2026), al final de cada pestaña. */}
         {!leccion ? <Colaboradoras onAbrirEnlace={(url) => onAccion?.({ app: 'web', url })} /> : null}
@@ -167,76 +181,88 @@ export default function Academy({ slug, onAbrirLeccion, onVolver, onCerrar, onAc
 /* ------------------------------------------------------------------ */
 /* Índice                                                               */
 /* ------------------------------------------------------------------ */
-/* Los mismos bloques y en el mismo orden que la pestaña Academy de la web del
-   móvil (07/12/2026): la tarjeta del libro, la fila del tutorial 3D y la
-   tarjeta de las lecciones por niveles, con «Ver todas las lecciones» y su
-   nota. */
-function Indice({ progreso, onAbrirLeccion, onExplicar, onTodas }) {
+/* El índice del boceto de Víctor del 28/12/2026, de arriba abajo: «Academy» y
+   cuántas lecciones hay; la tarjeta con foto de la primera lección; la fila
+   del tutorial 3D; «Tu recorrido», con una pestaña por nivel y sus lecciones;
+   y «Ver mi progreso», que se despliega aquí mismo (no abre la web). En la
+   app se entra siempre con cuenta (App.js no pinta ninguna pestaña sin ella):
+   por eso las filas no dicen «Sin cuenta» ni «Cuenta gratuita». */
+function Indice({ progreso, nivel, onNivel, onAbrirLeccion, onExplicar }) {
+  const [progresoAbierto, setProgresoAbierto] = useState(false);
   const leidas = PUBLICADAS.filter((l) => progreso.leidas.includes(l.slug)).length;
+  const primera = PUBLICADAS[0];
   return (
     <View>
-      {/* .movil-resumen: el libro, «RWAdar Academy» y cuántas llevas leídas. */}
-      <View style={e.libro} accessible
-        accessibilityLabel={`${leidas} de ${PUBLICADAS.length} lecciones leídas en este dispositivo`}>
-        <View style={e.libroIcono}><Icono nombre="academy" color={C.senal} tamano={24} /></View>
-        <View style={e.libroCuerpo}>
-          <Text style={e.miniEtiqueta}>RWAdar Academy</Text>
-          <Text style={e.libroTit} accessibilityRole="header">{`${leidas} de ${PUBLICADAS.length} lecciones leídas`}</Text>
-          {/* La web acaba con «Tu progreso se guarda en este navegador»; aquí, lo que vale en la app. */}
-          <Text style={e.libroTxt}>
-            {'Empieza viéndolo. Después, aprende qué compras, quién responde y qué condiciones tiene la salida.'}
-            {' '}
-            {NOTA_PROGRESO}
-          </Text>
-        </View>
+      <View style={e.cabIndice}>
+        <Text style={e.cabIndiceTit} accessibilityRole="header">Academy</Text>
+        <Text style={e.cabIndiceN}>{`${PUBLICADAS.length} lecciones`}</Text>
       </View>
 
-      {/* .movil-academy-extra: una fila de menú con «3D» y la flecha. */}
-      <View style={e.menu}>
-        <Pressable onPress={() => { tacto.abrir(); onExplicar(); }}
-          style={({ pressed }) => [e.menuFila, pressed && e.filaPulsada]}
-          accessibilityRole="button" accessibilityLabel="Empezar tutorial 3D"
-          accessibilityHint="Tutorial de Academy en cuatro pasos, también explicados en texto">
-          <View style={e.menuIcono}><Text style={e.menuIconoTxt}>3D</Text></View>
-          <View style={e.menuCuerpo}>
-            <Text style={e.menuTit}>Empezar tutorial 3D</Text>
-            <Text style={e.menuSub}>Lección en 3D: qué es tokenizar · Cuatro pasos, a tu ritmo</Text>
+      {/* La primera lección publicada, con sus datos de verdad. La foto va en un hueco
+          absoluto: suelta, en el móvil toma su tamaño original (23/12/2026). */}
+      {primera ? (
+        <View style={e.portada}>
+          <View pointerEvents="none" style={StyleSheet.absoluteFill}>
+            <Image source={FOTO_ACADEMY} style={e.portadaFoto} resizeMode="cover" accessible={false} />
           </View>
-          <Icono nombre="flecha" color={C.tx3} tamano={18} />
-        </Pressable>
-      </View>
+          <View pointerEvents="none" style={StyleSheet.absoluteFill}>
+            <Svg width="100%" height="100%" accessible={false}>
+              <Defs><LinearGradient id="veloIndiceAcademy" x1="0" y1="0" x2="1" y2="0">
+                <Stop offset="0" stopColor="#0B0A0A" stopOpacity="0.9" />
+                <Stop offset="0.55" stopColor="#0B0A0A" stopOpacity="0.68" />
+                <Stop offset="1" stopColor="#0B0A0A" stopOpacity="0.2" />
+              </LinearGradient></Defs>
+              <Rect x="0" y="0" width="100%" height="100%" fill="url(#veloIndiceAcademy)" />
+            </Svg>
+          </View>
+          <Text style={e.portadaAnte}>{'Lección'}{` ${dosCifras(primera.modulo)} · ${primera.minutos} min`}</Text>
+          <Text style={e.portadaTit} accessibilityRole="header" numberOfLines={4}>{tituloCorto(primera)}</Text>
+          <Pressable onPress={() => { tacto.abrir(); onAbrirLeccion(primera.slug); }}
+            style={({ pressed }) => [e.portadaBoton, pressed && e.verTodasPulsada]}
+            accessibilityRole="button"
+            accessibilityLabel={`Lección ${primera.modulo}: ${tituloCorto(primera)}. ${primera.minutos} minutos. Empezar gratis.`}>
+            <Text style={e.portadaBotonTxt}>Empezar gratis{' →'}</Text>
+          </Pressable>
+        </View>
+      ) : null}
 
-      {/* .academia-lecciones, como la ve quien ya entró con su cuenta: en la app siempre es así. */}
-      <View style={e.lecciones}>
-        <Text style={e.leccionesEtiqueta}>Lecciones desbloqueadas</Text>
-        <Text style={e.leccionesTit} accessibilityRole="header">{`${PUBLICADAS.length} de ${LECCIONES.length} lecciones disponibles`}</Text>
-        <Text style={e.leccionesTxt}>
-          Cada nivel responde a una pregunta. Ya puedes abrir todas las lecciones: un resumen de 30 segundos, un test corto y la fecha de la última revisión legal.
-        </Text>
+      {/* El tutorial de siempre (onExplicar), ahora en una fila: «Tutorial 3D» y sus pasos. */}
+      <Pressable onPress={() => { tacto.abrir(); onExplicar(); }}
+        style={({ pressed }) => [e.tutorial, pressed && e.tutorialPulsado]}
+        accessibilityRole="button" accessibilityLabel="Empezar tutorial 3D"
+        accessibilityHint="Tutorial de Academy en cuatro pasos, también explicados en texto">
+        <Svg width={16} height={16} viewBox="0 0 24 24" accessible={false}>
+          <Path d="M7 4.5v15l12.5-7.5z" fill="none" stroke={C.senal} strokeWidth={2.2} strokeLinejoin="round" />
+        </Svg>
+        <Text style={e.tutorialTit}>Tutorial 3D</Text>
+        <Text style={e.tutorialPasos}>{PASOS.length} pasos</Text>
+        <Icono nombre="flecha" color={C.tx2} tamano={16} />
+      </Pressable>
 
-        {NIVELES.map((n, k) => {
-          const lecciones = LECCIONES.filter((l) => l.nivel === n.id);
+      <Text style={e.recorridoTit} accessibilityRole="header">Tu recorrido</Text>
+      {/* Una pestaña por nivel; debajo, solo las lecciones del nivel elegido. */}
+      <View style={e.niveles} accessibilityRole="tablist" accessibilityLabel="Tu recorrido">
+        {NIVELES.map((n) => {
+          const elegido = n.id === nivel;
           return (
-            <View key={n.id} style={k > 0 ? e.nivelSiguiente : null}>
-              <Text style={e.nivelEtiqueta}>{`Nivel ${k + 1} · ${n.lema}`}</Text>
-              <Text style={e.nivelTit} accessibilityRole="header">{n.nombre}</Text>
-              <Text style={e.nivelPregunta}>{n.pregunta}</Text>
-              {lecciones.map((l) => (
-                <Fila key={l.slug} l={l} progreso={progreso} onPress={() => { tacto.abrir(); onAbrirLeccion(l.slug); }} />
-              ))}
-            </View>
+            <Pressable key={n.id} onPress={() => { if (!elegido) { tacto.eleccion(); onNivel(n.id); } }}
+              style={({ pressed }) => [e.nivelTab, elegido && e.nivelTabOn, pressed && !elegido && e.filaPulsada]}
+              accessibilityRole="tab" accessibilityState={{ selected: elegido }}>
+              <Text style={[e.nivelTxt, elegido && e.nivelTxtOn]} numberOfLines={1} adjustsFontSizeToFit minimumFontScale={0.8}>{n.nombre}</Text>
+            </Pressable>
           );
         })}
-
-        {/* En la web lleva a /academy/, la página con todas las lecciones: la app la abre en el navegador. */}
-        {onTodas ? (
-          <Pressable onPress={onTodas} style={({ pressed }) => [e.verTodas, pressed && e.verTodasPulsada]}
-            accessibilityRole="link">
-            <Text style={e.verTodasTxt}>Ver todas las lecciones{' ↗'}</Text>
-          </Pressable>
-        ) : null}
-        <Text style={e.leccionesNota}>Las lecciones son de texto. De momento no hay vídeos.</Text>
       </View>
+      <LeccionesNivel nivel={nivel} progreso={progreso} onAbrirLeccion={onAbrirLeccion} />
+
+      {/* El progreso de verdad, el de este dispositivo: se despliega aquí, sin salir de la app. */}
+      <Pressable onPress={() => { tacto.eleccion(); setProgresoAbierto(!progresoAbierto); }}
+        style={({ pressed }) => [e.verProgreso, pressed && e.verProgresoPulsado]}
+        accessibilityRole="button" accessibilityState={{ expanded: progresoAbierto }} accessibilityLabel="Ver mi progreso">
+        <Text style={e.verProgresoTxt}>Ver mi progreso</Text>
+        <Text noTraducir style={e.verProgresoTxt} accessibilityElementsHidden importantForAccessibility="no">{progresoAbierto ? '▴' : '▾'}</Text>
+      </Pressable>
+      {progresoAbierto ? <ProgresoIndice leidas={leidas} /> : null}
 
       {/* El aviso legal no está en la pestaña de la web (allí va en /academy/): la app lo conserva, al final. */}
       <View style={e.legalIndice}><AvisoLegal /></View>
@@ -244,9 +270,37 @@ function Indice({ progreso, onAbrirLeccion, onExplicar, onTodas }) {
   );
 }
 
-/* Una lección de la lista (.academia-lista): el número, el título y debajo
-   «Categoría · N min». Si ya la leíste o hiciste el test, se dice en verde: es
-   lo único que la web no enseña en esta lista y la app ya enseñaba. */
+/* Las lecciones de un nivel, en filas. */
+export function LeccionesNivel({ nivel, progreso, onAbrirLeccion }) {
+  return (
+    <View style={e.filas}>
+      {LECCIONES.filter((l) => l.nivel === nivel).map((l) => (
+        <Fila key={l.slug} l={l} progreso={progreso} onPress={() => { tacto.abrir(); onAbrirLeccion(l.slug); }} />
+      ))}
+    </View>
+  );
+}
+
+/* Lo que despliega «Ver mi progreso»: la barra y cuántas llevas leídas en este dispositivo. */
+export function ProgresoIndice({ leidas }) {
+  const total = PUBLICADAS.length;
+  const frase = `${leidas} de ${total} lecciones leídas en este dispositivo`;
+  return (
+    <View style={e.progreso} accessibilityLiveRegion="polite">
+      <View style={e.barra} accessible accessibilityRole="progressbar" accessibilityLabel={frase}
+        accessibilityValue={{ min: 0, max: total, now: leidas }}>
+        <View style={[e.barraLlena, { width: `${total ? Math.round((leidas / total) * 100) : 0}%` }]} />
+      </View>
+      {/* La barra ya lo dice a quien usa lector de pantalla: aquí no se repite. */}
+      <Text style={e.progresoTxt} accessibilityElementsHidden importantForAccessibility="no">{frase}</Text>
+      <Text style={e.progresoNota}>{NOTA_PROGRESO}</Text>
+    </View>
+  );
+}
+
+/* Una lección de la lista: la insignia con su número, el título corto en
+   negrita y debajo los minutos; si ya la leíste o hiciste el test, se dice en
+   verde. Una lección sin publicar dice «Próximamente» y no se puede pulsar. */
 function Fila({ l, progreso, onPress }) {
   const leida = progreso.leidas.includes(l.slug);
   const test = progreso.tests[l.slug];
@@ -254,22 +308,25 @@ function Fila({ l, progreso, onPress }) {
     : [leida ? '✓ Leída' : '', test ? `Test ${test.aciertos}/${test.total}` : ''].filter(Boolean).join(' · ');
   const contenido = (
     <>
-      <Text style={e.filaNum}>{String(l.modulo).padStart(2, '0')}</Text>
+      <View style={e.filaNum}><Text style={e.filaNumTxt}>{dosCifras(l.modulo)}</Text></View>
       <View style={e.filaCuerpo}>
-        <Text style={[e.filaTit, !l.publicado && e.filaTitPronto]}>{l.titulo}</Text>
-        <Text style={e.filaMeta}>{`${l.categoria} · ${l.minutos} min`}</Text>
-        {estado ? <Text style={[e.filaEstado, !l.publicado && e.filaEstadoPronto]}>{estado}</Text> : null}
+        <Text style={[e.filaTit, !l.publicado && e.filaTitPronto]}>{tituloCorto(l)}</Text>
+        <View style={e.filaDatos}>
+          <Text style={e.filaMeta}>{`${l.minutos} min`}</Text>
+          {estado ? <Text style={[e.filaEstado, !l.publicado && e.filaEstadoPronto]}>{estado}</Text> : null}
+        </View>
       </View>
     </>
   );
   if (!l.publicado) {
-    return <View style={e.fila} accessible accessibilityLabel={`Lección ${l.modulo}: ${l.titulo}. Próximamente`}>{contenido}</View>;
+    return <View style={e.fila} accessible accessibilityLabel={`Lección ${l.modulo}: ${tituloCorto(l)}. Próximamente`}>{contenido}</View>;
   }
   return (
     <Pressable onPress={onPress} style={({ pressed }) => [e.fila, pressed && e.filaPulsada]}
       accessibilityRole="button"
-      accessibilityLabel={`Lección ${l.modulo}: ${l.titulo}. ${l.minutos} minutos.${estado ? ` ${estado}.` : ''}`}>
+      accessibilityLabel={`Lección ${l.modulo}: ${tituloCorto(l)}. ${l.minutos} minutos.${estado ? ` ${estado}.` : ''}`}>
       {contenido}
+      <Icono nombre="flecha" color={C.tx2} tamano={16} />
     </Pressable>
   );
 }
@@ -717,59 +774,71 @@ const e = StyleSheet.create({
   cursiva: { fontFamily: F.cursiva },
   apagado: { color: C.tx3 },
 
-  /* ---- La pestaña, como la web del móvil (07/12/2026) ---- */
-  /* .movil-resumen: tarjeta con el libro a la izquierda. */
-  libro: {
-    flexDirection: 'row', alignItems: 'flex-start', gap: 13, padding: 18,
-    backgroundColor: C.s1, borderWidth: 1, borderColor: C.bd, borderRadius: R.l,
+  /* ---- El índice del boceto del 28/12/2026 ---- */
+  cabIndice: { flexDirection: 'row', alignItems: 'flex-end', justifyContent: 'space-between', gap: 12, marginBottom: 14 },
+  cabIndiceTit: { fontFamily: F.extra, fontSize: 34, lineHeight: 40, letterSpacing: -1, color: C.tx, flexShrink: 1 },
+  cabIndiceN: { fontFamily: F.media, fontSize: 14.5, lineHeight: 20, color: C.tx2, paddingBottom: 6 },
+  /* La tarjeta de la primera lección: foto, velo y el texto encima. */
+  portada: {
+    minHeight: 184, padding: 18, borderRadius: R.l, overflow: 'hidden', justifyContent: 'center',
+    borderWidth: 1, borderColor: C.linea2, backgroundColor: C.s2,
   },
-  libroIcono: { width: 48, height: 48, borderRadius: R.m, backgroundColor: C.senalT, alignItems: 'center', justifyContent: 'center' },
-  libroCuerpo: { flex: 1, minWidth: 0 },
-  miniEtiqueta: { ...T.etiqueta, color: C.tx3, marginBottom: 3 },
-  libroTit: { fontFamily: F.negrita, fontSize: 17.5, lineHeight: 22, letterSpacing: -0.35, color: C.tx },
-  libroTxt: { fontFamily: F.regular, fontSize: 13.5, lineHeight: 20.5, color: C.tx2, marginTop: 5 },
-  /* .movil-menu y .movil-menu-fila: la fila del tutorial 3D. */
-  menu: {
-    marginTop: 14, backgroundColor: C.s1, borderWidth: 1, borderColor: C.bd, borderRadius: R.l, overflow: 'hidden',
+  portadaFoto: { width: '100%', height: '100%' },
+  portadaAnte: { fontFamily: F.negrita, fontSize: 11.5, lineHeight: 16, letterSpacing: 0.7, textTransform: 'uppercase', color: C.senal },
+  portadaTit: { fontFamily: F.extra, fontSize: 22, lineHeight: 26, letterSpacing: -0.5, color: C.tx, marginTop: 8, maxWidth: '76%' },
+  portadaBoton: {
+    alignSelf: 'flex-start', minHeight: UI.boton, borderRadius: R.p, backgroundColor: C.senal,
+    alignItems: 'center', justifyContent: 'center', paddingHorizontal: 20, marginTop: 16,
   },
-  menuFila: { minHeight: 70, flexDirection: 'row', alignItems: 'center', gap: 10, paddingHorizontal: 14, paddingVertical: 11 },
-  menuIcono: { width: 40, height: 40, borderRadius: R.m, backgroundColor: C.ton, alignItems: 'center', justifyContent: 'center' },
-  menuIconoTxt: { fontFamily: F.semi, fontSize: 13.5, lineHeight: 18, color: C.senal },
-  menuCuerpo: { flex: 1, minWidth: 0 },
-  menuTit: { fontFamily: F.negrita, fontSize: 14.5, lineHeight: 18, color: C.tx },
-  menuSub: { fontFamily: F.regular, fontSize: 12, lineHeight: 16, color: C.tx3, marginTop: 3 },
+  portadaBotonTxt: { fontFamily: F.negrita, fontSize: 15, lineHeight: 20, color: C.enSenal },
+  /* La fila del tutorial 3D. */
+  tutorial: {
+    marginTop: 12, minHeight: 58, flexDirection: 'row', alignItems: 'center', gap: 9, paddingHorizontal: 18, paddingVertical: 12,
+    borderRadius: R.l, borderWidth: 1, borderColor: C.linea2, backgroundColor: C.s1,
+  },
+  tutorialPulsado: { backgroundColor: C.s2 },
+  tutorialTit: { flex: 1, minWidth: 0, fontFamily: F.negrita, fontSize: 15.5, lineHeight: 20, color: C.senal },
+  tutorialPasos: { fontFamily: F.media, fontSize: 14, lineHeight: 20, color: C.tx2 },
+  recorridoTit: { ...T.seccion, color: C.tx, marginTop: 28, marginBottom: 12 },
+  /* Las tres pestañas de nivel: caben a 320 px (tres partes iguales, la letra se encoge si hace falta). */
+  niveles: { flexDirection: 'row', gap: 4, padding: 4, borderRadius: 18, backgroundColor: C.s1, borderWidth: 1, borderColor: C.bd },
+  nivelTab: {
+    flex: 1, minWidth: 0, minHeight: 44, borderRadius: R.m, alignItems: 'center', justifyContent: 'center', paddingHorizontal: 2,
+    borderWidth: 1, borderColor: 'transparent',
+  },
+  nivelTabOn: { backgroundColor: '#13211A', borderColor: '#2C4A3A' },
+  nivelTxt: { fontFamily: F.semi, fontSize: 13.5, lineHeight: 18, color: C.tx2, textAlign: 'center' },
+  nivelTxtOn: { fontFamily: F.negrita, color: C.senal },
   filaPulsada: { backgroundColor: C.ton },
-  /* .academia-lecciones dentro de la pestaña: una sola tarjeta con los tres niveles. */
-  lecciones: {
-    marginTop: 14, padding: 16, backgroundColor: C.s1, borderWidth: 1, borderColor: C.bd, borderRadius: R.l,
-  },
-  leccionesEtiqueta: { ...T.etiqueta, color: C.tx3, marginBottom: 8 },
-  leccionesTit: { fontFamily: F.negrita, fontSize: 17.5, lineHeight: 22, letterSpacing: -0.35, color: C.tx },
-  leccionesTxt: { fontFamily: F.regular, fontSize: 14, lineHeight: 21.5, color: C.tx2, marginTop: 7, marginBottom: 18 },
-  nivelSiguiente: { marginTop: 24 },
-  nivelEtiqueta: { ...T.etiqueta, color: C.tx3 },
-  nivelTit: { fontFamily: F.negrita, fontSize: 17, lineHeight: 26, letterSpacing: -0.34, color: C.tx, marginTop: 5, marginBottom: 3 },
-  nivelPregunta: { fontFamily: F.regular, fontSize: 13.5, lineHeight: 18.5, color: C.tx2, marginBottom: 12 },
-  /* .academia-lista: filas separadas por una línea, número a la izquierda. */
+  /* Las lecciones del nivel: insignia con el número, título y minutos, y la flecha. */
+  filas: { marginTop: 4 },
   fila: {
-    minHeight: 52, flexDirection: 'row', alignItems: 'flex-start', gap: 8, paddingVertical: 12,
-    borderTopWidth: 1, borderTopColor: C.bd,
+    minHeight: 68, flexDirection: 'row', alignItems: 'center', gap: 12, paddingVertical: 13, paddingHorizontal: 2,
+    borderBottomWidth: 1, borderBottomColor: C.linea,
   },
-  filaNum: { width: 26, fontFamily: F.semi, fontSize: 13, lineHeight: 18, fontVariant: ['tabular-nums'], color: C.tx3 },
+  filaNum: { width: 38, height: 38, borderRadius: 12, backgroundColor: '#13211A', alignItems: 'center', justifyContent: 'center' },
+  filaNumTxt: { fontFamily: F.negrita, fontSize: 14, lineHeight: 18, fontVariant: ['tabular-nums'], color: C.senal },
   filaCuerpo: { flex: 1, minWidth: 0 },
-  filaTit: { fontFamily: F.semi, fontSize: 13.5, lineHeight: 17.5, color: C.tx },
+  filaTit: { fontFamily: F.negrita, fontSize: 15, lineHeight: 20, color: C.tx },
   filaTitPronto: { color: C.tx2 },
-  filaMeta: { ...T.etiqueta, color: C.tx3, marginTop: 3 },
-  filaEstado: { ...T.etiqueta, color: C.senal, marginTop: 3 },
+  filaDatos: { flexDirection: 'row', flexWrap: 'wrap', columnGap: 8, marginTop: 3 },
+  filaMeta: { fontFamily: F.regular, fontSize: 13, lineHeight: 18, color: C.tx3 },
+  filaEstado: { fontFamily: F.semi, fontSize: 13, lineHeight: 18, color: C.senal },
   filaEstadoPronto: { color: C.aviso },
-  /* .academia-ver-todo: el botón verde a todo el ancho. */
-  verTodas: {
-    marginTop: 16, minHeight: UI.boton, borderRadius: R.m, backgroundColor: C.senal,
-    alignItems: 'center', justifyContent: 'center', paddingHorizontal: 20,
+  /* «Ver mi progreso»: un enlace centrado que despliega la barra y la cuenta. */
+  verProgreso: {
+    alignSelf: 'center', minHeight: UI.tactil, flexDirection: 'row', alignItems: 'center', gap: 7,
+    paddingHorizontal: 18, marginTop: 10, borderRadius: R.m,
   },
+  verProgresoPulsado: { backgroundColor: C.senalT },
+  verProgresoTxt: { fontFamily: F.negrita, fontSize: 15, lineHeight: 20, color: C.senal },
+  progreso: { marginTop: 6, padding: 16, borderRadius: R.l, borderWidth: 1, borderColor: C.linea2, backgroundColor: C.s1 },
+  barra: { height: 8, borderRadius: 4, backgroundColor: C.ton2, overflow: 'hidden' },
+  barraLlena: { height: 8, borderRadius: 4, backgroundColor: C.senal },
+  progresoTxt: { fontFamily: F.semi, fontSize: 14.5, lineHeight: 20, color: C.tx, marginTop: 12 },
+  progresoNota: { fontFamily: F.regular, fontSize: 12.5, lineHeight: 18.5, color: C.tx3, marginTop: 6 },
+  /* El verde pulsado de los botones verdes (lo usa también el resumen del test). */
   verTodasPulsada: { backgroundColor: C.senalP },
-  verTodasTxt: { fontFamily: F.semi, fontSize: 15, lineHeight: 18, color: C.enSenal, textAlign: 'center' },
-  leccionesNota: { fontFamily: F.regular, fontSize: 12, lineHeight: 18.5, color: C.tx3, marginTop: 14 },
 
   meta: { flexDirection: 'row', flexWrap: 'wrap', gap: 8, marginBottom: 10 },
   dato: { backgroundColor: C.sup, borderWidth: 1, borderColor: C.linea, borderRadius: R.m, paddingHorizontal: 10, paddingVertical: 7 },

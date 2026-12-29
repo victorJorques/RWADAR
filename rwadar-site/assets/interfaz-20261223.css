@@ -658,6 +658,41 @@ body::before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;ba
 .x-pf>.x-int::after{content:"";position:absolute;left:4px;top:4px;width:24px;height:24px;border-radius:50%;background:var(--x-tx);transition:transform .2s}
 .x-pf[aria-pressed=true]>.x-int{background:var(--x-verde)}.x-pf[aria-pressed=true]>.x-int::after{background:#04120B;transform:translateX(22px)}
 .x-pf-b{max-width:none}
+/* Perfil como el boceto de Víctor del 28/12/2026: tarjeta verde con el radar de la marca y las tres cifras en una
+   fila con divisores, los botones de la cuenta justo debajo y «Preferencias» con un icono por fila. «Cómo lo ves» y
+   lo que sigue no cambian: por eso todo cuelga de .x-pf-hero, .x-pf-b y .x-perfil. */
+.x-pf-hero{padding:26px 24px 20px;background:radial-gradient(380px 250px at 96% 0,rgba(37,227,154,.2),transparent 70%),linear-gradient(160deg,#173427,#11241B 62%,#0F1F18)}
+.x-pf-cab{display:flex;align-items:flex-start;justify-content:space-between;gap:14px}
+.x-pf-cab>div{flex:1;min-width:0}
+.x-pf-hero .x-ante{margin:2px 0 8px;font-size:.8125rem;font-weight:800}
+.x-pf-hero .x-sub{max-width:22em;margin:6px 0 0;font-size:.9375rem;line-height:1.45}
+.x-pf-radar{flex:none;width:88px;height:88px}
+.x-pf-cifras{gap:0;margin:18px 0 0;padding:16px 0 0;border-top:1px solid rgba(255,255,255,.14)}
+.x-pf-cifras li{padding:2px 6px;border:0;border-left:1px solid rgba(255,255,255,.14);border-radius:0;background:none;text-align:center}
+.x-pf-cifras li:first-child{border-left:0}
+.x-pf-cifras b{color:var(--x-verde);font-size:1.75rem;letter-spacing:-.02em}
+.x-pf-cifras small{display:block;margin-top:5px;font-size:.8125rem}
+.x-pf-b{gap:12px;margin:14px 0 0}
+.x-pf-b .x-b,.x-pf-b .x-b2{min-height:54px;border-radius:999px;font-size:1rem;font-weight:800;white-space:nowrap}
+.x-pf-b .x-b{flex:3 1 auto}
+.x-pf-b .x-b2{flex:1 1 auto;padding-inline:30px;border-color:#4A4740;background:var(--x-cara)}
+.x-pf-b .x-b2:disabled{color:var(--x-tx2);cursor:default}.x-pf-b .x-b2:disabled:hover{border-color:#4A4740;color:var(--x-tx2)}
+.x-pf-tit{margin:26px 2px 12px;color:var(--x-tx);font:800 1.375rem/1.25 var(--x-letra);letter-spacing:-.025em}
+.x-perfil{margin:0 0 16px}
+.x-perfil .x-pf{gap:14px;min-height:74px;padding:14px 18px;border-bottom:0}
+.x-perfil .x-pf+.x-pf::before{content:"";position:absolute;left:18px;right:18px;top:0;height:1px;background:var(--x-linea)}
+.x-perfil :is(button,a).x-pf:focus-visible{outline-offset:-4px;border-radius:22px}
+.x-pf-ico{display:grid;place-items:center;flex:none;width:24px;color:var(--x-verde)}
+.x-perfil .x-pf>.x-pf-tx{display:block;flex:1;min-width:0;margin-left:0;color:var(--x-tx);font-size:inherit;font-weight:400;white-space:normal}
+.x-perfil .x-pf b{font-size:1rem;font-weight:800;letter-spacing:-.01em}
+.x-perfil .x-pf small{font-size:.8125rem}
+.x-perfil .x-pf>:last-child:not(.x-pf-tx){flex:0 1 auto;max-width:54%;color:var(--x-tx);font-size:.9375rem;font-weight:500;text-align:right;white-space:normal}
+.x-perfil .x-idioma{gap:4px;padding:0;border:0}
+.x-perfil .x-idioma button{min-width:48px;min-height:44px;padding:0 8px;border:1px solid transparent;border-radius:14px;font-size:.9375rem;line-height:42px}
+.x-perfil .x-idioma [aria-pressed=true]{border-color:#2C4A3A;background:#173427;color:var(--x-verde)}
+@media (min-width:768px){.x-pf-hero{padding:30px 30px 24px}.x-pf-radar{width:104px;height:104px}.x-pf-cifras b{font-size:2rem}}
+@media (max-width:374px){.x-pf-hero{padding:22px 16px 16px}.x-pf-radar{width:68px;height:68px}.x-pf-cifras li{padding:2px 4px}.x-pf-cifras small{font-size:.75rem}
+  .x-pf-b{gap:8px}.x-pf-b .x-b,.x-pf-b .x-b2{font-size:.9375rem}.x-pf-b .x-b{padding-inline:12px}.x-pf-b .x-b2{padding-inline:18px}.x-perfil .x-pf{gap:11px;padding:14px}.x-perfil .x-pf+.x-pf::before{left:14px;right:14px}}
 html.ver-letra{font-size:112.5%}
 html.ver-contraste{--x-tx2:#E8E2D8;--x-tx3:#D8D0C4;--x-linea:#5B564E}
 html.ver-quieto :is(*,*::before,*::after){animation:none!important;transition:none!important;scroll-behavior:auto!important}
@@ -757,16 +792,99 @@ html.ver-quieto :is(*,*::before,*::after){animation:none!important;transition:no
 .x-compr input{flex:none;width:22px;height:22px;margin:0;accent-color:var(--x-verde)}
 .x-atajos{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));max-width:460px}.x-atajos .x-b2{padding-inline:10px;text-align:center}
 #movilPanelRadar>.x-juzgar{width:min(1140px,calc(100% - 28px));margin:22px auto}.x-juzgar ol{display:grid;gap:9px;margin:14px 0 18px;padding-left:22px;color:var(--x-tx2);font-size:.9375rem;line-height:1.5}.x-juzgar ol b{color:var(--x-tx)}
-.ac-hero{position:relative;isolation:isolate;overflow:hidden;margin-top:20px;padding:150px 22px 20px;border:1px solid #33302B;border-radius:30px}
-.ac-hero>img{position:absolute;inset:0;z-index:-2;width:100%;height:100%;object-fit:cover;object-position:50% 22%}
-.ac-hero::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(11,10,10,.05),rgba(11,10,10,.62) 46%,rgba(11,10,10,.95))}
-@media (min-width:768px){.ac-hero{padding:56px 40px}.ac-hero::after{background:linear-gradient(90deg,rgba(11,10,10,.92),rgba(11,10,10,.6) 52%,rgba(11,10,10,.12))}}
+/* ==== 28/12/2026: la portada de la Academy (/academy/) como el boceto de Víctor («actualízalo así»): «Academy» y el número de
+   lecciones, la primera lección en una tarjeta con foto, el tutorial 3D en una fila y «Tu recorrido», con una pestaña por nivel
+   y las lecciones en filas. Todo cuelga de .ac-inicio y de .ac-ini-* / .ac-rec-* / .ac-prog (antes, .ac-hero). ==== */
+.ac-inicio .ac-ini-cab{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:4px 16px;max-width:none;padding:22px 0 14px}
+.ac-ini-cab h1{max-width:none;margin:0;color:var(--x-tx);font:800 clamp(2.125rem,4vw,2.75rem)/1.06 var(--x-letra);letter-spacing:-.035em}
+.ac-ini-n{margin:0;color:var(--x-tx2);font-size:.9375rem;line-height:1.3;white-space:nowrap}
+.ac-ini-cab .ac-confirmada{flex:1 0 100%;order:-1}
+.ac-ini-hero{position:relative;isolation:isolate;display:flex;flex-direction:column;align-items:flex-start;justify-content:center;min-height:262px;overflow:hidden;padding:26px 24px;border:1px solid #33302B;border-radius:28px;box-shadow:var(--x-sombra)}
+.ac-ini-hero>img{position:absolute;inset:0;z-index:-2;width:100%;max-width:none;height:100%;object-fit:cover;object-position:62% 24%}
+.ac-ini-hero::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(11,10,10,.93),rgba(11,10,10,.74) 44%,rgba(11,10,10,.2)),linear-gradient(0deg,rgba(11,10,10,.5),rgba(11,10,10,0) 60%)}
+.ac-ini-sobre{margin:0 0 10px;color:var(--x-verde);font-size:.8125rem;font-weight:800;letter-spacing:.05em;line-height:1.35;text-transform:uppercase}
+.ac-ini-hero h2{max-width:11.5em;margin:0 0 20px;color:#fff;font:800 clamp(1.5rem,2.6vw,1.9375rem)/1.14 var(--x-letra);letter-spacing:-.03em;text-wrap:balance}
+.ac-ini-hero .ac-ini-ir{min-height:50px;padding:13px 24px;font-size:1rem;text-decoration:none}
+.ac-ini-tut{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:62px;margin:14px 0 0;padding:14px 22px;border:1px solid var(--x-linea);border-radius:22px;background:var(--x-cara);color:var(--x-tx2);font-size:.9375rem;line-height:1.3;text-decoration:none;transition:border-color .2s}
+.ac-ini-tut:hover{border-color:var(--x-verde);color:var(--x-tx2)}
+.ac-ini-tut b{display:inline-flex;align-items:center;gap:8px;min-width:0;color:var(--x-verde);font-size:1.0625rem;font-weight:800}
+.ac-ini-tut svg{flex:none}
+.ac-ini-tut-n{display:inline-flex;align-items:center;gap:10px;flex:none;white-space:nowrap}
+.ac-ini-tut-n::after,.ac-rec-fl::before,.ac-prog summary::after{content:"";width:7px;height:7px;border:solid currentColor;border-width:1.75px 1.75px 0 0;rotate:45deg;flex:none}
+.ac-rec{margin:26px 0 0}
+.ac-rec-cab{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:4px 12px;margin:0 0 12px}
+.ac-rec-cab h2{margin:0;color:var(--x-tx);font:800 1.375rem/1.2 var(--x-letra);letter-spacing:-.025em}
+.ac-rec-abierto{margin:0;color:var(--x-verde);font-size:.8125rem;font-weight:700;line-height:1.3}
+.ac-rec-pest{display:flex;gap:4px;margin:0 0 4px;padding:5px;border-radius:20px;background:var(--x-sup)}
+.ac-rec-pest [role=tab]{flex:1 1 0;min-width:0;min-height:48px;padding:8px 4px;border:1px solid transparent;border-radius:15px;background:none;color:var(--x-tx2);font:700 .9375rem/1.2 var(--x-letra);cursor:pointer;transition:color .2s,background .2s,border-color .2s}
+.ac-rec-pest [role=tab]:hover{color:var(--x-tx)}
+.ac-rec-pest [role=tab][aria-selected=true]{border-color:rgba(37,227,154,.4);background:#143024;color:var(--x-verde)}
+.ac-rec-pest [role=tab]:focus-visible{outline:2px solid var(--x-verde);outline-offset:2px;border-radius:15px}
+.ac-rec-nivel{margin:20px 0 0;color:var(--x-tx2);font:700 .8125rem/1.3 var(--x-letra);letter-spacing:.05em;text-transform:uppercase}
+/* /academy/#intermedio: el panel se queda bajo la cabecera fija, «Tu recorrido» y las pestañas. */
+.ac-rec-panel{scroll-margin-top:200px}
+.ac-rec-lista{margin:0;padding:0;list-style:none}
+.ac-rec-lista li{margin:0;border-bottom:1px solid var(--x-linea)}
+.ac-rec-fila{display:grid;grid-template-columns:44px minmax(0,1fr) 12px;align-items:center;gap:14px;min-height:78px;padding:14px 6px 14px 2px;color:var(--x-tx);text-decoration:none}
+.ac-rec-num{display:grid;place-items:center;width:44px;height:44px;border-radius:13px;background:var(--x-tinte);color:var(--x-verde);font-size:1rem;font-weight:800;line-height:1}
+.ac-rec-txt{min-width:0}
+.ac-rec-txt b{display:block;color:var(--x-tx);font-size:.9375rem;font-weight:700;line-height:1.3;text-wrap:balance;transition:color .2s}
+.ac-rec-txt small{display:block;margin-top:3px;color:var(--x-tx2);font-size:.875rem;line-height:1.4}
+.ac-rec-txt small span+span::before{content:"·";margin:0 .4em;color:var(--x-tx2);font-weight:400}
+.ac-rec-fl{display:grid;place-items:center;color:var(--x-tx2)}
+a.ac-rec-fila:hover b,a.ac-rec-fila:hover .ac-rec-fl{color:var(--x-verde)}
+.ac-rec-fila:focus-visible{outline:2px solid var(--x-verde);outline-offset:-2px;border-radius:14px}
+.ac-rec-fila.hecha .ac-rec-num{background:var(--x-verde);color:#04120B}
+.ac-rec-leida{color:var(--x-verde);font-weight:700}
+.ac-rec-pronto .ac-rec-num,.ac-rec-pronto b{color:var(--x-tx3)}.ac-rec-pronto small{color:var(--x-ambar)}
+.ac-prog{margin:8px 0 0;text-align:center}
+.ac-prog summary{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:48px;padding:10px 18px;border-radius:999px;color:var(--x-verde);font-size:1rem;font-weight:800;line-height:1.2;cursor:pointer;list-style:none}
+.ac-prog summary::-webkit-details-marker{display:none}
+.ac-prog summary::after{margin-top:-4px;rotate:135deg;transition:rotate .2s}
+.ac-prog[open] summary::after{margin-top:4px;rotate:-45deg}
+.ac-prog summary:hover{color:#5DF0B8}
+.ac-prog summary:focus-visible{outline:2px solid var(--x-verde);outline-offset:2px;border-radius:999px}
+.ac-prog-caja{max-width:560px;margin:4px auto 0;padding:18px 20px;border:1px solid var(--x-linea);border-radius:20px;background:var(--x-cara);text-align:left}
+.ac-prog-caja .x-prog{margin-top:0}
+.ac-prog-caja p{margin:0;color:var(--x-tx2);font-size:.875rem;line-height:1.5}
+.ac-prog-caja .x-prog-t{color:var(--x-tx);font-weight:600}
+.ac-prog-caja .ac-prog-nota{margin-top:6px}
+.ac-inicio .candado-capa{margin:22px 0 0}
+.ac-inicio .candado-caja{max-width:none}
+.ac-inicio .ac-nota{margin-top:26px}
+/* Mientras llega el script (un instante), el hueco de las pestañas ya está y solo se ve el primer nivel: nada salta al
+   ponerlas. Si el script no llega, a los 4 s se ven los tres niveles seguidos, como sin JavaScript. */
+@keyframes ac-rec-espera{from{max-height:0;margin:0;overflow:hidden;visibility:hidden}}
+@keyframes ac-rec-hueco{from{margin-bottom:74px}}
+@media (scripting:enabled){
+  .ac-rec:not([data-pestanas]) :is(.ac-rec-nivel,.ac-rec-panel~.ac-rec-panel){animation:ac-rec-espera 4s step-end}
+  .ac-rec:not([data-pestanas]) .ac-rec-cab{animation:ac-rec-hueco 4s step-end}
+}
+@media (max-width:359px){
+  .ac-rec-pest [role=tab]{font-size:.8125rem;padding-inline:2px}
+  .ac-ini-hero{padding:22px 18px}.ac-ini-tut{padding-inline:16px}.ac-rec-fila{gap:11px}
+}
+@media (min-width:960px){
+  .ac-inicio{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);column-gap:30px;align-items:start}
+  .ac-inicio>*{grid-column:1/-1}
+  .ac-inicio>.ac-ini-izq{grid-column:1}
+  .ac-inicio>.candado{display:contents}
+  .ac-inicio>.ac-rec,.ac-inicio .candado-contenido{grid-column:2;margin:0}
+  .ac-inicio .ac-rec{margin:0}
+  .ac-inicio .ac-ini-cab{padding:34px 0 18px}
+  .ac-ini-hero{min-height:318px;padding:34px}
+  .ac-rec-txt b{font-size:1rem}
+  /* El recuadro de la cuenta, a lo ancho bajo las dos columnas: el texto a la izquierda y sus dos botones a la derecha. */
+  .ac-inicio .candado-capa{grid-column:1/-1;margin-top:26px}
+  .ac-inicio .candado-caja{grid-template-columns:44px minmax(0,1fr) auto;align-items:center;padding:22px 26px}
+  .ac-inicio .candado-caja>.candado-acciones{grid-column:3;grid-row:1/span 4;align-self:center;flex-wrap:nowrap}
+  .ac-inicio .candado .candado-tit{margin-bottom:4px}.ac-inicio .candado .candado-txt{margin-bottom:0}
+}
 .x-nt-fin{text-align:center}
 
 /* El barrido gira: sus esquinas no pueden ensanchar la página. */
 .x-radar{overflow:hidden}
 @media (max-width:767px){#tokenizacion .mk-tit{font-size:1.3125rem}}
-.ac-portada .ac-hero{max-width:none}
 /* En el móvil, la cotización de Inicio: la línea baja a su propia fila y los textos tienen sitio. */
 @media (max-width:480px){.mk--inicio .mk-ct{grid-template-columns:minmax(0,1fr) auto}.mk--inicio .mk-ct .mk-mini-svg{grid-row:2;grid-column:1/-1;width:100%}}
 /* 25/12/2026: con la campana a la vista (hay avisos de hoy), la cabecera del móvil cede en el nombre del país y no ensancha la página. */

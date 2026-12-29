@@ -6829,7 +6829,10 @@ const Cuenta = (function(){
  function pintaMovil(){
   /* Solo la tarjeta «Tu perfil». Empresas y ofertas guardadas las pinta
      Movil desde Favoritos, haya o no cuenta. */
-  const titulo=$('movilPerfilTitulo'),texto=$('movilSiguiendoTexto'),accion=$('movilCuentaAccion');
+  const titulo=$('movilPerfilTitulo'),texto=$('movilSiguiendoTexto'),accion=$('movilCuentaAccion'),modo=$('perfilModo');
+  /* La sobrelínea de Perfil (28/12/2026) dice lo que es verdad: «Modo visitante» sin sesión confirmada (también con
+     las cuentas en pausa) y «Tu cuenta» con ella. */
+  if(modo)modo.textContent=SERVICIOS_USUARIO_DISPONIBLES&&identidadConfirmada&&ses?'Tu cuenta':'Modo visitante';
   if(!SERVICIOS_USUARIO_DISPONIBLES){
    if(texto)texto.textContent='Las cuentas llegarán pronto. Mientras tanto, lo que guardas se queda en este navegador.';
    if(accion){accion.textContent='Cuentas en pausa';accion.disabled=true;}
@@ -6840,7 +6843,7 @@ const Cuenta = (function(){
    ?((perfil&&perfil.nombre)||(ses.correo||'').split('@')[0]||'Tu cuenta'):'Mis inversiones';
   if(titulo){if(identidadConfirmada&&ses){titulo.setAttribute('translate','no');titulo.setAttribute('lang','es');}else{titulo.removeAttribute('translate');titulo.removeAttribute('lang');}}
   if(texto)texto.textContent=identidadConfirmada
-   ?'Tu país, tus avisos, lo que guardas y tu registro de inversiones.':'Tu país, tus avisos y lo que guardas. Puedes usar RWAdar sin cuenta.';
+   ?'Tu país, tus avisos, lo que guardas y tu registro de inversiones.':'Tus guardados se quedan en este navegador.';
   /* El HTML nace con el botón desactivado (pausa); al abrir cuentas hay que
      habilitarlo aquí o en el móvil no habría forma de entrar. */
   if(accion){accion.disabled=false;accion.textContent=identidadConfirmada?'Ver mi cuenta':'Entrar';}

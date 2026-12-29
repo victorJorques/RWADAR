@@ -351,9 +351,11 @@ function seccionesPerfil() {
     useEffect() {}, useRef: inicial => ({ current: inicial }),
     StyleSheet: { create: (s) => s }, T: tema.T, C: colores, USUARIO_LOCAL: true,
     iniciales: (nombre) => String(nombre).slice(0, 2).toUpperCase(), COLOR_CATEGORIA: {},
+    tacto: { abrir() {}, eleccion() {} },
   };
   for (const nombre of ['View', 'Text', 'ScrollView', 'RefreshControl', 'Pressable', 'Marca', 'Icono',
-    'Cuenta', 'GrupoMenu', 'FilaMenu', 'SelectorCabecera', 'BotonCampana', 'MisInversiones', 'PanelAvisos', 'SafeAreaView', 'ActivityIndicator', 'Colabora', 'Colaboradoras']) entorno[nombre] = nombre;
+    'Cuenta', 'GrupoMenu', 'FilaMenu', 'SelectorCabecera', 'BotonCampana', 'MisInversiones', 'PanelAvisos', 'SafeAreaView', 'ActivityIndicator', 'Colabora', 'Colaboradoras',
+    'CabeceraPerfil', 'PreferenciasPerfil']) entorno[nombre] = nombre;
   return new Function(...Object.keys(entorno), `${js}; return { PantallaPerfil, Cabecera, PreparandoAcceso, e };`)(...Object.values(entorno));
 }
 
@@ -367,57 +369,68 @@ function hijosPerfil(perfil) {
 const sesionPerfil = { disponible: true, estado: 'autenticada',
   usuario: { id: 'usuaria-local', correo: 'ana@ejemplo.test' }, perfil: { nombre: 'Ana' } };
 
-test('Perfil sin sesión: el formulario de la cuenta y, después, «Tu lista» con el paso a Guardados (23/12/2026)', () => {
+test('Perfil sin sesión: la tarjeta, el formulario de la cuenta y, después, «Preferencias» (28/12/2026)', () => {
   const ui = seccionesPerfil();
   const hijos = hijosPerfil(ui.PantallaPerfil({ cuenta: {}, estadoCuenta: { disponible: true }, seguidas: [], ofertasGuardadas: [] }));
-  const posicionCuenta = hijos.findIndex((n) => n.type === 'Cuenta');
-  assert.ok(posicionCuenta >= 0);
-  assert.equal(hijos[posicionCuenta + 1].props.titulo, 'Tu lista');
+  // Sin sesión no se dice «Tu cuenta» ni se enseña un nombre.
+  assert.equal(hijos[0].type, 'CabeceraPerfil');
+  assert.equal(hijos[0].props.sobrelinea, 'Tu perfil'); assert.equal(hijos[0].props.nombre, '');
+  const posicionCuenta = hijos.findIndex((n) => nodos(n).some((h) => h.type === 'Cuenta'));
+  assert.equal(posicionCuenta, 1, 'el formulario de entrar, justo debajo de la tarjeta');
+  assert.equal(hijos[posicionCuenta + 1].type, 'PreferenciasPerfil');
+  assert.equal(nodos(hijos).some((n) => n.type === 'Pressable' && n.props.accessibilityLabel === 'Ver mis inversiones'), false);
   assert.equal(ui.e.grupoSeccion.marginTop, 26, 'cada grupo se separa por arriba, como .movil-menu-grupo');
 });
 
-test('Perfil con sesión: tarjeta «Tu perfil», «Ver mis inversiones» y los grupos en el orden de la web del móvil', () => {
+test('Perfil con sesión: la tarjeta del boceto del 28/12, «Ver mis inversiones», «Preferencias» y, debajo, los grupos de siempre', () => {
   const ui = seccionesPerfil();
-  const perfil = ui.PantallaPerfil({ cuenta: {}, estadoCuenta: sesionPerfil,
+  const catalogo = [{ slug: 'o1', coleccion: 'principales' }, { slug: 'o2', coleccion: 'principales' }, { slug: 'r1', coleccion: 'secundario' }];
+  let enGuardados = 0;
+  const perfil = ui.PantallaPerfil({ cuenta: {}, estadoCuenta: sesionPerfil, ofertas: catalogo, catalogoCaducado: false,
     seguidas: [{ slug: 'uno', nombre: 'Empresa Uno', categoria: 'Inmobiliario', region: 'España' }],
     ofertasGuardadas: [{ slug: 'o1', titulo: 'Oferta Uno', plataformaNombre: 'Empresa Uno', categoria: 'Inmobiliario' },
-      { slug: 'o2', titulo: 'Oferta Dos', plataformaNombre: 'Empresa Dos' }] });
+      { slug: 'o2', titulo: 'Oferta Dos', plataformaNombre: 'Empresa Dos' }], onGuardados: () => { enGuardados++; } });
   const hijos = hijosPerfil(perfil);
-  // 1. La tarjeta: rótulo, el nombre tal cual (es un dato), la frase de la web y los guardados.
+  // 1. La tarjeta verde: en la app se entra siempre con cuenta («Tu cuenta», no «Modo visitante»), el nombre
+  //    tal cual (es un dato), una frase cierta (lo guardado vive en el dispositivo) y las cifras de verdad.
   const tarjeta = hijos[0];
-  assert.equal(tarjeta.type, 'View');
-  assert.match(texto(tarjeta), /Tu perfil/);
-  assert.match(texto(tarjeta), /Tu registro manual de compras, valoraciones y cobros, compartido entre la web y la app con tu cuenta\./);
-  const nombre = nodos(tarjeta).find((n) => n.type === 'Text' && texto(n) === 'Ana');
-  assert.equal(nombre.props.noTraducir, true); assert.equal(nombre.props.accessibilityRole, 'header');
-  const cifra = nodos(tarjeta).find((n) => n.type === 'Text' && (n.children || []).includes(3));
-  assert.ok(cifra, 'la tarjeta cuenta 1 empresa + 2 ofertas guardadas');
-  assert.match(texto(tarjeta), /Guardados/);
-  // 2. El botón verde.
+  assert.equal(tarjeta.type, 'CabeceraPerfil');
+  assert.equal(tarjeta.props.sobrelinea, 'Tu cuenta');
+  assert.equal(tarjeta.props.nombre, 'Ana');
+  assert.equal(tarjeta.props.frase, 'Tus guardados se quedan en este dispositivo.');
+  assert.doesNotMatch(tarjeta.props.frase, /navegador/);
+  assert.equal(tarjeta.props.ofertas, catalogo); assert.equal(tarjeta.props.catalogoCaducado, false);
+  assert.equal(tarjeta.props.guardadas, 2, 'ofertas guardadas'); assert.equal(tarjeta.props.plataformas, 1, 'plataformas guardadas');
+  // 2. El botón verde: con sesión, lo que la cuenta ofrece (no «Crear cuenta gratis» ni «Entrar»).
   assert.equal(hijos[1].type, 'Pressable');
   assert.equal(hijos[1].props.accessibilityLabel, 'Ver mis inversiones');
   assert.equal(hijos[1].props.accessibilityRole, 'button');
+  // La frase que explicaba el botón en la tarjeta de antes la sigue oyendo quien usa lector de pantalla.
+  assert.equal(hijos[1].props.accessibilityHint, 'Tu registro manual de compras, valoraciones y cobros, compartido entre la web y la app con tu cuenta.');
+  assert.doesNotMatch(texto(perfil), /Crear cuenta gratis|Modo visitante/);
   // La cuenta (nombre, Mis inversiones, lista, salir, borrar) no se pinta hasta abrirla.
   assert.equal(nodos(perfil).some((n) => n.type === 'Cuenta' || n.type === 'MisInversiones'), false);
-  // 3. Los grupos, en el orden de la web; Colabora y la nota final cierran.
+  // 3. «Preferencias»: lo guardado tiene su pestaña (23/12/2026); la fila dice cuántos hay y lleva allí.
+  const preferencias = hijos[2];
+  assert.equal(preferencias.type, 'PreferenciasPerfil');
+  assert.equal(preferencias.props.totalGuardados, 3, '1 empresa + 2 ofertas guardadas');
+  preferencias.props.onGuardados(); assert.equal(enGuardados, 1);
+  assert.equal(preferencias.props.textoAlertas, 'Los avisos llegarán a la app en una próxima actualización.', 'sin el panel de avisos, no se promete elegir nada');
+  assert.equal(typeof preferencias.props.onAlertas, 'function');
+  // 4. Debajo, lo de siempre y en su orden; Colabora y la nota final cierran.
   const orden = hijos.map((n) => n.type === 'GrupoMenu' ? n.props.titulo
     : n.type === 'Colabora' ? 'Colabora' : n.type === 'Colaboradoras' ? 'Colaboradoras'
       : nodos(n).some((h) => h.type === 'Text' && h.props.accessibilityRole === 'header' && texto(h) === 'Avisos') ? 'Avisos'
         : n.type === 'Text' && /No es asesoramiento financiero/.test(texto(n)) ? 'nota' : null).filter(Boolean);
-  assert.deepEqual(orden, ['Tu lista', 'Avisos', 'Novedades',
+  assert.deepEqual(orden, ['Ayuda', 'Avisos', 'Novedades',
     'Privacidad y preferencias', 'Datos y contacto', 'Colabora', 'nota', 'Colaboradoras']);
   const grupos = hijos.filter((n) => n.type === 'GrupoMenu');
-  // Lo guardado tiene su pestaña (23/12/2026): Perfil dice cuántos hay y lleva allí.
-  let abierto = 0;
-  const conPaso = ui.PantallaPerfil({ cuenta: {}, estadoCuenta: sesionPerfil, seguidas: [{ slug: 'uno' }], ofertasGuardadas: [], onGuardados: () => { abierto++; } });
-  const paso = nodos(hijosPerfil(conPaso)).find((n) => n.type === 'FilaMenu' && n.props.titulo === 'Guardados');
-  assert.equal(paso.props.subtitulo, '1 guardado en este dispositivo'); paso.props.onPress(); assert.equal(abierto, 1);
   // Nada de lo que había se pierde: todas las filas de siempre siguen en algún grupo.
   const filas = nodos(grupos).filter((n) => n.type === 'FilaMenu').map((n) => n.props.titulo);
   // Desde el 07/12/2026, también las dos de la web que faltaban: «Sonido y respuesta táctil» y «Descargar plataformas».
-  // 07/12/2026: las mismas filas que la web del móvil, ni una más.
+  // «Guardados» ya no es una fila de menú: es la de Preferencias (28/12/2026).
   // «Borrar datos del dispositivo» conserva su nombre: la política de privacidad lo cita así.
-  assert.deepEqual(filas, ['Guardados', 'Cómo funciona RWAdar', 'Novedades de RWAdar', 'Política de privacidad', 'Datos de una cuenta anterior', 'Sonido y respuesta táctil',
+  assert.deepEqual(filas, ['Cómo funciona RWAdar', 'Novedades de RWAdar', 'Política de privacidad', 'Datos de una cuenta anterior', 'Sonido y respuesta táctil',
     'Borrar datos del dispositivo', 'Descargar plataformas', 'Contactar']);
   const fila = (titulo) => nodos(grupos).find((n) => n.type === 'FilaMenu' && n.props.titulo === titulo);
   assert.equal(fila('Sonido y respuesta táctil').props.subtitulo, 'Activado');
@@ -426,8 +439,34 @@ test('Perfil con sesión: tarjeta «Tu perfil», «Ver mis inversiones» y los g
   assert.equal(nodos(hijosPerfil(apagado)).find((n) => n.type === 'FilaMenu' && n.props.titulo === 'Sonido y respuesta táctil').props.subtitulo, 'Desactivado');
   // Sin nombre guardado, lo de antes de la @; ese texto también es un dato.
   const sinNombre = ui.PantallaPerfil({ cuenta: {}, estadoCuenta: { ...sesionPerfil, perfil: null }, seguidas: [], ofertasGuardadas: [] });
-  const titulo = nodos(hijosPerfil(sinNombre)[0]).find((n) => n.type === 'Text' && n.props.accessibilityRole === 'header');
-  assert.equal(texto(titulo), 'ana'); assert.equal(titulo.props.noTraducir, true);
+  assert.equal(hijosPerfil(sinNombre)[0].props.nombre, 'ana');
+  // Con el panel de avisos de la cuenta (lo que hay en producción), «Alertas» dice qué se hace allí.
+  const conPanel = ui.PantallaPerfil({ cuenta: {}, estadoCuenta: sesionPerfil, seguidas: [], ofertasGuardadas: [],
+    panelNovedades: { type: 'PanelNovedades', props: {}, children: [] } });
+  assert.equal(hijosPerfil(conPanel)[2].props.textoAlertas, 'Elige qué avisos recibes');
+});
+
+test('Perfil › Preferencias › «Alertas» baja hasta «Avisos», en la misma pantalla', () => {
+  const ui = seccionesPerfil();
+  const panel = { type: 'PanelNovedades', props: {}, children: [] };
+  for (const props of [{ panelNovedades: panel }, {}]) {
+    const perfil = ui.PantallaPerfil({ cuenta: {}, estadoCuenta: sesionPerfil, seguidas: [], ofertasGuardadas: [], ...props });
+    const desplazados = [];
+    const scroll = perfil;
+    assert.equal(scroll.type, 'ScrollView');
+    scroll.props.ref.current = { scrollTo: (o) => desplazados.push(o), scrollToEnd: (o) => desplazados.push({ fin: true, ...o }) };
+    const alertas = hijosPerfil(perfil).find((n) => n.type === 'PreferenciasPerfil').props.onAlertas;
+    // Antes de medir la pantalla, al final (Avisos queda abajo); después, a su altura exacta.
+    alertas();
+    assert.deepEqual(desplazados, [{ fin: true, animated: true }]);
+    const avisos = hijosPerfil(perfil).find((n) => n.type === 'View'
+      && nodos(n).some((h) => h.type === 'Text' && h.props.accessibilityRole === 'header' && texto(h) === 'Avisos'));
+    assert.equal(typeof avisos.props.onLayout, 'function');
+    avisos.props.onLayout({ nativeEvent: { layout: { y: 640 } } });
+    assert.equal(desplazados.length, 1, 'medir no desplaza si nadie lo ha pedido');
+    alertas();
+    assert.deepEqual(desplazados[1], { y: 628, animated: true });
+  }
 });
 
 test('«Registrar inversión» desde una oferta abre la cuenta: volver, y dentro Mis inversiones', () => {
@@ -447,10 +486,10 @@ test('«Registrar inversión» desde una oferta abre la cuenta: volver, y dentro
   const sinSesion = ui.PantallaPerfil({ cuenta: {}, estadoCuenta: { disponible: true }, seguidas: [], ofertasGuardadas: [],
     inversionInicial: { slug: 'o1' } });
   assert.equal(nodos(sinSesion).some((n) => n.type === 'Pressable' && n.props.accessibilityLabel === 'Volver'), false);
-  assert.equal(hijosPerfil(sinSesion)[0].type, 'Cuenta');
+  assert.ok(nodos(hijosPerfil(sinSesion)[1]).some((n) => n.type === 'Cuenta'), 'debajo de la tarjeta, el formulario de entrar');
 });
 
-test('la cabecera es la misma en todas las pestañas; los guardados se cuentan en la tarjeta', () => {
+test('la cabecera es la misma en todas las pestañas; los guardados se cuentan en la tarjeta y en Preferencias', () => {
   const ui = seccionesPerfil();
   // La marca, el país y la campana (23/12/2026), como la web y el prototipo.
   for (const pestana of ['inicio', 'buscar', 'guardados', 'academy', 'perfil']) {
@@ -460,13 +499,15 @@ test('la cabecera es la misma en todas las pestañas; los guardados se cuentan e
     assert.doesNotMatch(texto(cabecera), /guardado|sin conexión/);
   }
   assert.match(texto(ui.Cabecera({ pestana: 'buscar', vistaBuscar: 'ofertas', sinConexion: true })), /Copia sin conexión/);
-  // Cero, uno y varios siguen distinguiéndose: la cifra va en la tarjeta «Tu perfil».
+  // Cero, uno y varios siguen distinguiéndose: las ofertas y las plataformas van en la tarjeta, cada una
+  // con su cifra (28/12/2026), y el total, en la fila «Guardados» de Preferencias.
   for (const [seguidas, ofertas, esperado] of [[0, 0, 0], [1, 0, 1], [1, 1, 2]]) {
     const perfil = ui.PantallaPerfil({ cuenta: {}, estadoCuenta: sesionPerfil,
       seguidas: Array.from({ length: seguidas }, (_, i) => ({ slug: `p${i}`, nombre: `Empresa ${i}` })),
       ofertasGuardadas: Array.from({ length: ofertas }, (_, i) => ({ slug: `o${i}`, titulo: `Oferta ${i}` })) });
-    const tarjeta = hijosPerfil(perfil)[0];
-    assert.ok(nodos(tarjeta).some((n) => n.type === 'Text' && (n.children || []).includes(esperado)), `faltan ${esperado} guardados`);
+    const [tarjeta, , preferencias] = hijosPerfil(perfil);
+    assert.equal(tarjeta.props.guardadas, ofertas); assert.equal(tarjeta.props.plataformas, seguidas);
+    assert.equal(preferencias.props.totalGuardados, esperado, `faltan ${esperado} guardados`);
   }
 });
 

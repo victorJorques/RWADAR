@@ -6,6 +6,42 @@ herramienta sabe dónde está todo sin tener que adivinarlo.
 
 ---
 
+## 29 de diciembre de 2026 (147) · Claude · Academy y Perfil como el boceto de Víctor, y el vídeo de redes listo para reproducirse en la app
+
+- **Qué pidió Víctor:** el 28/12, con un boceto de dos pantallas de móvil (Academy y Perfil): «Y esto actualízalo así y que funcione todo a la
+  perfección»; «Accesibilidad déjalo como está actualmente el resto». El 29/12: «Sigue y acaba» y «Me gustaría que el vídeo de nuestras redes se
+  reproduzca tanto en la app y en la web como te lleve al enlace de instagram».
+- **Academy, web (`/academy/`) y app:** «Academy» con el número real de lecciones; tarjeta con la foto de Academy, «LECCIÓN 01 · 10 MIN», el título
+  corto y «Empezar gratis →»; fila «Tutorial 3D · 4 pasos»; «Tu recorrido» con pestañas Principiante, Intermedio y Avanzado y tres filas por nivel;
+  «Ver mi progreso», que despliega ahí mismo la barra y «N de 9 lecciones leídas». Debajo, en la web, siguen el recuadro de la cuenta, la nota del
+  progreso y el aviso legal. El candado de cada lección no se ha tocado.
+  - **Títulos cortos:** campo nuevo `tituloCorto` en `rwadar-academy/academy.json` (lo explica `LEEME.md`); lo usan el índice de la web y la app
+    (`academy-contenido.js`, generado). La portada y las lecciones conservan el título largo.
+  - En la web las filas dicen «Sin cuenta» o «Cuenta gratuita»; en la app no, porque en la app siempre se entra con cuenta.
+- **Perfil, web (`#movilPanelMas`) y app (`componentes/Perfil.js`, nuevo):** tarjeta verde con el radar y las tres cifras reales (para tu país,
+  ofertas guardadas, plataformas), los botones debajo y «Preferencias» con País, Idioma (ES/EN), Moneda, Alertas y Guardados.
+  - **Web:** «Modo visitante» sin sesión y «Tu cuenta» con ella (`#perfilModo`, lo escribe `pintaMovil`). **De «Cómo lo ves» hacia abajo no cambia nada**
+    (orden de Víctor); una prueba de `probar-web.mjs` lo fija palabra por palabra.
+  - **App:** no hay «Modo visitante» ni «Crear cuenta / Entrar» (sin cuenta no se llega a las pestañas): dice «Tu cuenta» y lleva «Ver mis
+    inversiones». La barra «Idioma: Español | English» de encima de Perfil pasa a la fila de Preferencias; «Guardados» sale de «Tu lista» y «Cómo
+    funciona RWAdar» queda en un grupo «Ayuda». La app no tiene apartado de accesibilidad.
+- **El vídeo de redes dentro de la app** (`RedesInicio.js`): reproductor en la WebView que la app ya lleva instalada (sin módulos nuevos, sale por
+  OTA): un toque reproduce o para, dos toques o «Ver Reel en Instagram» abren Instagram. Solo admite un vídeo publicado en
+  `rwadar.pages.dev/assets/inicio/`. **Está apagado (`REDES.reelVideo: null`) porque falta el archivo del vídeo**: Instagram no deja reproducirlo
+  fuera y no se saca con sus API internas. Con el .mp4 de Víctor: 1) a `rwadar-site/assets/inicio/`, nombre en `REEL.video` de `rwadar-cabecera.js`
+  y en `rwadar-publicacion-segura.js`, `node rwadar-cabecera.js` (web); 2) su dirección en `REDES.reelVideo` (app) y OTA. Una prueba exige que el
+  archivo de la app exista en la web.
+- **Cómo se hizo:** un flujo de cuatro constructores el 28/12 por la tarde; se cortó por el límite de uso con Academy web recién terminada y sin
+  revisores. El 29/12 la revisión la hizo la sesión sola: capturas a 320, 390 y 1366 px, todos los botones pulsados (pestañas, las 9 lecciones,
+  tutorial, progreso, teclado, inglés) y el reproductor de la app probado en un navegador con un vídeo de prueba.
+- **Por el corte, el 28/12 no se soltó a mano el aviso 171 de las 20 h** (el reloj se lo saltó por el aviso de las 19:10). No se recupera: lo de
+  ayer no se avisa hoy.
+- **Pruebas:** `npm test` completo en verde. Para Playwright, lo de siempre: `serviceWorkers: 'block'`.
+- **Pendiente:** el .mp4 del Reel (arriba); ver Academy y Perfil en un iPhone real tras la OTA; relecturas que vencen el 31/12 (EX.IO USTNT, OSL
+  Taikang, Amundi STOXX 600).
+
+---
+
 ## 28 de diciembre de 2026 (146) · Claude · Inicio como en el vídeo de Víctor, Instagram con su Reel y el logo de Hausera
 
 - **Qué pidió Víctor:** «que inicio se vea así pero funcionando todos los botones con el logo de hausera bien y revisa que las imágenes y todo

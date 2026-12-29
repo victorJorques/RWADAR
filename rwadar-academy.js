@@ -43,8 +43,12 @@ const CANDADO_CSS = '/assets/academy-candado-20261108.css';
 const CANDADO_JS = '/assets/academy-candado-20261108.js';
 const ANALITICA = '/assets/analitica-20260927.js';
 const PALABRAS_POR_MINUTO = 200;
+/* Los pasos del tutorial 3D de la portada (/#explain): Activo, Participaciones, Titulares y Transmisión. */
+const PASOS_TUTORIAL = 4;
 const ESTADOS = new Set(['borrador', 'en_revision', 'publicado', 'retirado']);
 const ACCESOS = ['cuenta', 'publico'];
+/* El título corto de una lección tiene que caber en dos líneas de una fila a 320 px. */
+const TITULO_CORTO_MAX = 44;
 /* Con "acceso": "cuenta" las lecciones no se indexan: el worker añade además
    X-Robots-Tag: noindex. El índice /academy/ sigue indexable. */
 const ROBOTS_INDEXABLE = 'index,follow,max-snippet:-1,max-image-preview:large';
@@ -299,6 +303,11 @@ function cargarLeccion(archivo, contexto) {
   const config = contexto.config.get(fm.slug);
   if (!config) falla(donde, `falta la lección «${fm.slug}» en academy.json`);
   if (!ESTADOS.has(config.estado)) falla(donde, `estado no válido en academy.json: «${config.estado}»`);
+  /* Título corto (boceto de Víctor del 28/12/2026): el de las filas de «Tu recorrido», en la web y en la app. Va en
+     academy.json y no en el Markdown, para que no se pierda si llega una versión nueva de la lección. */
+  const tituloCorto = typeof config.tituloCorto === 'string' ? config.tituloCorto.trim() : '';
+  if (!tituloCorto || tituloCorto !== config.tituloCorto) falla(donde, `falta "tituloCorto" de «${fm.slug}» en academy.json (o lleva espacios de más)`);
+  if (tituloCorto.length > TITULO_CORTO_MAX) falla(donde, `"tituloCorto" de «${fm.slug}» pasa de ${TITULO_CORTO_MAX} caracteres: no cabe en una fila del móvil`);
 
   /* Tiempo de lectura: la entrega corrigió los minutos, que estaban a la
      mitad. Esta comprobación impide que vuelva a colarse el error. */
@@ -450,6 +459,7 @@ function cargarLeccion(archivo, contexto) {
     slug: fm.slug,
     modulo: fm.modulo,
     titulo: fm.titulo,
+    tituloCorto,
     nivel: nivel.id,
     categoria: fm.categoria,
     minutos: fm.tiempo_lectura,
@@ -711,10 +721,12 @@ ${JSON.stringify(jsonLd)}
 const CANDADO_SVG = '<svg class="candado-icono" width="44" height="44" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">'
   + '<rect x="4.5" y="10.5" width="15" height="10" rx="2.5"/><path d="M8 10.5V7.5a4 4 0 0 1 8 0v3"/><path d="M12 14.6v2.4"/></svg>';
 const abierta = (academy, l) => academy.acceso !== 'cuenta' || (academy.abiertas || []).includes(l.slug);
-function htmlCandado(academy, { id, nivel, contenido }) {
+/* cajaDetras (portada de la Academy, boceto de Víctor del 28/12/2026): el recuadro va DETRÁS de las lecciones, en el
+   HTML y a la vista, sin taparlas; el candado, sus marcas y su script son los mismos. Al quitarse el recuadro con la
+   sesión, las lecciones de encima no se mueven. En el bloque de la portada del sitio sigue delante. */
+function htmlCandado(academy, { id, nivel, contenido, cajaDetras = false }) {
   if (academy.acceso !== 'cuenta') return contenido;
-  return `<div class="candado" data-academy-candado data-estado="bloqueado">
-      <div class="candado-capa" data-academy-candado-capa>
+  const capa = `<div class="candado-capa" data-academy-candado-capa>
         <section class="candado-caja" aria-labelledby="${id}Tit">
           ${CANDADO_SVG}
           <h${nivel} class="candado-tit" id="${id}Tit">La primera lección, sin cuenta. El resto, con tu cuenta gratuita</h${nivel}>
@@ -723,10 +735,13 @@ function htmlCandado(academy, { id, nivel, contenido }) {
           <p class="candado-acciones"><a class="candado-boton candado-boton-p" href="${esc(ALTA_ACADEMY)}">Crear cuenta gratis</a><a class="candado-boton candado-boton-s" href="${esc(ENTRAR_ACADEMY)}">Ya tengo cuenta: entrar</a></p>
           <p class="candado-error" data-academy-candado-error role="status"></p>
         </section>
-      </div>
-      <div class="candado-contenido" data-academy-candado-contenido>
+      </div>`;
+  const dentro = `<div class="candado-contenido" data-academy-candado-contenido>
       ${contenido}
-      </div>
+      </div>`;
+  return `<div class="candado" data-academy-candado data-estado="bloqueado">
+      ${cajaDetras ? dentro : capa}
+      ${cajaDetras ? capa : dentro}
     </div>`;
 }
 
@@ -958,99 +973,63 @@ function paginaIndice(academy) {
       datePublished: l.fechaPublicacion, dateModified: l.revisionLegal,
     })) }),
   };
-  const tarjeta = l => {
-    const datos = `<span class="ac-tarjeta-num" aria-hidden="true">${dosCifras(l.modulo)}</span>
-          <span class="ac-tarjeta-meta">Lección ${l.modulo} · ${esc(l.categoria)} · ${l.minutos} min</span>
-          <span class="ac-tarjeta-tit">${esc(l.titulo)}</span>
-          <span class="ac-tarjeta-resumen">${esc(l.resumen)}</span>${conCuenta && l.estado === 'publicado' ? `
-          <span class="ac-tarjeta-acceso" data-academy-sin-cuenta>${abierta(academy, l) ? 'Ábrela sin cuenta' : 'Con cuenta gratuita'}</span>` : ''}`;
+  /* La portada del boceto de Víctor del 28/12/2026 («actualízalo así»): «Academy» y el número de lecciones, la primera
+     lección abierta en una tarjeta con foto, el tutorial 3D en una fila y «Tu recorrido», con una pestaña por nivel y
+     las lecciones en filas cortas. Sustituye a la cabecera «Entiende el RWA, sin humo», a la ruta gratuita, a las rutas
+     y a la lista larga de tarjetas: las lecciones se ven todas en «Tu recorrido». Cifras reales, ninguna del boceto. */
+  const c = require('./rwadar-cabecera');
+  const primera = visibles.find(l => abierta(academy, l)) || visibles[0];
+  const hero = primera ? `<section class="ac-ini-hero" aria-labelledby="iniLecTit">
+    <img src="/assets/inicio/academy-20261225.webp" alt="" decoding="async">
+    <p class="ac-ini-sobre"><span>Lección</span> ${dosCifras(primera.modulo)} · ${primera.minutos} min</p>
+    <h2 id="iniLecTit">${esc(primera.tituloCorto)}</h2>
+    <a class="x-b ac-ini-ir" href="${urlLeccion(primera.slug)}">Empezar gratis <span aria-hidden="true">→</span></a>
+  </section>` : '';
+  /* El tutorial 3D es público y vive en la portada del sitio (/#explain). */
+  const tutorial = `<a class="ac-ini-tut" href="/#explain"><b>${c.trazo('<path d="M7.5 5.5v13l10.5-6.5z"/>', 18, 2)}<span>Tutorial 3D</span></b><span class="ac-ini-tut-n">${PASOS_TUTORIAL} pasos</span></a>`;
+  /* Cada fila abre su lección. Con "cuenta", dice si se lee sin cuenta o con la cuenta gratuita; con sesión, el script
+     del candado quita esa coletilla (data-academy-sin-cuenta). «✓ Leída» lo pone academy-20261002.js. */
+  const fila = l => {
+    const cabeza = `<span class="ac-rec-num">${dosCifras(l.modulo)}</span>
+            <span class="ac-rec-txt"><b>${esc(l.tituloCorto)}</b>`;
     if (l.estado !== 'publicado') {
-      return `<li><div class="ac-tarjeta ac-tarjeta-pronto">
-          ${datos}
-          <span class="ac-tarjeta-estado">Próximamente</span>
-        </div></li>`;
+      return `<li><div class="ac-rec-fila ac-rec-pronto">
+            ${cabeza}<small><span>Próximamente</span></small></span>
+          </div></li>`;
     }
-    return `<li><a class="ac-tarjeta" href="${urlLeccion(l.slug)}" data-academy-tarjeta="${l.slug}">
-          ${datos}
-          <span class="ac-tarjeta-estado" data-academy-leida hidden>✓ Leída</span>
-        </a></li>`;
+    return `<li><a class="ac-rec-fila" href="${urlLeccion(l.slug)}" data-academy-tarjeta="${l.slug}" data-academy-paso="${l.slug}">
+            ${cabeza}<small><span>${l.minutos} min</span>${conCuenta ? `<span data-academy-sin-cuenta>${abierta(academy, l) ? 'Sin cuenta' : 'Cuenta gratuita'}</span>` : ''}<span class="ac-rec-leida" data-academy-leida hidden>✓ Leída</span></small></span>
+            <span class="ac-rec-fl" aria-hidden="true"></span>
+          </a></li>`;
   };
-  const niveles = academy.niveles.map((n, k) => {
-    const lecciones = academy.lecciones.filter(l => l.nivel === n.id);
-    const minutos = lecciones.filter(l => l.estado === 'publicado').reduce((s, l) => s + l.minutos, 0);
-    const disponibles = lecciones.filter(l => l.estado === 'publicado').length;
-    return `<section class="ac-nivel" id="${n.id}" aria-labelledby="nivel-${n.id}-tit">
-      <header class="ac-nivel-cab">
-        <p class="ac-sobrelinea">Nivel ${k + 1} · ${esc(n.lema)}</p>
-        <h2 id="nivel-${n.id}-tit">${esc(n.nombre)}</h2>
-        <p class="ac-nivel-pregunta">${esc(n.pregunta)}</p>
-        <p class="ac-nivel-datos">${disponibles ? `${disponibles} de ${lecciones.length} ${lecciones.length === 1 ? 'lección disponible' : 'lecciones disponibles'} · ${minutos} min de lectura` : 'Próximamente'}</p>
-      </header>
-      <ol class="ac-tarjetas">
-        ${lecciones.map(tarjeta).join('\n        ')}
-      </ol>
-    </section>`;
-  }).join('\n\n    ');
-
-  /* Con cuenta no se dice «9 lecciones gratuitas»: puede haber lecciones
-     «Próximamente» (hasta el 06/11/2026 eran 7 publicadas de 9) y se abren
-     con una cuenta gratis. Con cuenta, en lugar de la invitación a crearla
-     (que ya da el recuadro del candado, justo debajo), una sobrelínea que el
-     script del candado cambia por «Lecciones desbloqueadas» al abrir. */
-  const entradilla = conCuenta
-    ? `<p class="ac-entradilla x-sub">Formación clara sobre activos tokenizados: qué compras, qué puede salir mal y cómo leer una ficha. Sin promesas de rentabilidad.</p>
-    <p class="ac-sobrelinea" data-academy-sin-cuenta>Gratis con tu cuenta</p>
-    <p class="ac-sobrelinea" data-academy-con-cuenta hidden>Lecciones desbloqueadas</p>`
-    : `<p class="ac-entradilla">Empieza viéndolo. Después, aprende qué compras, quién responde y qué condiciones tiene la salida. ${academy.lecciones.length} lecciones gratuitas en ${academy.niveles.length} niveles, con un resumen de 30 segundos y un test corto.</p>`;
-  /* El tutorial 3D es público: nítido y fuera del candado. Con cuenta va
-     después del bloque de lecciones (revisión del 08/11/2026), para que la
-     primera pantalla enseñe ya el candado sobre las lecciones difuminadas. */
-  const tutorial = `<section class="ac-extra ac-tutorial" aria-labelledby="extraTit">
-      <span class="ac-extra-icono" aria-hidden="true">3D</span>
-      <div>
-        <p class="ac-sobrelinea">Academy · Tutorial guiado</p>
-        <h2 id="extraTit">Mira cómo se tokeniza un edificio</h2>
-        <p>El edificio sigue entero. Sus derechos se representan en participaciones que pueden cambiar de titular.</p>
-        <p class="ac-tutorial-pasos">Activo → Participaciones → Titulares → Transmisión</p>
-        <a class="ac-accion" href="/#explain">Empezar tutorial 3D <span aria-hidden="true">→</span></a>
-        <p class="ac-tutorial-alternativa">Cuatro pasos, también en texto. A tu ritmo.</p>
+  /* Las pestañas nacen ocultas: sin JavaScript se ven los tres niveles seguidos, cada uno con su título. El script las
+     enseña, convierte cada nivel en su panel (role="tabpanel") y deja a la vista solo el elegido. El id de cada panel
+     es el del nivel: /academy/#intermedio (las migas de cada lección) abre su pestaña. */
+  const pestanas = `<div class="ac-rec-pest" role="tablist" aria-labelledby="recTit" hidden>
+        ${academy.niveles.map((n, k) => `<button type="button" role="tab" id="pest-${n.id}" aria-controls="${n.id}" aria-selected="${k === 0}"${k === 0 ? '' : ' tabindex="-1"'}>${esc(n.nombre)}</button>`).join('\n        ')}
+      </div>`;
+  const niveles = academy.niveles.map(n => `<section class="ac-rec-panel" id="${n.id}" aria-labelledby="nivel-${n.id}-tit">
+        <h3 class="ac-rec-nivel" id="nivel-${n.id}-tit" data-academy-nivel-tit>${esc(n.nombre)}</h3>
+        <ol class="ac-rec-lista">
+          ${academy.lecciones.filter(l => l.nivel === n.id).map(fila).join('\n          ')}
+        </ol>
+      </section>`).join('\n      ');
+  /* «Ver mi progreso» despliega el progreso real (en el boceto, una maqueta aparte, salía a RWAdar: aquí ya se está). */
+  const progreso = `<details class="ac-prog">
+        <summary><span>Ver mi progreso</span></summary>
+        <div class="ac-prog-caja" data-academy-progreso><progress class="x-prog" max="${visibles.length}" value="0" aria-labelledby="progresoTxt"></progress>
+        <p class="x-prog-t" id="progresoTxt"><b data-academy-progreso-n>0</b> de ${visibles.length} lecciones leídas en este navegador</p>${conCuenta ? `
+        <p class="ac-prog-nota" data-academy-sin-cuenta>Para guardar tu progreso necesitas tu cuenta gratuita.</p>` : ''}</div>
+      </details>`;
+  const recorrido = `<section class="ac-rec" aria-labelledby="recTit" data-academy-recorrido>
+      <div class="ac-rec-cab">
+        <h2 id="recTit">Tu recorrido</h2>${conCuenta ? `
+        <p class="ac-rec-abierto" data-academy-con-cuenta hidden>Lecciones desbloqueadas</p>` : ''}
       </div>
+      ${pestanas}
+      ${niveles}
+      ${progreso}
     </section>`;
-  /* Con cuenta, los saltos «Nivel 1/2/3» van dentro de lo bloqueado (revisión
-     del 08/11/2026): difuminados e inertes con el candado cerrado, para que el
-     teclado y el lector no salten a un destino oculto saltándose el recuadro. */
-  const saltos = `<ol class="ac-saltos" aria-label="Niveles">
-      ${academy.niveles.map((n, k) => `<li><a href="#${n.id}"><span>Nivel ${k + 1}</span>${esc(n.nombre)} · ${esc(n.lema)}</a></li>`).join('\n      ')}
-    </ol>`;
-
-  /* La portada del prototipo de Víctor (23/12/2026): la ruta gratuita con las lecciones del primer nivel y el progreso,
-     y las otras rutas en tres tarjetas. Debajo sigue la lista entera, con su candado. */
-  const primero = academy.niveles[0], pasos = academy.lecciones.filter(l => l.nivel === primero.id && l.estado === 'publicado');
-  const minutosDe = n => academy.lecciones.filter(l => l.nivel === n.id && l.estado === 'publicado').reduce((t, l) => t + l.minutos, 0);
-  const cuantas = n => academy.lecciones.filter(l => l.nivel === n.id && l.estado === 'publicado').length;
-  const icono = d => `<span class="x-ico">${require('./rwadar-cabecera').trazo(d, 19, 1.8)}</span>`;
-  const rutaNivel = (n, titulo, texto, dibujo) => `<li class="x-ruta-t">${icono(dibujo)}<h3>${titulo}</h3><p>${texto}</p><small>${cuantas(n)} lecciones · ${minutosDe(n)} min</small><a class="x-b2" href="#${n.id}">Ver ruta</a></li>`;
-  const ruta = `<section class="x-ruta" aria-labelledby="rutaTit">
-    <div>
-      <span class="x-gratis">Ruta gratuita</span>
-      <h2 id="rutaTit">Empieza aquí: fundamentos</h2>
-      <p>${pasos.length} lecciones para moverte por el radar con criterio, cada una con un resumen de 30 segundos y un test corto.</p>
-      <div data-academy-progreso><progress class="x-prog" max="${visibles.length}" value="0" aria-labelledby="progresoTxt"></progress>
-      <p class="x-prog-t" id="progresoTxt"><b data-academy-progreso-n>0</b> de ${visibles.length} lecciones leídas en este navegador</p></div>
-    </div>
-    <ol class="x-lecs">
-      ${pasos.map((l, i) => `<li><a class="x-lec" href="${urlLeccion(l.slug)}" data-academy-paso="${l.slug}"><span>${i + 1}. ${esc(l.titulo)}</span><small>${l.minutos} min</small></a></li>`).join('\n      ')}
-    </ol>
-  </section>
-  <section aria-labelledby="rutasTit">
-    <h2 class="x-h2" id="rutasTit">Rutas</h2>
-    <p class="x-sub">Profundiza por tema, a tu ritmo. El contenido es educativo, nunca una recomendación de inversión.</p>
-    <ul class="x-rutas">
-      ${academy.niveles[1] ? rutaNivel(academy.niveles[1], 'Riesgos, costes y marco legal', 'Cuándo un token es un valor, cuánto cuesta todo y cómo comprobar si podrás vender.', '<path d="M12 3l7 3v5c0 4.6-3 8.4-7 10-4-1.6-7-5.4-7-10V6l7-3z"/><path d="M9 12l2 2 4-4"/>') : ''}
-      ${academy.niveles[2] ? rutaNivel(academy.niveles[2], 'Compara y ponlo en marcha', 'Cómo comparar proveedores con criterio, los documentos que te pedirán y qué pasa después de emitir.', '<path d="M4 19V6a2 2 0 012-2h13v13H6a2 2 0 00-2 2zm0 0a2 2 0 002 2h13"/>') : ''}
-      <li class="x-ruta-t">${icono('<path d="M4 20V9l8-5 8 5v11"/><path d="M9.5 20v-6h5v6"/>')}<h3>Mira cómo se tokeniza un edificio</h3><p>Un tutorial en 3D, sin cuenta: del activo a las participaciones y a quién las tiene.</p><small>4 pasos, también en texto</small><a class="x-b2" href="/#explain">Empezar tutorial 3D</a></li>
-    </ul>
-  </section>`;
 
   return `${cabeceraHtml({
     titulo: 'RWAdar Academy · Aprende a tokenizar sin promesas',
@@ -1065,23 +1044,18 @@ function paginaIndice(academy) {
 <body class="ac-cuerpo-pagina">
 ${barraSuperior('academy')}
 
-<main id="contenido" class="ac-envoltura ac-portada" data-academy-indice-pagina data-academy-total="${visibles.length}">
-  <header class="ac-portada-cab x-cab ac-hero">
-    <img src="/assets/inicio/academy-20261225.webp" alt="" decoding="async">
-    <p class="x-ante">Academy · Aprende antes de invertir</p>
-    <h1><span>Entiende el RWA,</span><br><span>sin humo</span></h1>
-    ${entradilla}
-    ${conCuenta ? '' : `${tutorial}
-    `}${conCuenta ? '' : saltos}
+<main id="contenido" class="ac-envoltura ac-portada ac-inicio" data-academy-indice-pagina data-academy-total="${visibles.length}">
+  <header class="ac-portada-cab ac-ini-cab">
+    <h1>Academy</h1>
+    <p class="ac-ini-n">${visibles.length} ${visibles.length === 1 ? 'lección' : 'lecciones'}</p>
   </header>
 
-  ${ruta}
+  <div class="ac-ini-izq">
+  ${hero}
+  ${tutorial}
+  </div>
 
-    ${htmlCandado(academy, { id: 'candadoAcademy', nivel: 2, contenido: conCuenta ? `${saltos}
-
-    ${niveles}` : niveles })}${conCuenta ? `
-
-    ${tutorial}` : ''}
+    ${htmlCandado(academy, { id: 'candadoAcademy', nivel: 2, contenido: recorrido, cajaDetras: true })}
 
   <p class="ac-nota">Accedes con tu cuenta. Tu progreso (lecciones leídas y tests hechos) se guarda solo en este navegador, separado por cuenta; no se sincroniza entre dispositivos. Borrar los datos del navegador también lo borra.</p>
 
@@ -1181,7 +1155,7 @@ function moduloApp(academy) {
   }));
   const lecciones = academy.lecciones.map(l => {
     const base = {
-      slug: l.slug, modulo: l.modulo, titulo: l.titulo, nivel: l.nivel, categoria: l.categoria,
+      slug: l.slug, modulo: l.modulo, titulo: l.titulo, tituloCorto: l.tituloCorto, nivel: l.nivel, categoria: l.categoria,
       minutos: l.minutos, resumen: l.resumen, publicado: l.estado === 'publicado',
       revisionLegal: l.revisionLegal, revisionLegalTexto: fechaLarga(l.revisionLegal),
       jurisdiccion: l.jurisdiccion, avisoReforzado: l.avisoReforzado, cta: l.cta,

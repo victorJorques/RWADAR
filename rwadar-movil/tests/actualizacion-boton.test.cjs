@@ -192,7 +192,11 @@ test('la app conecta aviso, Perfil y descarga sin permisos nativos nuevos', () =
   assert.match(app, /const actualizacion = useEstadoActualizaciones\(\);/);
   assert.match(app, /<AvisoActualizacion resumen=\{actualizacion\.resumen\} onActualizar=\{actualizarApp\}/);
   assert.match(app, /<AccesoObligatorio [^>]*aviso=\{avisoActualizacion\}/, 'también sin sesión: la versión nueva puede arreglar el acceso');
-  assert.match(app, /\{pestana === 'perfil' \? <SelectorIdioma \/> : null\}\s+\{avisoActualizacion\}/);
+  // El aviso va justo debajo de la cabecera. El idioma ya no es una fila encima: se elige en
+  // Perfil › Preferencias (28/12/2026).
+  assert.match(app, /<Cabecera\b[^]{0,400}?\) : null\}\s+(?:\{\/\*[^]*?\*\/\}\s+)?\{avisoActualizacion\}/);
+  assert.doesNotMatch(app, /SelectorIdioma/);
+  assert.match(fs.readFileSync(path.join(__dirname, '../componentes/Perfil.js'), 'utf8'), /titulo="Idioma"[^]{0,400}accessibilityRole="radiogroup"/);
   assert.match(app, /onActualizarApp=\{actualizarApp\}/);
   assert.match(app, /<PreparandoAcceso [^/]*?aviso=\{avisoActualizacion\} \/>/);
   assert.match(app, /<BloqueoApp [^/]*?aviso=\{avisoActualizacion\} \/>/);
