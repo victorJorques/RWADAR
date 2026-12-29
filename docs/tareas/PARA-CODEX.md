@@ -37,6 +37,10 @@ herramienta sabe dónde está todo sin tener que adivinarlo.
 - **Por el corte, el 28/12 no se soltó a mano el aviso 171 de las 20 h** (el reloj se lo saltó por el aviso de las 19:10). No se recupera: lo de
   ayer no se avisa hoy.
 - **Pruebas:** `npm test` completo en verde. Para Playwright, lo de siempre: `serviceWorkers: 'block'`.
+- **Publicado el 29/12:** PR #510 (unión `1eea0693`); «Foto diaria» de hoy (serie hasta el 29/12, 45.374 M$); «Publicar web» en revisión y en
+  producción, vistas a 320, 390 y 1366 px como visitante (Academy, Perfil, inglés, candado de las lecciones 2 a 9 igual que antes); OTA a las dos
+  apps (iPhone grupo `540c53f5…` 1.4.3 (2); Android grupo `d5770381…` 1.4.3 (25)); aviso 175 (`anunciar`, `actualizacion`) a las 10:56, visto
+  en la campana. La cola de avisos del día quedó vacía: no había documento.
 - **Pendiente:** el .mp4 del Reel (arriba); ver Academy y Perfil en un iPhone real tras la OTA; relecturas que vencen el 31/12 (EX.IO USTNT, OSL
   Taikang, Amundi STOXX 600).
 
