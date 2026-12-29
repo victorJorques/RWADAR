@@ -1,6 +1,6 @@
 import React, { useEffect, useMemo, useRef, useState, useCallback } from 'react';
 import { ActivityIndicator, Animated, AppState, FlatList, Linking, Modal, Platform, RefreshControl, StatusBar, StyleSheet, useWindowDimensions } from 'react-native';
-import { Alert, Pressable, ScrollView, Text, TextInput, View, SelectorIdioma, useIdioma, cargarIdiomaGuardado } from './componentes/Idioma';
+import { Alert, Pressable, ScrollView, Text, TextInput, View, useIdioma, cargarIdiomaGuardado } from './componentes/Idioma';
 import { traducir } from './lib/idioma';
 import { SafeAreaProvider, SafeAreaView } from 'react-native-safe-area-context';
 import {
@@ -78,6 +78,7 @@ import { BotonFiltros, PanelFiltrosPlataformas, TablaPlataformas, VistaPlataform
 import { AVISO_TOPE_COMPARAR, BarraComparar, Comparativa, ComparativaOfertas, alternarComparada } from './componentes/Comparador';
 import TarjetaOferta, { estadoOfertaPais } from './componentes/TarjetaOferta';
 import Guardados from './componentes/Guardados';
+import { CabeceraPerfil, PreferenciasPerfil } from './componentes/Perfil';
 import { CabeceraGrupo, CabeceraOfertasPais, FiltrosPais, filasPorPais, ordenarParaTi, recuentoPais } from './componentes/OfertasPais';
 import SelectorCabecera from './componentes/SelectorCabecera';
 import OfertasMapa, { VistaOfertas } from './componentes/OfertasMapa';
@@ -949,8 +950,7 @@ export default function App() {
           />
         ) : null}
 
-        {/* El idioma sale de la primera pantalla: solo arriba de Perfil (ESPEC §4). */}
-        {pestana === 'perfil' ? <SelectorIdioma /> : null}
+        {/* El idioma se elige en Perfil › Preferencias (28/12/2026); antes era una fila aquí arriba. */}
 
         {avisoActualizacion}
 
@@ -1242,6 +1242,8 @@ export default function App() {
               onAbrirEnlace={abrirEnlace}
               seguidas={seguidas}
               ofertasGuardadas={ofertasGuardadasVisibles}
+              ofertas={todasOfertas}
+              catalogoCaducado={catalogoCaducado}
               sinConexion={sinConexion}
               estadoAvisos={estadoAvisos}
               procesandoAvisos={procesandoAvisos}
@@ -1468,19 +1470,21 @@ function PreparandoAcceso({ ocupado, mensaje, onReintentar, onSalir, aviso = nul
 
    Como el panel «Perfil» de la web del móvil (07/12/2026, Víctor: «usa la
    versión de mi iPhone y pon todas las versiones móviles como está»; «toda
-   la app, no dejes ninguna pestaña ni ninguna parte por copiar»). El mismo
-   orden que #movilPanelMas con la sesión abierta: la tarjeta «Tu perfil»
-   (nombre y guardados), el botón verde «Ver mis inversiones», la nota de los
-   favoritos, «Empresas guardadas», «Ofertas guardadas», «Avisos»,
-   «Novedades», «Privacidad y preferencias», «Datos y contacto», Colabora, la
-   nota final y las colaboradoras. «Ver mis inversiones» abre la cuenta, como
+   la app, no dejes ninguna pestaña ni ninguna parte por copiar») y, desde el
+   28/12/2026, con la parte de arriba del boceto de Víctor («Y esto
+   actualízalo así»): la tarjeta verde con el radar y las tres cifras (para
+   tu país, ofertas guardadas y plataformas), el botón verde «Ver mis
+   inversiones» y «Preferencias» (país, idioma, moneda, alertas y guardados).
+   Debajo, como estaba: «Avisos», «Novedades», «Privacidad y preferencias»,
+   «Datos y contacto», Colabora, la nota final y las colaboradoras; la
+   explicación animada queda en «Ayuda». «Ver mis inversiones» abre la cuenta, como
    en la web: Mis inversiones, «Cuenta y plataformas que sigues», cerrar
    sesión y borrar la cuenta. Solo cambian el orden y el aspecto: la cuenta,
    la cartera, los avisos y el borrado hacen lo mismo que antes. Las filas de
    los menús son las de la web; lo único de más es la versión de la app. */
 function PantallaPerfil({
   cuenta, estadoCuenta, seguridad, plataformas = [], onAbrirEnlace,
-  seguidas, ofertasGuardadas, sinConexion, estadoAvisos, procesandoAvisos,
+  seguidas, ofertasGuardadas, ofertas = [], catalogoCaducado = false, sinConexion, estadoAvisos, procesandoAvisos,
   refrescando, borrando, onActualizar, onAbrirEmpresa, onGuardados, onActivarAvisos, onAjustes,
   onExplicar, onPrivacidad, onPolitica, onContacto, onBorrar, inversionInicial, onConsumirInversion,
   conTacto = true, onAlternarTacto, onDescargarRegistro,
@@ -1505,10 +1509,19 @@ function PantallaPerfil({
     const reloj = setTimeout(() => onAvisosEnfocados?.(), 1500);
     return () => clearTimeout(reloj);
   }, [enfocarAvisos]);
+  // Dónde queda «Avisos» en la pantalla: lo usa también la fila «Alertas» de Preferencias (28/12/2026).
+  const alturaAvisos = useRef(null);
   const medirAvisos = (evento) => {
     const y = evento?.nativeEvent?.layout?.y;
-    if (!enfocarAvisos || !Number.isFinite(y)) return;
+    if (!Number.isFinite(y)) return;
+    alturaAvisos.current = y;
+    if (!enfocarAvisos) return;
     desplazamiento.current?.scrollTo?.({ y: Math.max(0, y - 12), animated: false });
+  };
+  const bajarAAvisos = () => {
+    tacto.eleccion();
+    if (Number.isFinite(alturaAvisos.current)) desplazamiento.current?.scrollTo?.({ y: Math.max(0, alturaAvisos.current - 12), animated: true });
+    else desplazamiento.current?.scrollToEnd?.({ animated: true });
   };
   const usuarioCartera = estadoCuenta?.estado === 'autenticada' ? estadoCuenta.usuario?.id : null;
   const [carteraRemota, setCarteraRemota] = useState(null);
@@ -1566,52 +1579,37 @@ function PantallaPerfil({
       </>
       ) : (
       <>
+      {/* Perfil como el boceto de Víctor del 28/12/2026 (componentes/Perfil.js): la
+          tarjeta verde con el radar y las tres cifras; debajo, lo que la cuenta
+          ofrece —en la app se entra siempre con cuenta: «Ver mis inversiones»— y
+          «Preferencias». De «Avisos» para abajo, todo sigue como estaba. */}
+      <CabeceraPerfil
+        sobrelinea={autenticada ? 'Tu cuenta' : 'Tu perfil'}
+        nombre={nombrePerfil}
+        frase={cuenta ? 'Tus guardados se quedan en este dispositivo.'
+          : USUARIO_LOCAL
+            ? 'Las cuentas llegarán a la app en una próxima actualización. Lo que guardas se queda en este dispositivo.'
+            : 'Lo que guardas se sincroniza con esta instalación.'}
+        ofertas={ofertas} catalogoCaducado={catalogoCaducado}
+        guardadas={ofertasGuardadas.length} plataformas={seguidas.length} />
       {cuenta && autenticada ? (
-        <>
-          <View style={e.resumenDispositivo}>
-            <Marca tamano={46} />
-            <View style={e.perfilCuerpo}>
-              <Text style={e.perfilEtiqueta}>Tu perfil</Text>
-              <Text noTraducir={Boolean(nombrePerfil)} idiomaOriginal="es-ES" style={e.perfilTitulo}
-                accessibilityRole="header" numberOfLines={2}>{nombrePerfil || 'Tu cuenta'}</Text>
-              <Text style={e.perfilTexto}>
-                Tu registro manual de compras, valoraciones y cobros, compartido entre la web y la app con tu cuenta.
-              </Text>
-            </View>
-            <View style={e.resumenNumero}>
-              <Text noTraducir style={e.resumenNumeroValor}>{total}</Text>
-              <Text style={e.resumenNumeroEtiqueta}>Guardados</Text>
-            </View>
-          </View>
-          <Pressable onPress={() => { tacto.abrir(); setCuentaAbierta(true); }} accessibilityRole="button"
-            accessibilityLabel="Ver mis inversiones"
-            style={({ pressed }) => [e.perfilBoton, pressed && e.pulsadoVerde]}>
-            <Text style={e.perfilBotonTxt}>Ver mis inversiones</Text>
-          </Pressable>
-        </>
-      ) : cuenta ? tarjetaCuenta : (
-      <View style={e.resumenDispositivo}>
-        <Marca tamano={46} />
-        <View style={e.perfilCuerpo}>
-          <Text style={e.perfilEtiqueta}>Tu perfil</Text>
-          <Text style={e.perfilTitulo}>Sin cuenta, por ahora</Text>
-          <Text style={e.perfilTexto}>
-            {USUARIO_LOCAL
-              ? 'Las cuentas llegarán a la app en una próxima actualización. Lo que guardas se queda en este dispositivo.'
-              : 'Lo que guardas se sincroniza con esta instalación.'}
-          </Text>
-        </View>
-        <View style={e.resumenNumero}>
-          <Text noTraducir style={e.resumenNumeroValor}>{total}</Text>
-          <Text style={e.resumenNumeroEtiqueta}>Guardados</Text>
-        </View>
-      </View>
-      )}
+        <Pressable onPress={() => { tacto.abrir(); setCuentaAbierta(true); }} accessibilityRole="button"
+          accessibilityLabel="Ver mis inversiones"
+          accessibilityHint="Tu registro manual de compras, valoraciones y cobros, compartido entre la web y la app con tu cuenta."
+          style={({ pressed }) => [e.perfilBoton, pressed && e.pulsadoVerde]}>
+          <Text style={e.perfilBotonTxt}>Ver mis inversiones</Text>
+        </Pressable>
+      ) : cuenta ? <View style={e.perfilAcceso}>{tarjetaCuenta}</View> : null}
 
-      {/* Lo guardado tiene su pestaña (23/12/2026). La explicación animada estaba en la «?» de la cabecera. */}
-      <GrupoMenu titulo="Tu lista">
-        <FilaMenu icono="marcador" titulo="Guardados"
-          subtitulo={total ? `${total} ${total === 1 ? 'guardado' : 'guardados'} en este dispositivo` : 'Aún no has guardado ninguna oferta'} onPress={onGuardados} />
+      {/* País, idioma, moneda, alertas y guardados. «Alertas» baja hasta «Avisos», en esta misma pantalla. */}
+      <PreferenciasPerfil
+        totalGuardados={total}
+        textoAlertas={panelNovedades || !USUARIO_LOCAL ? 'Elige qué avisos recibes' : 'Los avisos llegarán a la app en una próxima actualización.'}
+        onAlertas={bajarAAvisos}
+        onGuardados={onGuardados} />
+
+      {/* La explicación animada: iba en «Tu lista», con «Guardados», que ahora es una fila de Preferencias. */}
+      <GrupoMenu titulo="Ayuda">
         <FilaMenu icono="ayuda" titulo="Cómo funciona RWAdar" subtitulo="La explicación animada" onPress={onExplicar} ultima />
       </GrupoMenu>
 
@@ -1623,7 +1621,7 @@ function PantallaPerfil({
           {panelNovedades}
         </View>
       ) : (
-      <View style={e.grupoSeccion}>
+      <View style={e.grupoSeccion} onLayout={medirAvisos}>
         <View style={e.grupoCab}><Text style={e.grupoTitulo} accessibilityRole="header">Avisos</Text></View>
         {USUARIO_LOCAL ? (
           <View style={e.avisoProximo}>
@@ -2608,23 +2606,16 @@ const e = StyleSheet.create({
      .perfil-nota, .movil-menu-grupo, .perfil-vacio, .movil-seguida,
      .perfil-oferta, .movil-estado, .movil-menu-fila y .movil-nota-final. */
   masCuerpo: { paddingHorizontal: UI.margen, paddingTop: 18, paddingBottom: 38 },
-  resumenDispositivo: {
-    flexDirection: 'row', alignItems: 'center', gap: 13,
-    backgroundColor: C.s1, borderWidth: 1, borderColor: C.bd,
-    borderRadius: R.l, padding: 18,
-  },
-  perfilCuerpo: { flex: 1, minWidth: 0 },
+  /* La tarjeta de arriba y «Preferencias» (28/12/2026) están en componentes/Perfil.js. */
   perfilEtiqueta: { ...T.etiqueta, color: C.tx3, marginBottom: 3 },
-  perfilTitulo: { fontFamily: F.negrita, fontSize: 17, lineHeight: 22, letterSpacing: -0.2, color: C.tx },
   perfilTexto: { ...T.menor, fontSize: 13, lineHeight: 20, color: C.tx2, marginTop: 5 },
-  resumenNumero: { alignItems: 'center', paddingLeft: 4 },
-  resumenNumeroValor: { fontFamily: F.semi, fontSize: 28, lineHeight: 30, color: C.tx, fontVariant: ['tabular-nums'] },
-  resumenNumeroEtiqueta: { ...T.etiqueta, color: C.tx3, marginTop: 6 },
+  /* El botón de debajo de la tarjeta, en píldora como el del boceto (.x-pf-b de la web). */
   perfilBoton: {
-    minHeight: UI.boton, marginTop: 12, paddingHorizontal: 20, borderRadius: R.m,
+    minHeight: 54, marginTop: 14, paddingHorizontal: 22, paddingVertical: 10, borderRadius: R.p,
     alignItems: 'center', justifyContent: 'center', backgroundColor: C.senal,
   },
-  perfilBotonTxt: { fontFamily: F.semi, fontSize: 15, lineHeight: 20, color: C.enSenal, textAlign: 'center' },
+  perfilBotonTxt: { fontFamily: F.negrita, fontSize: 16, lineHeight: 21, color: C.enSenal, textAlign: 'center' },
+  perfilAcceso: { marginTop: 14 },
   /* Los grupos se separan por arriba (26), como en la web; antes era por abajo. */
   grupoSeccion: { marginTop: 26 },
   avisoProximo: {

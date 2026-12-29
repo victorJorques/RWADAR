@@ -1,5 +1,6 @@
-import React from 'react';
+import React, { useMemo } from 'react';
 import { Image, StyleSheet } from 'react-native';
+import { WebView } from 'react-native-webview';
 import Svg, { Path, Rect } from 'react-native-svg';
 import { Pressable, Text, View } from './Idioma';
 import { C, F, R, T } from '../lib/tema';
@@ -11,12 +12,22 @@ import { tacto } from '../lib/tacto';
    botón redondo por red. Solo las redes que existen: X, LinkedIn e Instagram
    (@rwadares, desde el 28/12/2026). Una red nueva se añade aquí y en
    `rwadar-cabecera.js` de la web.
-   Debajo, el Reel de @rwadares con su portada de verdad: al tocarlo se abre
-   en Instagram; el botón de Instagram lleva al perfil.
+   Debajo, el Reel de @rwadares con su portada de verdad; el botón de
+   Instagram lleva al perfil.
+   El vídeo dentro de la app (Víctor, 29/12/2026: «que el vídeo de nuestras
+   redes se reproduzca tanto en la app y en la web como te lleve al enlace de
+   instagram»): Instagram no deja reproducir sus vídeos fuera, así que hace
+   falta el archivo. Cuando la web lo publique (rwadar-cabecera.js, REEL.video),
+   se pone aquí su dirección en REDES.reelVideo y sale por OTA: un toque lo
+   reproduce o lo para, dos toques o «Ver Reel en Instagram» abren Instagram.
+   Va en la WebView que la app ya lleva instalada (como el mapa): sin módulos
+   nuevos. Mientras reelVideo sea null, la portada abre el Reel en Instagram.
    --------------------------------------------------------------------- */
 export const REDES = Object.freeze({
   instagram: 'https://www.instagram.com/rwadares/',
   reel: 'https://www.instagram.com/reel/DhfnehvAASD/',
+  reelVideo: null,
+  reelPortadaWeb: 'https://rwadar.pages.dev/assets/inicio/reel-portada-20261228.webp',
   x: 'https://x.com/RWAdarES',
   linkedin: 'https://www.linkedin.com/company/rwadar/',
 });
@@ -56,13 +67,63 @@ export function BotonesRedes({ onAbrirEnlace, estilo, inicio = false }) {
 }
 
 const PORTADA_REEL = require('../assets/inicio/reel-portada.webp');
+const ORIGEN_REEL = 'https://rwadar.pages.dev';
+const esDeRwadar = (url) => typeof url === 'string' && /^https:\/\/rwadar\.pages\.dev\/assets\/inicio\/[a-z0-9-]+\.(mp4|webp)$/.test(url);
+
+/* La página mínima del reproductor: el vídeo con su portada, sin mandos del sistema. Un toque reproduce o para;
+   dos toques seguidos (menos de 350 ms) paran y avisan a la app para abrir Instagram. Nunca empieza solo. */
+export function htmlReel(video, portada) {
+  if (!esDeRwadar(video) || !esDeRwadar(portada)) return '';
+  return '<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">'
+    + '<style>html,body{margin:0;height:100%;background:#121714;overflow:hidden}#f{position:fixed;inset:0;background:#121714 url(' + portada + ') 50% 50%/cover;filter:blur(22px) brightness(.45);transform:scale(1.15)}'
+    + 'video{position:fixed;inset:0;margin:auto;height:100%;max-width:100%;aspect-ratio:9/16;object-fit:cover;background:#000}'
+    + '#p{position:fixed;left:50%;top:50%;width:58px;height:58px;margin:-29px 0 0 -29px;border-radius:50%;background:#fff;display:flex;align-items:center;justify-content:center;pointer-events:none}'
+    + '#p:after{content:"";margin-left:4px;border-style:solid;border-width:10px 0 10px 16px;border-color:transparent transparent transparent #161615}body.on #p{display:none}</style></head>'
+    + '<body><div id="f"></div><video id="v" src="' + video + '" poster="' + portada + '" playsinline webkit-playsinline preload="metadata"></video><div id="p"></div>'
+    + '<script>(function(){var v=document.getElementById("v"),u=0,t=null;function di(m){if(window.ReactNativeWebView)window.ReactNativeWebView.postMessage(m)}'
+    + 'function marca(){document.body.className=v.paused?"":"on"}v.addEventListener("play",marca);v.addEventListener("pause",marca);v.addEventListener("ended",function(){v.currentTime=0;marca()});'
+    + 'v.addEventListener("error",function(){di("rwadar:reel-fallo")});'
+    + 'document.addEventListener("click",function(){var a=Date.now();if(a-u<350){clearTimeout(t);u=0;v.pause();di("rwadar:reel-instagram");return}u=a;'
+    + 't=setTimeout(function(){if(v.paused){var r=v.play();if(r&&r.catch)r.catch(function(){di("rwadar:reel-fallo")})}else v.pause()},360)});'
+    + 'document.addEventListener("visibilitychange",function(){if(document.hidden)v.pause()})})();</script></body></html>';
+}
+
+/* El Reel reproducido dentro de la app. Si el vídeo falla (sin red, archivo retirado), vuelve la portada que abre Instagram. */
+function ReelVideo({ onAbrirEnlace, alFallar }) {
+  const html = useMemo(() => htmlReel(REDES.reelVideo, REDES.reelPortadaWeb), []);
+  return (
+    <View style={e.reel} testID="redes-reel-video">
+      <WebView source={{ html, baseUrl: ORIGEN_REEL + '/' }} style={e.reelWeb} originWhitelist={['*']}
+        onMessage={(ev) => {
+          const m = ev?.nativeEvent?.data;
+          if (m === 'rwadar:reel-instagram') { tacto.abrir(); onAbrirEnlace?.(REDES.reel); }
+          if (m === 'rwadar:reel-fallo') alFallar?.();
+        }}
+        onShouldStartLoadWithRequest={(p) => p?.url === 'about:blank' || p?.url === ORIGEN_REEL + '/' || esDeRwadar(p?.url)}
+        onError={() => alFallar?.()}
+        allowsInlineMediaPlayback mediaPlaybackRequiresUserAction allowsFullscreenVideo={false}
+        setSupportMultipleWindows={false} javaScriptEnabled domStorageEnabled={false} thirdPartyCookiesEnabled={false}
+        sharedCookiesEnabled={false} incognito allowFileAccess={false} geolocationEnabled={false}
+        scrollEnabled={false} bounces={false} overScrollMode="never"
+        accessibilityLabel="Vídeo de @rwadares. Un toque lo reproduce o lo para; dos toques lo abren en Instagram." />
+      <View style={e.reelArriba} pointerEvents="none"><Text noTraducir style={e.reelTexto}>@rwadares</Text></View>
+      <Pressable testID="redes-reel-instagram" accessibilityRole="link" onPress={() => { tacto.abrir(); onAbrirEnlace?.(REDES.reel); }}
+        style={({ pressed }) => [e.reelDestino, pressed && e.reelPulsado]}>
+        <Text style={e.reelTexto}>Ver Reel en Instagram ↗</Text>
+      </Pressable>
+    </View>
+  );
+}
 
 export default function RedesInicio({ onAbrirEnlace }) {
+  const [videoFallido, setVideoFallido] = React.useState(false);
+  const conVideo = Boolean(REDES.reelVideo) && !videoFallido && Boolean(htmlReel(REDES.reelVideo, REDES.reelPortadaWeb));
   return (
     <View style={e.caja} testID="redes-inicio">
       <Text style={e.titulo} accessibilityRole="header">Sigue el radar cada día</Text>
       <Text style={e.texto}>Novedades, nuevas ofertas y avisos de disponibilidad en tu país, también en redes.</Text>
       <BotonesRedes inicio onAbrirEnlace={onAbrirEnlace} />
+      {conVideo ? <ReelVideo onAbrirEnlace={onAbrirEnlace} alFallar={() => setVideoFallido(true)} /> : (
       <Pressable testID="redes-reel" accessibilityRole="link" accessibilityLabel="Ver el nuevo Reel de @rwadares en Instagram"
         onPress={() => { tacto.abrir(); onAbrirEnlace?.(REDES.reel); }} style={({ pressed }) => [e.reel, pressed && e.reelPulsado]}>
         <View style={StyleSheet.absoluteFill}><Image source={PORTADA_REEL} blurRadius={24} resizeMode="cover" style={e.reelFondo} accessible={false} /></View>
@@ -74,6 +135,7 @@ export default function RedesInicio({ onAbrirEnlace }) {
           <Text style={e.reelTexto}>Ver Reel en Instagram ↗</Text>
         </View>
       </Pressable>
+      )}
     </View>
   );
 }
@@ -89,6 +151,9 @@ const e = StyleSheet.create({
   // El Reel: la portada vertical (9:16) centrada sobre ella misma desenfocada. La altura es fija: no depende de la foto.
   reel: { marginTop: 14, height: 440, borderRadius: 18, overflow: 'hidden', alignItems: 'center', justifyContent: 'center', backgroundColor: '#121714' },
   reelPulsado: { opacity: 0.85 },
+  reelWeb: { position: 'absolute', left: 0, right: 0, top: 0, bottom: 0, backgroundColor: '#121714' },
+  reelArriba: { position: 'absolute', left: 14, top: 14 },
+  reelDestino: { position: 'absolute', left: 6, bottom: 4, minHeight: 44, paddingHorizontal: 8, justifyContent: 'center' },
   reelFondo: { width: '100%', height: '100%' },
   reelVelo: { backgroundColor: 'rgba(0,0,0,0.55)' },
   reelPortada: { height: 440, width: 247.5 },

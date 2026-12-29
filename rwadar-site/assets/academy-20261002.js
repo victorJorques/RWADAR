@@ -159,6 +159,54 @@
 
   /* ---- índice de la Academy ---- */
   const portada = document.querySelector('[data-academy-indice-pagina]');
+  /* «Tu recorrido» (boceto de Víctor del 28/12/2026): una pestaña por nivel. El HTML trae los tres niveles seguidos,
+     cada uno con su título, y las pestañas ocultas: así se lee sin este script. Aquí cada nivel pasa a ser el panel
+     de su pestaña y solo se ve el elegido. Flechas, Inicio y Fin mueven la pestaña; /academy/#intermedio (las migas
+     de cada lección) abre la suya. No espera a la cuenta: va antes de preguntar por la sesión. */
+  const recorrido = document.querySelector('[data-academy-recorrido]');
+  const barra = recorrido && recorrido.querySelector('[role="tablist"]');
+  if (barra) {
+    const pestanas = [...barra.querySelectorAll('[role="tab"]')];
+    const panelDe = pestana => document.getElementById(pestana.getAttribute('aria-controls'));
+    const elegir = (elegida, enfocar) => {
+      for (const pestana of pestanas) {
+        const activa = pestana === elegida, panel = panelDe(pestana);
+        pestana.setAttribute('aria-selected', String(activa));
+        pestana.tabIndex = activa ? 0 : -1;
+        if (panel) panel.hidden = !activa;
+      }
+      if (enfocar) elegida.focus();
+    };
+    const deLaDireccion = () => pestanas.find(pestana => '#' + pestana.getAttribute('aria-controls') === location.hash);
+    pestanas.forEach((pestana, i) => {
+      const panel = panelDe(pestana);
+      if (panel) {
+        panel.setAttribute('role', 'tabpanel');
+        panel.setAttribute('aria-labelledby', pestana.id);
+        const titulo = panel.querySelector('[data-academy-nivel-tit]');
+        if (titulo) titulo.hidden = true;
+      }
+      pestana.addEventListener('click', () => elegir(pestana, false));
+      pestana.addEventListener('keydown', evento => {
+        const saltos = { ArrowRight: i + 1, ArrowLeft: i - 1, Home: 0, End: pestanas.length - 1 };
+        if (!Object.hasOwn(saltos, evento.key) || evento.altKey || evento.ctrlKey || evento.metaKey) return;
+        evento.preventDefault();
+        elegir(pestanas[(saltos[evento.key] + pestanas.length) % pestanas.length], true);
+      });
+    });
+    // Con un nivel en la dirección, su panel queda a la vista con las pestañas encima (scroll-margin-top de la hoja).
+    const abrirPedida = () => {
+      const pestana = deLaDireccion(), panel = pestana && panelDe(pestana);
+      if (!pestana) return false;
+      elegir(pestana, false);
+      if (panel) panel.scrollIntoView();
+      return true;
+    };
+    barra.hidden = false;
+    recorrido.setAttribute('data-pestanas', '');
+    if (!abrirPedida()) elegir(pestanas.find(pestana => pestana.getAttribute('aria-selected') === 'true') || pestanas[0], false);
+    window.addEventListener('hashchange', abrirPedida);
+  }
   if (portada) await cuentaLista;
   /* Vuelta del correo de confirmación sin lección guardada (acceso.js):
      /academy/#cuenta-confirmada. Solo se avisa con la sesión ya confirmada

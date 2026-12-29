@@ -51,6 +51,50 @@ test('va tras el radar y antes de las noticias, como en la web (28/12/2026), y a
 
 test('todos sus textos tienen inglés', () => {
   const fuente = leer(RAIZ, 'lib', 'idioma-en.js');
-  for (const t of [...TEXTOS, 'RWAdar en LinkedIn', 'RWAdar en X', 'RWAdar en Instagram', 'Ver Reel en Instagram ↗', 'Ver el nuevo Reel de @rwadares en Instagram']) assert.ok(fuente.includes(JSON.stringify(t)), `sin inglés: ${t}`);
+  for (const t of [...TEXTOS, 'RWAdar en LinkedIn', 'RWAdar en X', 'RWAdar en Instagram', 'Ver Reel en Instagram ↗', 'Ver el nuevo Reel de @rwadares en Instagram',
+    'Vídeo de @rwadares. Un toque lo reproduce o lo para; dos toques lo abren en Instagram.']) assert.ok(fuente.includes(JSON.stringify(t)), `sin inglés: ${t}`);
   assert.ok(dic);
+});
+
+/* El vídeo dentro de la app (Víctor, 29/12/2026: «que el vídeo de nuestras redes se reproduzca tanto en la app y en la
+   web como te lleve al enlace de instagram»). Instagram no deja reproducir sus vídeos fuera: hace falta el archivo,
+   publicado en la web de RWAdar. Mientras no exista, la portada abre el Reel en Instagram y no hay reproductor. */
+test('el reproductor del Reel solo admite un vídeo publicado por RWAdar y nunca empieza solo', () => {
+  const m = componente.match(/export function htmlReel\(video, portada\) \{[\s\S]*?\n\}\n/);
+  assert.ok(m, 'falta htmlReel');
+  const regla = componente.match(/const esDeRwadar = [^\n]+/)[0];
+  const htmlReel = new Function(regla + '\n' + m[0].replace('export function', 'return function'))();
+  const portada = 'https://rwadar.pages.dev/assets/inicio/reel-portada-20261228.webp';
+  const video = 'https://rwadar.pages.dev/assets/inicio/reel-rwadares-20261228.mp4';
+  // Nada de fuera: ni Instagram, ni otra web, ni una dirección que cierre la comilla.
+  for (const malo of [null, '', 'https://www.instagram.com/reel/DhfnehvAASD/', 'https://rwadar.pages.dev.ejemplo.com/assets/inicio/a.mp4',
+    'http://rwadar.pages.dev/assets/inicio/a.mp4', video + '"><script>', 'https://rwadar.pages.dev/assets/inicio/../a.mp4']) {
+    assert.equal(htmlReel(malo, portada), '', String(malo));
+    assert.equal(htmlReel(video, malo), '', String(malo));
+  }
+  const html = htmlReel(video, portada);
+  assert.ok(html.includes('src="' + video + '"') && html.includes('poster="' + portada + '"'));
+  assert.ok(html.includes('playsinline') && !/autoplay/i.test(html) && !/<video[^>]*controls/.test(html), 'en la página, sin empezar solo');
+  // Un toque reproduce o para; dos seguidos avisan a la app, que abre Instagram.
+  assert.ok(html.includes('rwadar:reel-instagram') && html.includes('rwadar:reel-fallo') && html.includes('v.pause()') && html.includes('v.play()'));
+  assert.equal((html.match(/https?:\/\/[^"')\s]+/g) || []).filter(u => !u.startsWith('https://rwadar.pages.dev/')).length, 0, 'ninguna dirección ajena');
+  assert.match(componente, /m === 'rwadar:reel-instagram'\) \{ tacto\.abrir\(\); onAbrirEnlace\?\.\(REDES\.reel\); \}/);
+  assert.match(componente, /testID="redes-reel-instagram"[\s\S]{0,120}onAbrirEnlace\?\.\(REDES\.reel\)/);
+  // La WebView, cerrada como la del mapa: sin cookies, sin almacenamiento, sin archivos y sin salir de RWAdar.
+  const web = componente.slice(componente.indexOf('<WebView source={{ html'), componente.indexOf('accessibilityLabel="Vídeo de @rwadares'));
+  for (const p of ['incognito', 'domStorageEnabled={false}', 'thirdPartyCookiesEnabled={false}', 'sharedCookiesEnabled={false}', 'allowFileAccess={false}',
+    'geolocationEnabled={false}', 'setSupportMultipleWindows={false}', 'mediaPlaybackRequiresUserAction', 'allowsInlineMediaPlayback', 'onShouldStartLoadWithRequest'])
+    assert.ok(web.includes(p), p);
+});
+
+test('sin el archivo del vídeo, la portada abre el Reel en Instagram; con él, sale el reproductor', () => {
+  const valor = componente.match(/reelVideo: ([^,\n]+),/)[1];
+  assert.ok(valor === 'null' || /^'https:\/\/rwadar\.pages\.dev\/assets\/inicio\/[a-z0-9-]+\.mp4'$/.test(valor), valor);
+  assert.match(componente, /const conVideo = Boolean\(REDES\.reelVideo\) && !videoFallido/);
+  assert.match(componente, /\{conVideo \? <ReelVideo onAbrirEnlace=\{onAbrirEnlace\} alFallar=\{\(\) => setVideoFallido\(true\)\} \/> : \(\s+<Pressable testID="redes-reel"/);
+  // Si está puesto en la app, tiene que estar publicado en la web: el mismo archivo que REEL.video de rwadar-cabecera.js.
+  if (valor !== 'null') {
+    const nombre = valor.slice(1, -1).split('/').pop();
+    assert.ok(fs.existsSync(path.join(RAIZ, '..', 'rwadar-site', 'assets', 'inicio', nombre)), 'el vídeo no está en la web: ' + nombre);
+  }
 });

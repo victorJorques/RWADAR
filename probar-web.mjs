@@ -1726,6 +1726,52 @@ prueba('Perfil agrupa cuenta, guardados, avisos y privacidad sin ocultar herrami
   /data-accion=["']descargar-csv["']/.test(panelPerfilHTML) &&
   /no pide datos bancarios, claves de monedero ni frases de recuperación/.test(panelPerfilHTML));
 
+/* Perfil como el boceto de Víctor del 28/12/2026 («Y esto actualízalo así y que funcione todo a la perfección»; «Accesibilidad
+   déjalo como está actualmente el resto»): tarjeta verde con la sobrelínea, el radar de la marca y las tres cifras en una fila;
+   debajo, los botones de la cuenta; después «Preferencias», con un icono por fila. «Cómo lo ves» no cambia. */
+{
+  const p = panelPerfilHTML, pos = t => p.indexOf(t), cssPf = lee('assets/interfaz-20261223.css').replace(/\/\*[\s\S]*?\*\//g, '');
+  const orden = ['<header class="x-pf-hero">', '<div class="x-pf-b">', '<h3 class="x-pf-tit" id="pfPrefTit">Preferencias</h3>', '<div class="x-perfil">',
+    '<section class="x-pf-ver" aria-labelledby="pfVerTit"><h3 id="pfVerTit">Cómo lo ves</h3>', '<section class="x-confianza" aria-labelledby="pfConfTit">', '<h3 id="perfilAvisosTit">Avisos</h3>'].map(pos);
+  const lista = p.slice(pos('<div class="x-perfil">'), pos('<section class="x-pf-ver"')), filas = lista.match(/<(?:button|a|div) [^>]*class="x-pf"[\s\S]*?<\/(?:button|a|div)>\n/g) || [];
+  const fila = (i, abre, titulo, linea) => !!filas[i] && filas[i].startsWith(abre + '<span class="x-pf-ico" aria-hidden="true"><svg ') &&
+    filas[i].includes('<span class="x-pf-tx"><b' + titulo) && filas[i].includes('<small' + linea + '</small></span>');
+  const enPf = require('./rwadar-site/assets/idioma-en-20261022.js');
+  prueba('Perfil (28/12/2026): tarjeta con sobrelínea, radar y tres cifras; debajo los botones de la cuenta y «Preferencias», cada fila con su icono',
+    orden.every((x, i) => x >= 0 && (!i || x > orden[i - 1])) && (p.match(/class="x-pf-b"/g) || []).length === 1 &&
+    p.includes('<header class="x-pf-hero"><div class="x-pf-cab"><div><p class="x-ante" id="perfilModo">Modo visitante</p><h2 class="x-h1" id="perfilTit">Perfil</h2>' +
+      '<p class="x-sub" id="movilSiguiendoTexto">Tus guardados se quedan en este navegador.</p></div><img class="x-pf-radar" src="/assets/marca-radar-20261201.svg" width="96" height="96" alt=""></div>') &&
+    p.includes('<ul class="x-pf-cifras" aria-label="Tu radar en cifras"><li><b id="pfDisponibles">–</b><small>para tu país</small></li><li><b id="pfGuardadas">0</b><small>ofertas guardadas</small></li>' +
+      '<li><b id="pfPlataformas">0</b><small>plataformas</small></li></ul></header>') &&
+    p.includes('<div class="x-pf-b"><a class="x-b" id="perfilCrear" href="/acceso?modo=registro">Crear cuenta gratis</a>' +
+      '<button class="x-b2" type="button" data-movil-action="cuenta" id="movilCuentaAccion" disabled>Entrar</button></div>') &&
+    filas.length === 6 &&
+    fila(0, '<button type="button" class="x-pf" data-cab-abrir-pais>', '>País de residencia</b>', '>Filtra las ofertas por país') && filas[0].includes('<span class="x-ir" data-pais-nombre>España</span>') &&
+    fila(1, '<div class="x-pf">', '>Idioma</b>', '>Independiente del país') && /data-elegir-idioma="es"[^>]*>ES<\/button><button type="button" data-elegir-idioma="en"[^>]*>EN<\/button>/.test(filas[1]) &&
+    fila(2, '<div class="x-pf">', '>Moneda</b>', '>Sin conversión') && filas[2].includes('<span>La de cada oferta</span>') &&
+    fila(3, '<button type="button" class="x-pf" data-perfil-alertas>', '>Alertas</b>', '>Novedades y ofertas nuevas, en tu móvil o por correo') && filas[3].includes('id="perfilVerAvisosN"') &&
+    fila(4, '<a class="x-pf" href="/#guardados" data-cb-ir="guardados">', '>Guardados</b>', ' id="perfilGuardadosTxt">Aún no has guardado ninguna oferta') && filas[4].includes('<span class="x-ir" id="movilGuardadosTotal">0</span>') &&
+    fila(5, '<div class="x-pf" id="perfilSesion" hidden>', ' id="movilPerfilTitulo">Mis inversiones</b>', '>Tu registro manual de compras, valoraciones y cobros') &&
+    !/\sstyle=|\son[a-z]+=/.test(p.slice(orden[0], orden[4])));
+  prueba('Perfil (28/12/2026): «Cómo lo ves» sigue igual, la sobrelínea dice la verdad en cada estado y lo nuevo tiene estilo e inglés',
+    p.includes(`<section class="x-pf-ver" aria-labelledby="pfVerTit"><h3 id="pfVerTit">Cómo lo ves</h3>
+      <button type="button" class="x-pf" data-ver="letra" aria-pressed="false"><span><b>Letra grande</b><small>Todos los textos, más grandes</small></span><span class="x-int" aria-hidden="true"></span></button>
+      <button type="button" class="x-pf" data-ver="contraste" aria-pressed="false"><span><b>Más contraste</b><small>Textos y bordes más claros</small></span><span class="x-int" aria-hidden="true"></span></button>
+      <button type="button" class="x-pf" data-ver="quieto" aria-pressed="false"><span><b>Sin movimiento</b><small>El radar y las tarjetas se quedan quietos</small></span><span class="x-int" aria-hidden="true"></span></button>
+    </section>`) &&
+    js.includes("if(modo)modo.textContent=SERVICIOS_USUARIO_DISPONIBLES&&identidadConfirmada&&ses?'Tu cuenta':'Modo visitante';") &&
+    js.includes("?'Tu país, tus avisos, lo que guardas y tu registro de inversiones.':'Tus guardados se quedan en este navegador.';") &&
+    js.includes("if(accion){accion.disabled=false;accion.textContent=identidadConfirmada?'Ver mi cuenta':'Entrar';}") &&
+    js.includes("for(const a of document.querySelectorAll('[data-cb-crear],#perfilCrear'))a.hidden=dentro;") &&
+    /\.x-pf-cifras li\{[^}]*border:0;border-left:1px solid [^;}]+;border-radius:0;background:none;text-align:center\}/.test(cssPf) &&
+    /\.x-pf-cifras b\{color:var\(--x-verde\)/.test(cssPf) && /\.x-pf-b \.x-b,\.x-pf-b \.x-b2\{min-height:54px;/.test(cssPf) &&
+    /\.x-perfil \.x-idioma button\{min-width:48px;min-height:44px;/.test(cssPf) && /\.x-perfil \.x-pf\{[^}]*min-height:74px/.test(cssPf) &&
+    /\.x-pf-ico\{[^}]*color:var\(--x-verde\)\}/.test(cssPf) && /\.x-perfil :is\(button,a\)\.x-pf:focus-visible\{outline-offset:-4px/.test(cssPf) &&
+    ['Modo visitante', 'Tu cuenta', 'Preferencias', 'Filtra las ofertas por país', 'Independiente del país', 'Sin conversión', 'La de cada oferta',
+      'Tus guardados se quedan en este navegador.', 'Tu país, tus avisos, lo que guardas y tu registro de inversiones.', 'Novedades y ofertas nuevas, en tu móvil o por correo',
+      'Crear cuenta gratis', 'Entrar', 'Ver mi cuenta', 'Cuentas en pausa', 'para tu país', 'ofertas guardadas', 'plataformas'].every(t => typeof enPf[t] === 'string' && enPf[t] && enPf[t] !== t));
+}
+
 const inicioEmisionesHTML = html.indexOf('<section class="emis wrap" id="emisiones"');
 const finEmisionesHTML = html.indexOf('</section>', inicioEmisionesHTML);
 const emisionesHTML = inicioEmisionesHTML >= 0 && finEmisionesHTML > inicioEmisionesHTML
@@ -4360,7 +4406,9 @@ console.log('\n=== RWADAR ACADEMY ===');
     !salidaPendiente('academy/expediente-de-tokenizacion.html').includes('href="/academy/despues-de-emitir-ciclo-de-vida"') &&
     salidaPendiente('academy/expediente-de-tokenizacion.html').includes('Lección 8 de 8 ·') &&
     salidaPendiente('academy/despues-de-emitir-ciclo-de-vida.html') === undefined &&
-    (salidaPendiente('academy/index.html').match(/ac-tarjeta ac-tarjeta-pronto/g) || []).length === 1 &&
+    (salidaPendiente('academy/index.html').match(/<div class="ac-rec-fila ac-rec-pronto">/g) || []).length === 1 &&
+    /<div class="ac-rec-fila ac-rec-pronto">\s*<span class="ac-rec-num">09<\/span>\s*<span class="ac-rec-txt"><b>Después de emitir: qué viene<\/b><small><span>Próximamente<\/span>/.test(salidaPendiente('academy/index.html')) &&
+    salidaPendiente('academy/index.html').includes('<p class="ac-ini-n">8 lecciones</p>') &&
     !salidaPendiente('academy/index.html').includes('href="/academy/despues-de-emitir-ciclo-de-vida"') &&
     salidaPendiente('index.html').includes('<h3 id="academiaLeccionesTit">8 de 9 lecciones disponibles</h3>') &&
     // Desde el rediseño de Inicio (10/11/2026), la tarjeta de la Academy va al final de /aprende/.
@@ -4368,11 +4416,59 @@ console.log('\n=== RWADAR ACADEMY ===');
     !salidaPendiente('index.html').includes('href="/academy/despues-de-emitir-ciclo-de-vida"') &&
     !academyMod.paginasAcademy(academyPendiente).includes('academy/despues-de-emitir-ciclo-de-vida.html'));
   prueba('el índice muestra los tres niveles, el progreso local y las pendientes como «Próximamente»',
-    academy.niveles.every(n => indiceAcademy.includes(`<section class="ac-nivel" id="${n.id}"`)) &&
+    academy.niveles.every(n => indiceAcademy.includes(`<section class="ac-rec-panel" id="${n.id}"`)) &&
     indiceAcademy.includes(`<progress class="x-prog" max="${publicadasA.length}" value="0"`) &&
-    (indiceAcademy.match(/ac-tarjeta ac-tarjeta-pronto/g) || []).length === pendientesA.length &&
+    (indiceAcademy.match(/ac-rec-pronto/g) || []).length === pendientesA.length &&
     publicadasA.every(l => indiceAcademy.includes(`href="/academy/${l.slug}" data-academy-tarjeta="${l.slug}"`)) &&
     indiceAcademy.includes('<link rel="canonical" href="https://rwadar.app/academy/">'));
+  // La portada de la Academy del boceto de Víctor (28/12/2026): «Academy» y el número real de lecciones, la primera lección
+  // abierta en la tarjeta con foto, el tutorial 3D en una fila y «Tu recorrido» con una pestaña por nivel y las nueve filas.
+  {
+    const primeraA = publicadasA.find(l => academy.abiertas.includes(l.slug)), dos = n => String(n).padStart(2, '0');
+    const panelDe = n => indiceAcademy.slice(indiceAcademy.indexOf(`<section class="ac-rec-panel" id="${n.id}"`)).split('</section>')[0];
+    const cortos = ['¿Qué significa tokenizar un activo?', 'Quién es quién en una tokenización', '¿Puedes tokenizar tu activo?', '¿Cuándo tu token es un valor?',
+      'Cuánto cuesta y cuánto tarda', 'Liquidez: ¿podrás vender?', 'Compara proveedores con RWAdar', 'Los doce documentos que te pedirán', 'Después de emitir: qué viene'];
+    prueba('cada lección trae su título corto de academy.json, el de las filas de «Tu recorrido», y la app lo recibe',
+      JSON.stringify(academy.lecciones.map(l => l.tituloCorto)) === JSON.stringify(cortos) && cortos.every(t => t.length <= 44) &&
+      academy.config.lecciones.every((l, k) => l.tituloCorto === cortos[k]) &&
+      cortos.every(t => fs.readFileSync(path.join(raiz, 'rwadar-movil', 'lib', 'academy-contenido.js'), 'utf8').includes(`"tituloCorto":${JSON.stringify(t)}`)) &&
+      /falta "tituloCorto" de/.test(fs.readFileSync(path.join(raiz, 'rwadar-academy.js'), 'utf8')));
+    prueba('la portada de la Academy abre con «Academy», el número real de lecciones y la primera lección abierta, con su número y sus minutos',
+      indiceAcademy.includes(`<h1>Academy</h1>\n    <p class="ac-ini-n">${publicadasA.length} lecciones</p>`) && (indiceAcademy.match(/<h1\b/g) || []).length === 1 &&
+      indiceAcademy.includes(`<p class="ac-ini-sobre"><span>Lección</span> ${dos(primeraA.modulo)} · ${primeraA.minutos} min</p>\n    <h2 id="iniLecTit">${primeraA.tituloCorto}</h2>\n    <a class="x-b ac-ini-ir" href="/academy/${primeraA.slug}">Empezar gratis <span aria-hidden="true">→</span></a>`) &&
+      indiceAcademy.includes('<img src="/assets/inicio/academy-20261225.webp" alt="" decoding="async">') && fs.existsSync(path.join(sitio, 'assets', 'inicio', 'academy-20261225.webp')) &&
+      /<a class="ac-ini-tut" href="\/#explain"><b><svg[^>]*aria-hidden="true"[^>]*>.*?<\/svg><span>Tutorial 3D<\/span><\/b><span class="ac-ini-tut-n">4 pasos<\/span><\/a>/.test(indiceAcademy) &&
+      /id="explain"/.test(html) && /Academy · Tutorial guiado · 4 pasos/.test(html) &&
+      !/Entiende el RWA|Ruta gratuita|Empieza aquí: fundamentos|x-ruta|ac-tarjeta|ac-saltos|ac-nivel-cab|ac-hero/.test(indiceAcademy));
+    prueba('«Tu recorrido» lleva una pestaña por nivel (tablist, tab y su panel), la primera elegida, y sin JavaScript se ven los tres niveles con su título',
+      indiceAcademy.includes('<h2 id="recTit">Tu recorrido</h2>') &&
+      indiceAcademy.includes('<div class="ac-rec-pest" role="tablist" aria-labelledby="recTit" hidden>') &&
+      academy.niveles.every((n, k) => indiceAcademy.includes(`<button type="button" role="tab" id="pest-${n.id}" aria-controls="${n.id}" aria-selected="${k === 0}"${k ? ' tabindex="-1"' : ''}>${n.nombre}</button>`) &&
+        indiceAcademy.includes(`<section class="ac-rec-panel" id="${n.id}" aria-labelledby="nivel-${n.id}-tit">\n        <h3 class="ac-rec-nivel" id="nivel-${n.id}-tit" data-academy-nivel-tit>${n.nombre}</h3>`) &&
+        !/\shidden\b/.test(panelDe(n).split('>')[0])) &&
+      /panel\.setAttribute\('role', 'tabpanel'\)/.test(lee('assets/academy-20261002.js')) && /ArrowRight: i \+ 1, ArrowLeft: i - 1, Home: 0, End:/.test(lee('assets/academy-20261002.js')) &&
+      /window\.addEventListener\('hashchange', abrirPedida\)/.test(lee('assets/academy-20261002.js')));
+    prueba('cada fila abre su lección con su número, su título corto y sus minutos reales, y dice si se lee sin cuenta o con la cuenta gratuita',
+      academy.niveles.every(n => JSON.stringify([...panelDe(n).matchAll(/href="\/academy\/([a-z0-9-]+)"/g)].map(m => m[1])) === JSON.stringify(publicadasA.filter(l => l.nivel === n.id).map(l => l.slug))) &&
+      publicadasA.every(l => indiceAcademy.includes(`<a class="ac-rec-fila" href="/academy/${l.slug}" data-academy-tarjeta="${l.slug}" data-academy-paso="${l.slug}">\n            <span class="ac-rec-num">${dos(l.modulo)}</span>\n            <span class="ac-rec-txt"><b>${l.tituloCorto}</b><small><span>${l.minutos} min</span><span data-academy-sin-cuenta>${academy.abiertas.includes(l.slug) ? 'Sin cuenta' : 'Cuenta gratuita'}</span><span class="ac-rec-leida" data-academy-leida hidden>✓ Leída</span></small></span>`)) &&
+      (indiceAcademy.match(/<span data-academy-sin-cuenta>Sin cuenta<\/span>/g) || []).length === academy.abiertas.length);
+    prueba('«Ver mi progreso» despliega la barra y el recuento de lecciones leídas, y avisa de que guardarlo pide la cuenta',
+      /<details class="ac-prog">\s*<summary><span>Ver mi progreso<\/span><\/summary>\s*<div class="ac-prog-caja" data-academy-progreso><progress class="x-prog" max="9" value="0" aria-labelledby="progresoTxt"><\/progress>\s*<p class="x-prog-t" id="progresoTxt"><b data-academy-progreso-n>0<\/b> de 9 lecciones leídas en este navegador<\/p>\s*<p class="ac-prog-nota" data-academy-sin-cuenta>Para guardar tu progreso necesitas tu cuenta gratuita\.<\/p><\/div>\s*<\/details>/.test(indiceAcademy));
+    const textosPortadaA = ['Empezar gratis', 'Tutorial 3D', '4 pasos', 'Tu recorrido', 'Sin cuenta', 'Cuenta gratuita', 'Ver mi progreso', 'Lecciones desbloqueadas',
+      'Para guardar tu progreso necesitas tu cuenta gratuita.', 'Lección', '✓ Leída', ...cortos, ...academy.niveles.map(n => n.nombre)];
+    const { ingles: enA } = require('./rwadar-movil/lib/idioma.js');
+    prueba('en inglés, la portada de la Academy se traduce entera: títulos cortos, pestañas, coletillas y recuentos',
+      textosPortadaA.every(t => enA(t) !== t && !/[áéíóúñ¿]/i.test(enA(t))) && enA(`${publicadasA.length} lecciones`) === `${publicadasA.length} lessons` &&
+      enA(`de ${publicadasA.length} lecciones leídas en este navegador`) === `of ${publicadasA.length} lessons read in this browser` && enA('✓ Leída · Test 3/4') === '✓ Read · Test 3/4');
+    const cssPortadaA = lee('assets/interfaz-20261223.css');
+    prueba('la hoja de la portada de la Academy: objetivos de 44 px o más, foco visible, dos columnas en ordenador y el hueco de las pestañas reservado mientras llega el script',
+      /\.ac-rec-pest \[role=tab\]\{[^}]*min-height:48px/.test(cssPortadaA) && /\.ac-rec-fila\{[^}]*min-height:78px/.test(cssPortadaA) && /\.ac-prog summary\{[^}]*min-height:48px/.test(cssPortadaA) &&
+      /\.ac-ini-tut\{[^}]*min-height:62px/.test(cssPortadaA) && /\.ac-ini-hero \.ac-ini-ir\{min-height:50px/.test(cssPortadaA) &&
+      /\.ac-rec-fila:focus-visible\{outline:2px solid var\(--x-verde\)/.test(cssPortadaA) && /\.ac-rec-pest \[role=tab\]:focus-visible\{outline:2px solid var\(--x-verde\)/.test(cssPortadaA) &&
+      /@media \(min-width:960px\)\{\s*\.ac-inicio\{display:grid;grid-template-columns:minmax\(0,1fr\) minmax\(0,1fr\)/.test(cssPortadaA) &&
+      /@media \(scripting:enabled\)\{\s*\.ac-rec:not\(\[data-pestanas\]\) :is\(\.ac-rec-nivel,\.ac-rec-panel~\.ac-rec-panel\)\{animation:ac-rec-espera 4s step-end\}/.test(cssPortadaA) &&
+      !/blur\(/.test(cssPortadaA.slice(cssPortadaA.indexOf('.ac-inicio .ac-ini-cab'), cssPortadaA.indexOf('.x-nt-fin{'))));
+  }
   prueba('la portada enlaza la Academy desde la cabecera, la barra de abajo y el bloque de lecciones',
     /<nav class="cb-nav"[\s\S]*?<a href="\/academy\/"[^>]*>Academy<\/a>[\s\S]*?<\/nav>/.test(html) &&
     /<nav class="cb-abajo"[\s\S]*?<a href="\/academy\/"[\s\S]*?<\/nav>/.test(html) &&
@@ -4400,8 +4496,11 @@ console.log('\n=== RWADAR ACADEMY ===');
   const textoIndice = textoDe(indiceAcademy), bloqueAcademy = html.slice(html.indexOf('<!--academy:ini-->'), html.indexOf('<!--academy:fin-->'));
   // En el índice, el que lleva a crear la cuenta es el recuadro del candado, justo bajo la
   // entradilla (revisión del 08/11/2026); la cabecera ya no repite el enlace.
-  prueba('el índice y la portada dicen «Gratis con tu cuenta» y llevan a crear la cuenta, sin prometer lecciones que no hay',
-    textoIndice.includes('Gratis con tu cuenta') && textoIndice.includes('La primera lección, sin cuenta. El resto, con tu cuenta gratuita') &&
+  // Desde el boceto del 28/12/2026, el índice lo dice en cada fila («Sin cuenta» la de muestra, «Cuenta gratuita» las demás) y en el
+  // recuadro de la cuenta, que va detrás de las lecciones; «Gratis con tu cuenta» sigue en el bloque de la portada del sitio.
+  prueba('el índice y la portada dicen que es gratis con cuenta y llevan a crear la cuenta, sin prometer lecciones que no hay',
+    (indiceAcademy.match(/<span data-academy-sin-cuenta>Cuenta gratuita<\/span>/g) || []).length === publicadasA.length - abiertasA.length &&
+    textoIndice.includes('La primera lección, sin cuenta. El resto, con tu cuenta gratuita') &&
     indiceAcademy.includes(`<a class="candado-boton candado-boton-p" href="${academyMod.ALTA_ACADEMY}">Crear cuenta gratis</a>`) && academyMod.ALTA_ACADEMY === '/acceso?volver=/academy/' &&
     textoDe(bloqueAcademy).includes('Gratis con tu cuenta') && textoDe(bloqueAcademy).includes('Lee la primera sin cuenta y crea la tuya gratis para abrir el resto') &&
     textoDe(bloqueAcademy).includes(`${publicadasA.length} de ${academy.lecciones.length} lecciones disponibles`) &&
@@ -4419,7 +4518,8 @@ console.log('\n=== RWADAR ACADEMY ===');
   prueba('con "acceso": "publico", las lecciones se indexan, vuelven al sitemap y el índice las enumera',
     publicadasA.every(l => salidaPublica(`academy/${l.slug}.html`).includes('<meta name="robots" content="index,follow,max-snippet:-1,max-image-preview:large">') &&
       salidaPublica('sitemap.xml').includes(`<loc>https://rwadar.app/academy/${l.slug}</loc>`)) &&
-    /"hasPart":\[/.test(salidaPublica('academy/index.html')) && !salidaPublica('academy/index.html').includes('Gratis con tu cuenta') &&
+    /"hasPart":\[/.test(salidaPublica('academy/index.html')) && !/Cuenta gratuita|Sin cuenta|data-academy-sin-cuenta|data-academy-candado/.test(salidaPublica('academy/index.html')) &&
+    publicadasA.every(l => salidaPublica('academy/index.html').includes(`href="/academy/${l.slug}" data-academy-tarjeta="${l.slug}"`)) &&
     salidaPublica('index.html').includes(`<h3 id="academiaLeccionesTit">${academy.lecciones.length} lecciones en 3 niveles</h3>`));
   prueba('el generador de la Academy rechaza un "acceso" desconocido',
     /"acceso" debe ser "cuenta" o "publico"/.test(fs.readFileSync(path.join(raiz, 'rwadar-academy.js'), 'utf8')));

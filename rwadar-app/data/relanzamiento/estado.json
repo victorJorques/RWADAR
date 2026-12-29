@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "actualizadoEl": "2026-12-28",
+  "actualizadoEl": "2026-12-29",
   "publicacionSolicitada": true,
   "perfilPublicacion": "editorial-gratuito",
   "modeloComercial": "publicidad-en-app-pendiente",
@@ -11,10 +11,10 @@
     "cobros": false
   },
   "comisionVariableSobreInversion": false,
-  "nota": "Solo documentación: el traspaso de lo publicado el 28/12 (Inicio del vídeo, Reel de Instagram y logo de Hausera) y una norma para mirar la campana en las pruebas. La web y las apps no cambian.",
+  "nota": "Academy y Perfil como el boceto de Víctor del 28/12 en la web y en la app, y el reproductor del vídeo de redes en la app (apagado hasta tener el archivo). Sin cambios de catálogo.",
   "revisionAprobada": {
-    "commit": "10e0e7562ac5ad2a9ad5616b0d1875a81be35fb2",
-    "contenidoSha256": "sha256:c631bd2d283b45cc9c6d87a962ffa5e2c1edb7e924f2e055847f79f5c5602262",
+    "commit": "ef9017db6921f2e10fadf0d6794c6516da58a336",
+    "contenidoSha256": "sha256:48d14482aea906a53ce9c1cc7232e11e17e09dcc9c7c979c631541bcc7fd3344",
     "alcanceSha256": "sha256:3b222495da245ad4c2cb649b79f0a870749fc40382b1035b37aa3a5554bb645b"
   },
   "controles": {

@@ -184,6 +184,11 @@ Las palabras exactas de cada orden están en `CLAUDE.md`.
   `rwadar-site/assets/inicio/` (nombre en `REEL.video` de `rwadar-cabecera.js`, y en la lista de `rwadar-publicacion-segura.js`),
   `node rwadar-cabecera.js` pone el reproductor: un toque lo reproduce o lo para, dos abren Instagram. Sin él, la portada abre el Reel en Instagram.
   El vídeo nunca se saca de Instagram con sus API internas. Un Reel nuevo: cambiar `REEL` (web) y `REDES.reel` con su portada (app).
+- **El vídeo de redes se reproduce en la web y en la app, y además lleva a Instagram** (Víctor, 29/12). La app ya tiene su reproductor
+  (`RedesInicio.js`, `REDES.reelVideo`); sigue apagado hasta tener el archivo. Con él: primero la web, después su dirección en la app y OTA.
+- **Academy y Perfil son los del boceto de Víctor del 28/12** («actualízalo así y que funcione todo a la perfección»), en la web y en la app. En Perfil,
+  de «Cómo lo ves» hacia abajo no se toca («Accesibilidad déjalo como está»). Las filas de la Academy usan `tituloCorto` de `academy.json`.
+- **Si una sesión se corta con avisos en la cola, lo primero al volver es mirar la campana y la cola** (29/12: el aviso de las 20 h del 28/12 no salió).
 - **Antes de publicar Inicio se pulsan todos sus botones** con un navegador (28/12): los de dentro de un plegable, con el plegable abierto.
 - Guardar una oferta funciona sin cuenta. `/para-empresas` sigue sin enlazarse (04/11).
 - Un archivo nuevo en la raíz hay que admitirlo en `.gitignore` (es una lista blanca): si no, no entra en Git.

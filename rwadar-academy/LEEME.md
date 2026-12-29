@@ -147,6 +147,36 @@ Ajustes tras la revisión independiente (09/11/2026):
 - **«Cuenta confirmada: Academy desbloqueada»** (`/academy/#cuenta-confirmada`)
   solo sale con la sesión ya confirmada, la misma que abre el candado.
 
+### El índice desde el 28/12/2026 (boceto de Víctor)
+
+`/academy/` ya no abre con «Entiende el RWA, sin humo», la «Ruta gratuita», las
+tarjetas de rutas ni la lista larga. Lo que hay ahora, y lo que sustituye a los
+párrafos de arriba sobre la sobrelínea, los saltos y el tutorial:
+
+- **Cabecera:** «Academy» y el número real de lecciones publicadas.
+- **Tarjeta con foto:** la primera lección que se lee sin cuenta, con su número,
+  sus minutos y «Empezar gratis», que la abre. Debajo, la fila «Tutorial 3D ·
+  4 pasos», que lleva a `/#explain` (el número está en `PASOS_TUTORIAL`).
+- **«Tu recorrido»:** una pestaña por nivel de `academy.json` y una fila por
+  lección (número, título corto, minutos y «Sin cuenta» o «Cuenta gratuita»;
+  con sesión, esa coletilla desaparece y sale «Lecciones desbloqueadas»). El
+  HTML trae los tres niveles seguidos, cada uno con su título, y las pestañas
+  ocultas: así se lee sin JavaScript. `assets/academy-20261002.js` los convierte
+  en pestañas (flechas, Inicio y Fin; `/academy/#intermedio`, el enlace de las
+  migas de cada lección, abre la suya).
+- **«Ver mi progreso»:** un plegable con la barra y el recuento de siempre
+  (`data-academy-progreso`); no sale de la página.
+- **El candado es el mismo** (misma envoltura, mismas marcas, mismo script y la
+  misma hoja), pero en el índice **el recuadro va detrás de las lecciones**
+  (`htmlCandado` con `cajaDetras`), sin taparlas ni moverlas al quitarse. En el
+  bloque de la portada del sitio sigue delante, como estaba.
+- **El título corto** de cada fila es `"tituloCorto"` en `academy.json` (44
+  caracteres como mucho; el generador se para si falta). Está ahí y no en el
+  Markdown para que sustituir un archivo de Eric no lo borre. El título largo
+  sigue en la página de la lección y en la portada del sitio. Cada título corto
+  nuevo necesita su inglés en `rwadar-movil/lib/idioma-en.js`.
+- Los estilos, en `assets/interfaz-20261223.css` (bloque del 28/12/2026).
+
 Con `"publico"` el candado desaparece solo al regenerar (no se escribe ni la
 hoja ni el script en el índice). Pruebas:
 `rwadar-acceso/academy-candado-navegador.test.mjs` (HTML, script en una VM con

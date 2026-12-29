@@ -182,6 +182,15 @@ export function Icono({ nombre, color = C.tx2, tamano = UI.icono }) {
           <Path d="M5 20c0-3.6 3.1-6 7-6s7 2.4 7 6" {...comun} />
         </>
       ) : null}
+      {/* Las filas de «Preferencias» de Perfil (28/12/2026): idioma, moneda y el marcapáginas de Guardados. */}
+      {nombre === 'idioma' ? (
+        <>
+          <Path d="M3 6.5h9.5M7.75 4.2v2.3M11 6.5c-.7 3.6-3.1 6.4-7 8M5.4 9.6c1.1 2.2 3.1 3.8 5.6 4.7" {...comun} />
+          <Path d="m12.6 20 4-9.6 4 9.6M14 16.8h5.2" {...comun} />
+        </>
+      ) : null}
+      {nombre === 'euro' ? <Path d="M17.5 6.6a7 7 0 1 0 0 10.8M4.5 10.3h8.5M4.5 13.7h7.5" {...comun} /> : null}
+      {nombre === 'marcapaginas' ? <Path d="M6.5 3.5h11v17l-5.5-3.6-5.5 3.6z" {...comun} /> : null}
     </Svg>
   );
 }
