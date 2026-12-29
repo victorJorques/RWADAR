@@ -11,9 +11,9 @@
     "cobros": false
   },
   "comisionVariableSobreInversion": false,
-  "nota": "Academy y Perfil como el boceto de Víctor del 28/12 en la web y en la app, y el reproductor del vídeo de redes en la app (apagado hasta tener el archivo). Sin cambios de catálogo.",
+  "nota": "Solo documentación: se anota en el traspaso que Academy y Perfil quedaron publicados el 29/12.",
   "revisionAprobada": {
-    "commit": "ef9017db6921f2e10fadf0d6794c6516da58a336",
+    "commit": "eedd086cce2ad8f1554f7d5b1199b688a9853b7a",
     "contenidoSha256": "sha256:48d14482aea906a53ce9c1cc7232e11e17e09dcc9c7c979c631541bcc7fd3344",
     "alcanceSha256": "sha256:3b222495da245ad4c2cb649b79f0a870749fc40382b1035b37aa3a5554bb645b"
   },
