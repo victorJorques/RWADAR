@@ -18,3 +18,11 @@ Las visitas salen cuando GitHub tenga `CLOUDFLARE_ANALITICA_TOKEN`: se añaden a
 
 El código de 4 dígitos para entrar en Ollivander lo elige Víctor; se guarda hecho un resumen en `settings/codigo`.
 Si lo olvida, se borra ese documento y la página le pide uno nuevo.
+
+## Noticias de sus inversiones (no es de RWAdar, pero vive en el mismo Ollivander)
+
+- Ollivander las busca solo al abrirlo y cada hora mientras está abierto, y avisa dentro de la página.
+- Para el aviso al móvil hay una tarea programada de Claude, «Ollivander: noticias de mis inversiones»
+  (cada 2 horas, de 7:47 a 21:47, hora de España): lee `cartera` y `senales`, busca noticias nuevas, las guarda en
+  `senales` y manda el aviso por la app de Claude. Gasta uso de IA en cada ejecución. Se pausa o se cambia en
+  claude.ai › Code › Rutinas, o pidiéndoselo a Claude.
