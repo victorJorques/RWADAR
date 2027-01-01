@@ -5,6 +5,15 @@ vigilar la web y la app y gestionar las cuentas, compartido con Eric y Samuel
 por WhatsApp sin que tengan que hacerse cuenta. Manual de uso:
 [`rwadar-panel/LEEME.md`](../../rwadar-panel/LEEME.md).
 
+## El tablero dentro de Ollivander (1 de enero de 2027 · Claude)
+
+Víctor pidió ver y gestionar RWAdar desde Ollivander, su organizador (artefacto de claude.ai). Hecho allí, no en
+este repositorio: una pestaña **RWAdar** (mercado, cifras en tarjetas de cristal, estado de un vistazo, lo pendiente,
+visitas, catálogo, cuentas, avisos y noticias), un botón **Gestionar** (encender o apagar → Interruptores de este
+panel; ver; lanzar flujos de GitHub; órdenes para Claude) y un **código de 4 dígitos** para entrar en Ollivander.
+Las cifras las guarda Claude en la base del artefacto (`rwadar/panel`); cómo rehacerlas: `rwadar-panel/ollivander/LEEME.md`.
+Falta: las visitas (GitHub no tiene `CLOUDFLARE_ANALITICA_TOKEN` y la conexión de Cloudflare de la sesión no ve la cuenta).
+
 ## Aspecto nuevo (1 de enero de 2027 · Claude)
 
 Víctor pasó un Reel de Instagram con un «Admin Dashboard» claro y pidió ese
