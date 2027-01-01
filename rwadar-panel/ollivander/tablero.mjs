@@ -36,7 +36,7 @@ const doc = {
   noticias: { total: not.length, edicion: leer('noticias-v2.json').actualizadoEl || null, deHoy: not.filter(n => n.fecha === hoy).length,
     ultimas: not.slice(0, 5).map(n => ({ t: n.titulo, d: n.fecha, u: `https://rwadar.app/noticias/#${n.id}` })) },
   avisos: { hoy: avisos.slice(0, 8).map(a => ({ t: String(a.titulo || a.title || '').slice(0, 120), h: a.publicado || a.fecha || null })) },
-  cuentas: c.cuentas, app: c.app, visitas: null,
+  cuentas: c.cuentas, app: c.app, visitas: c.visitas || null,
   pendientes: JSON.parse(fs.readFileSync(`${D}/pendientes.json`, 'utf8')),
   ...JSON.parse(fs.readFileSync(`${D}/gestion.json`, 'utf8')),
   estado,
