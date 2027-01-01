@@ -5,6 +5,35 @@ vigilar la web y la app y gestionar las cuentas, compartido con Eric y Samuel
 por WhatsApp sin que tengan que hacerse cuenta. Manual de uso:
 [`rwadar-panel/LEEME.md`](../../rwadar-panel/LEEME.md).
 
+## Aspecto nuevo (1 de enero de 2027 · Claude)
+
+Víctor pasó un Reel de Instagram con un «Admin Dashboard» claro y pidió ese
+panel para RWAdar. Se ha cambiado **solo el aspecto** (`rwadar-panel/publico/`
+y la página de aviso de `nube/manejador.mjs`); la API, las claves, los
+permisos y los enlaces de los socios no se tocan.
+
+- **Tema claro:** fondo casi blanco con azul, tarjetas blancas redondeadas y
+  la letra Geist. Las variables de `panel.css` conservan su nombre.
+- **Menú con iconos** (`icono()` en `util.js`, trazos propios) y sección
+  activa en azul. En el móvil, pastillas que se deslizan.
+- **Cabecera:** saludo con el nombre de quien entra, buscador de secciones
+  (escribe «cuentas», «visitas», «ofertas»… y Enter), botón de actualizar,
+  campana con el número de cosas que corregir (abre Salud) y círculo con la
+  inicial (abre Ajustes).
+- **Resumen:** cuatro cifras con icono (visitas de 7 días con su cambio frente
+  a la semana anterior, cuentas, cargas del catálogo y ofertas en el radar),
+  gráfico de área de las visitas de 30 días, rosco de dónde se abre el
+  catálogo, estado general y cosas que corregir. Todas las cifras salen de la
+  API: si una consulta falla, su tarjeta lo dice y las demás siguen.
+- **Gráficos:** curva suave que no inventa picos (`curva()`), relleno bajo la
+  primera serie y `rosco()` en `graficos.js`.
+- **Comprobado** con la demostración (`npm run panel:demo`) en un navegador a
+  1366, 390 y 320 px: todas las secciones, el buscador, la campana, el
+  círculo y actualizar; nada se sale de la pantalla. `npm run test:panel`:
+  49/49.
+- **Pendiente:** subirlo a la nube con `npm run panel:nube` desde el ordenador
+  de Víctor (ahí están las llaves de los enlaces), cuando él lo diga.
+
 ## Dónde está
 
 - **Código:** `rwadar-panel/`, en la rama `claude/panel-control`. No está

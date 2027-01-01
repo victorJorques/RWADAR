@@ -39,8 +39,8 @@ function respuesta(cuerpo, estado = 200, tipo = 'application/json; charset=utf-8
 function paginaAviso(estado, motivo) {
   const texto = String(motivo).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
   return respuesta(`<!doctype html><html lang="es"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>RWAdar · Panel de control</title><body style="margin:0;min-height:100vh;display:grid;place-items:center;background:#0B0A0A;color:#F7F5F0;font:16px/1.5 system-ui,sans-serif;padding:24px">
-<main style="max-width:28rem;text-align:center"><p style="font-weight:700">RW<b style="color:#25E39A">A</b>dar · Panel de control</p><p style="color:#BBB5AB">${texto}</p></main></body></html>`,
+<title>RWAdar · Panel de control</title><body style="margin:0;min-height:100vh;display:grid;place-items:center;background:#F1F5FD;color:#0F1B3D;font:16px/1.5 system-ui,sans-serif;padding:24px">
+<main style="max-width:28rem;text-align:center"><p style="font-weight:700">RW<b style="color:#0E9F6E">A</b>dar · Panel de control</p><p style="color:#3F4B72">${texto}</p></main></body></html>`,
   estado, 'text/html; charset=utf-8', { 'Content-Security-Policy': CSP_AVISO });
 }
 

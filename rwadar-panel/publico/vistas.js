@@ -2,7 +2,7 @@
    registro y ajustes. Las de datos (tráfico, app, cuentas) están en
    vistas-datos.js. */
 import { api, h, poner, kpi, numero, fecha, haceCuanto, etiquetaEstado, bloqueError, confirmar, tostada, sesion } from './util.js';
-import { lineas, SERIE_1, SERIE_2 } from './graficos.js';
+import { lineas, rosco, SERIE_1, SERIE_2 } from './graficos.js';
 
 const resultado = p => p.status === 'fulfilled' ? { datos: p.value } : { error: p.reason };
 const textoGlobal = salud => ({
@@ -24,9 +24,40 @@ export function puntosTrafico(trafico) {
 
 export const SERIES_TRAFICO = [{ clave: 'visitas', nombre: 'Visitas', color: SERIE_1 }, { clave: 'paginas', nombre: 'Páginas vistas', color: SERIE_2 }];
 
-function kpiDe(r, etiqueta, valor, extra) {
+function kpiDe(r, etiqueta, valor, extra, adorno = {}) {
   if (r.error) return h('div', { class: 'kpi' }, h('span', { class: 'kpi-etiqueta' }, etiqueta), bloqueError(r.error));
-  return kpi(etiqueta, valor(r.datos), extra?.(r.datos));
+  return kpi(etiqueta, valor(r.datos), extra?.(r.datos), { ...adorno, delta: adorno.delta?.(r.datos) });
+}
+
+/* Los últimos 7 días contra los 7 de antes, con la serie diaria de 30 días.
+   Si falta esa serie o la semana anterior no tuvo visitas, no se dice nada. */
+export function cambioSemanal(serie) {
+  if (!Array.isArray(serie) || serie.length < 14) return null;
+  const suma = lista => lista.reduce((t, p) => t + (p.visitas || 0), 0);
+  const ahora = suma(serie.slice(-7));
+  const antes = suma(serie.slice(-14, -7));
+  if (!antes) return null;
+  const tanto = ((ahora - antes) / antes) * 100;
+  const redondo = Math.round(tanto * 10) / 10;
+  if (!redondo) return { sentido: 'igual', texto: 'Igual que la semana anterior' };
+  return { sentido: redondo > 0 ? 'sube' : 'baja', texto: `${redondo > 0 ? '+' : '−'}${numero(Math.abs(redondo))} % que la semana anterior` };
+}
+
+const SERIE_3 = '#D97706';
+
+/* De dónde se abre el catálogo; si no hay registros, cómo están las cuentas. */
+function tarjetaRosco(app, cuentas) {
+  const u = app.datos?.uso?.datos;
+  if (u) {
+    return h('section', { class: 'tarjeta' }, h('div', { class: 'tarjeta-cab' }, h('h2', {}, 'Dónde se abre el catálogo'), h('a', { href: '#app', class: 'nota' }, 'Ver la app')),
+      rosco([{ nombre: 'Desde la web', valor: u.web || 0, color: SERIE_1 }, { nombre: 'Desde la app', valor: u.app || 0, color: SERIE_2 }, { nombre: 'Por la pasarela', valor: u.pasarela || 0, color: SERIE_3 }], { etiqueta: 'cargas en 24 h' }));
+  }
+  if (cuentas.datos) {
+    const r = cuentas.datos.resumen;
+    return h('section', { class: 'tarjeta' }, h('div', { class: 'tarjeta-cab' }, h('h2', {}, 'Cuentas'), h('a', { href: '#cuentas', class: 'nota' }, 'Ver las cuentas')),
+      rosco([{ nombre: 'Confirmadas', valor: r.confirmadas, color: SERIE_1 }, { nombre: 'Sin confirmar', valor: r.sinConfirmar, color: SERIE_3 }], { total: r.total, etiqueta: 'cuentas' }));
+  }
+  return h('section', { class: 'tarjeta' }, h('h2', {}, 'Dónde se abre el catálogo'), bloqueError(app.error || cuentas.error));
 }
 
 export function listaProblemas(problemas) {
@@ -42,30 +73,38 @@ function chipInterruptor(etiqueta, encendida, textoSi, textoNo) {
 }
 
 export async function resumen(raiz) {
-  const [inter, salud, trafico, app, cuentas] = (await Promise.allSettled([
+  const [inter, salud, trafico, app, cuentas, mes, contenido] = (await Promise.allSettled([
     api('/api/interruptores'), api('/api/salud'), api('/api/trafico?periodo=7d'), api('/api/app'), api('/api/cuentas'),
+    api('/api/trafico?periodo=30d'), api('/api/contenido?periodo=7d'),
   ])).map(resultado);
+  /* El gráfico enseña 30 días si se pueden leer; si no, la semana. */
+  const grafico = mes.datos?.serie?.length > 1 ? mes : trafico;
   const web = inter.datos?.web;
   const catalogo = inter.datos?.catalogo;
   const global = salud.datos?.global || 'aviso';
   const [titulo, sub] = salud.datos ? textoGlobal(salud.datos) : ['Sin datos de salud', salud.error?.message || ''];
   poner(raiz, 
+    h('div', { class: 'rejilla kpis' },
+      kpiDe(trafico, 'Visitas · 7 días', d => numero(d.visitas), d => `${numero(d.paginasVistas)} páginas vistas`,
+        { icono: 'visitas', delta: () => cambioSemanal(mes.datos?.serie) }),
+      kpiDe(cuentas, 'Cuentas creadas', d => numero(d.resumen.total), d => `${numero(d.resumen.activas30d)} activas en 30 días · ${numero(d.resumen.sinConfirmar)} sin confirmar`,
+        { icono: 'cuentas', tono: 'verde', delta: d => d.resumen.nuevas7d > 0 ? { sentido: 'sube', texto: `+${numero(d.resumen.nuevas7d)} esta semana` } : { sentido: 'igual', texto: 'Sin altas esta semana' } }),
+      kpiDe(app, 'Cargas del catálogo · 24 h', d => d.uso.datos ? numero((d.uso.datos.app || 0) + (d.uso.datos.web || 0) + (d.uso.datos.pasarela || 0)) : '—', d => d.descargas.datos ? `App y web · ${numero(d.descargas.datos.totalApk)} descargas del APK` : 'App y web',
+        { icono: 'app', tono: 'violeta' }),
+      kpiDe(contenido, 'Ofertas en el radar', d => numero(d.catalogo.ofertas.total), d => `${numero(d.catalogo.plataformas.total)} plataformas`,
+        { icono: 'contenido', tono: 'ambar' })),
+    h('div', { class: 'rejilla principal-lado' },
+      h('section', { class: 'tarjeta' }, h('div', { class: 'tarjeta-cab' }, h('h2', {}, grafico === mes ? 'Visitas de los últimos 30 días' : 'Visitas de la última semana'), h('a', { href: '#trafico', class: 'nota' }, 'Ver el tráfico completo')),
+        grafico.datos ? lineas(puntosTrafico(grafico.datos), SERIES_TRAFICO, { area: true }) : bloqueError(grafico.error)),
+      tarjetaRosco(app, cuentas)),
     h('section', { class: `pulso-global ${global}` },
       h('div', { class: 'radar', 'aria-hidden': 'true' }),
       h('div', {}, h('h2', {}, titulo), h('p', {}, sub, salud.datos ? ` Comprobado ${haceCuanto(salud.datos.comprobado)}.` : '')),
       h('div', { class: 'interruptores-mini' },
         chipInterruptor('Web', web && !web.error ? web.encendida : null, 'encendida', 'apagada'),
         chipInterruptor('Catálogo', catalogo && !catalogo.error ? !catalogo.retirado : null, 'visible', 'retirado'))),
-    h('div', { class: 'rejilla kpis' },
-      kpiDe(trafico, 'Visitas · 7 días', d => numero(d.visitas), d => `${numero(d.paginasVistas)} páginas vistas`),
-      kpiDe(cuentas, 'Cuentas creadas', d => numero(d.resumen.total), d => `+${numero(d.resumen.nuevas7d)} esta semana`),
-      kpiDe(app, 'Cargas del catálogo · 24 h', d => d.uso.datos ? numero((d.uso.datos.app || 0) + (d.uso.datos.web || 0) + (d.uso.datos.pasarela || 0)) : '—', d => d.descargas.datos ? `App y web · ${numero(d.descargas.datos.totalApk)} descargas del APK` : 'App y web'),
-      kpiDe(cuentas, 'Activas · 30 días', d => numero(d.resumen.activas30d), d => `${numero(d.resumen.sinConfirmar)} sin confirmar`)),
-    h('div', { class: 'rejilla dos' },
-      h('section', { class: 'tarjeta' }, h('h2', {}, 'Cosas que corregir'),
-        salud.datos ? listaProblemas(salud.datos.problemas) : bloqueError(salud.error)),
-      h('section', { class: 'tarjeta' }, h('div', { class: 'tarjeta-cab' }, h('h2', {}, 'Visitas de la última semana'), h('a', { href: '#trafico', class: 'nota' }, 'Ver el tráfico completo')),
-        trafico.datos ? lineas(puntosTrafico(trafico.datos), SERIES_TRAFICO) : bloqueError(trafico.error))),
+    h('section', { class: 'tarjeta' }, h('h2', {}, 'Cosas que corregir'),
+      salud.datos ? listaProblemas(salud.datos.problemas) : bloqueError(salud.error)),
   );
   return salud.datos?.global;
 }

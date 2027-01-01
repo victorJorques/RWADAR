@@ -3,8 +3,8 @@
    más de una serie, globo al pasar el ratón y tabla con los datos. */
 import { h, numero } from './util.js';
 
-export const SERIE_1 = '#19a874';
-export const SERIE_2 = '#3987e5';
+export const SERIE_1 = '#2563EB';
+export const SERIE_2 = '#0E9F6E';
 
 const NS = 'http://www.w3.org/2000/svg';
 const ALTO = 240;
@@ -74,11 +74,11 @@ function tablaDatos(columnas, filas) {
 }
 
 /* puntos: [{etiqueta, corta, valores:{clave:n}}] · series: [{clave, nombre, color}] */
-export function lineas(puntos, series) {
+export function lineas(puntos, series, { area = false } = {}) {
   const caja = h('div', { class: 'grafico' });
   const leyenda = h('div', { class: 'leyenda' }, ...series.map(se => h('span', {}, h('i', { style: `background:${se.color}` }), se.nombre)));
   const contenedor = h('div', {}, leyenda, caja, tablaDatos(['Momento', ...series.map(se => se.nombre)], puntos.map(p => [p.etiqueta, ...series.map(se => p.valores[se.clave])])));
-  alCambiarAncho(caja, ancho => dibujarLineas(caja, puntos, series, ancho));
+  alCambiarAncho(caja, ancho => dibujarLineas(caja, puntos, series, ancho, area));
   return contenedor;
 }
 
@@ -94,7 +94,31 @@ function alCambiarAncho(caja, dibujar) {
   }).observe(caja);
 }
 
-function dibujarLineas(caja, puntos, series, ancho) {
+/* Curva suave que pasa por todos los puntos sin inventar picos ni bajar de
+   cero: interpolación cúbica monótona (Fritsch-Carlson). */
+function curva(pts) {
+  const n = pts.length;
+  if (n < 3) return pts.map(([x, y], i) => `${i ? 'L' : 'M'}${x.toFixed(1)},${y.toFixed(1)}`).join('');
+  const dx = [], pend = [], m = new Array(n);
+  for (let i = 0; i < n - 1; i++) { dx[i] = pts[i + 1][0] - pts[i][0]; pend[i] = (pts[i + 1][1] - pts[i][1]) / dx[i]; }
+  m[0] = pend[0]; m[n - 1] = pend[n - 2];
+  for (let i = 1; i < n - 1; i++) m[i] = pend[i - 1] * pend[i] <= 0 ? 0 : (pend[i - 1] + pend[i]) / 2;
+  for (let i = 0; i < n - 1; i++) {
+    if (pend[i] === 0) { m[i] = 0; m[i + 1] = 0; continue; }
+    const a = m[i] / pend[i], b = m[i + 1] / pend[i], r = Math.hypot(a, b);
+    if (r > 3) { m[i] = (3 * a / r) * pend[i]; m[i + 1] = (3 * b / r) * pend[i]; }
+  }
+  let d = `M${pts[0][0].toFixed(1)},${pts[0][1].toFixed(1)}`;
+  for (let i = 0; i < n - 1; i++) {
+    const t = dx[i] / 3;
+    d += `C${(pts[i][0] + t).toFixed(1)},${(pts[i][1] + m[i] * t).toFixed(1)} ${(pts[i + 1][0] - t).toFixed(1)},${(pts[i + 1][1] - m[i + 1] * t).toFixed(1)} ${pts[i + 1][0].toFixed(1)},${pts[i + 1][1].toFixed(1)}`;
+  }
+  return d;
+}
+
+let numeroDegradado = 0;
+
+function dibujarLineas(caja, puntos, series, ancho, area) {
   const svg = s('svg', { viewBox: `0 0 ${ancho} ${ALTO}`, role: 'img', 'aria-label': `Gráfico de ${series.map(x => x.nombre).join(' y ')}` });
   const maximo = Math.max(0, ...puntos.flatMap(p => series.map(se => p.valores[se.clave] || 0)));
   const { tope, paso } = escalaBonita(maximo);
@@ -103,12 +127,21 @@ function dibujarLineas(caja, puntos, series, ancho) {
   const xDe = i => MARGEN.izquierda + (n <= 1 ? 0 : (i / (n - 1)) * (ancho - MARGEN.izquierda - MARGEN.derecha));
   const yDe = v => MARGEN.arriba + alto - (v / tope) * alto;
   ejes(svg, { ancho, tope, paso, etiquetasX: etiquetasEspaciadas(n, xDe, i => puntos[i].corta, ancho) });
-  for (const se of series) {
-    const d = puntos.map((p, i) => `${i ? 'L' : 'M'}${xDe(i).toFixed(1)},${yDe(p.valores[se.clave] || 0).toFixed(1)}`).join('');
-    svg.append(s('path', { d, fill: 'none', stroke: se.color, 'stroke-width': 2, 'stroke-linejoin': 'round', 'stroke-linecap': 'round' }));
-  }
+  series.forEach((se, k) => {
+    const d = curva(puntos.map((p, i) => [xDe(i), yDe(p.valores[se.clave] || 0)]));
+    /* El relleno va solo bajo la primera serie: con dos se taparían. */
+    if (area && k === 0 && n > 1) {
+      const id = `degradado-${++numeroDegradado}`;
+      const degradado = s('linearGradient', { id, x1: 0, y1: 0, x2: 0, y2: 1 });
+      degradado.append(s('stop', { offset: 0, 'stop-color': se.color, 'stop-opacity': .22 }), s('stop', { offset: 1, 'stop-color': se.color, 'stop-opacity': 0 }));
+      const defs = s('defs');
+      defs.append(degradado);
+      svg.append(defs, s('path', { d: `${d}L${xDe(n - 1).toFixed(1)},${yDe(0).toFixed(1)}L${xDe(0).toFixed(1)},${yDe(0).toFixed(1)}Z`, fill: `url(#${id})`, stroke: 'none' }));
+    }
+    svg.append(s('path', { d, fill: 'none', stroke: se.color, 'stroke-width': k === 0 && area ? 2.5 : 2, 'stroke-linejoin': 'round', 'stroke-linecap': 'round' }));
+  });
   const cruz = s('line', { class: 'cruz', y1: MARGEN.arriba, y2: MARGEN.arriba + alto, visibility: 'hidden' });
-  const marcas = series.map(se => s('circle', { r: 4.5, fill: se.color, stroke: '#131211', 'stroke-width': 2, visibility: 'hidden' }));
+  const marcas = series.map(se => s('circle', { r: 4.5, fill: se.color, stroke: '#fff', 'stroke-width': 2, visibility: 'hidden' }));
   svg.append(cruz, ...marcas);
   const zona = s('rect', { x: MARGEN.izquierda, y: 0, width: ancho - MARGEN.izquierda - MARGEN.derecha, height: ALTO, fill: 'transparent' });
   svg.append(zona);
@@ -177,4 +210,25 @@ export function barras(filas, { unidad = '', maximo, color } = {}) {
     h('span', { class: 'barra-nombre' }, f.nombre),
     h('span', { class: 'barra-valor' }, `${numero(f.valor)}${f.extra ? ` · ${f.extra}` : ''}`),
     h('div', { class: 'barra-pista' }, h('span', { style: `width:${Math.max(1.5, (f.valor / tope) * 100)}%${color ? `;background:${color}` : ''}` })))));
+}
+
+/* partes: [{nombre, valor, color}] · rosco con el total en el centro. Cada
+   parte lleva su nombre, su cifra y su tanto por ciento escritos al lado. */
+export function rosco(partes, { total, etiqueta = 'en total' } = {}) {
+  const suma = partes.reduce((t, p) => t + (p.valor || 0), 0);
+  const svg = s('svg', { viewBox: '0 0 120 120', role: 'img', 'aria-label': partes.map(p => `${p.nombre}: ${numero(p.valor)}`).join(', ') });
+  const R = 48, LARGO = 2 * Math.PI * R, HUECO = suma && partes.filter(p => p.valor > 0).length > 1 ? 3 : 0;
+  svg.append(s('circle', { cx: 60, cy: 60, r: R, fill: 'none', stroke: '#E8EEFA', 'stroke-width': 15 }));
+  let recorrido = 0;
+  for (const p of partes) {
+    if (!suma || !(p.valor > 0)) continue;
+    const tramo = (p.valor / suma) * LARGO;
+    svg.append(s('circle', { cx: 60, cy: 60, r: R, fill: 'none', stroke: p.color, 'stroke-width': 15,
+      'stroke-dasharray': `${Math.max(0.5, tramo - HUECO).toFixed(2)} ${(LARGO - Math.max(0.5, tramo - HUECO)).toFixed(2)}`, 'stroke-dashoffset': (-recorrido).toFixed(2) }));
+    recorrido += tramo;
+  }
+  return h('div', { class: 'rosco' },
+    h('div', { class: 'rosco-dibujo' }, svg, h('div', { class: 'rosco-centro' }, h('strong', {}, numero(total ?? suma)), h('span', {}, etiqueta))),
+    h('div', { class: 'rosco-leyenda' }, ...partes.map(p => h('div', {}, h('i', { style: `background:${p.color}` }), h('span', {}, p.nombre), h('b', {}, numero(p.valor)),
+      h('em', {}, suma ? `${numero((p.valor / suma) * 100)} %` : '—')))));
 }

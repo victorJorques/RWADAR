@@ -16,7 +16,7 @@
 </div>
 <div class="marco">
   <aside class="lateral">
-    <div class="logo"><span class="logo-marca">RW<b>A</b>dar</span><span class="logo-sub">Panel de control</span></div>
+    <div class="logo"><img class="logo-icono" src="/icono.svg" alt="" width="42" height="42"><span class="logo-marca">RW<b>A</b>dar</span><span class="logo-sub">Panel de control</span></div>
     <nav class="menu" id="menu" aria-label="Secciones">
       <a href="#resumen" data-vista="resumen">Resumen</a>
       <a href="#interruptores" data-vista="interruptores">Interruptores</a>
@@ -38,8 +38,12 @@
         <p class="subtitulo" id="subtitulo"></p>
       </div>
       <div class="cabecera-acciones">
+        <label class="busca"><input type="search" id="buscar" list="secciones" placeholder="Buscar…" aria-label="Buscar una sección del panel" autocomplete="off" enterkeyhint="search"></label>
+        <datalist id="secciones"></datalist>
         <span class="actualizado" id="actualizado" aria-live="polite"></span>
-        <button type="button" class="boton secundario" id="recargar">Actualizar</button>
+        <button type="button" class="redondo" id="recargar" aria-label="Actualizar" title="Actualizar"></button>
+        <a class="redondo" id="campana" href="#salud" aria-label="Cosas que corregir" title="Cosas que corregir"><span class="globito" id="campana-n" hidden></span></a>
+        <a class="avatar" id="avatar" href="#ajustes" aria-label="Tu sesión y ajustes" title="Tu sesión y ajustes">R</a>
       </div>
     </header>
     <section id="vista" class="vista" aria-live="polite"></section>

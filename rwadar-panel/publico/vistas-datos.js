@@ -89,7 +89,7 @@ export async function trafico(raiz, recargar) {
 
 const horaCorta = iso => new Date(iso).toLocaleTimeString('es-ES', { hour: '2-digit', minute: '2-digit', timeZone: 'Europe/Madrid' });
 const diaCorto = f => new Date(`${f}T12:00:00Z`).toLocaleDateString('es-ES', { day: 'numeric', month: 'short', timeZone: 'Europe/Madrid' });
-const SERIE_3 = '#d19a2a';
+const SERIE_3 = '#D97706';
 const SERIES_USO = [{ clave: 'app', nombre: 'Desde la app', color: SERIE_1 }, { clave: 'web', nombre: 'Desde la web', color: SERIE_2 },
   { clave: 'pasarela', nombre: 'Por la pasarela (app o web)', color: SERIE_3 }];
 /* Todas las cargas del catálogo, se sepa o no de dónde vienen. */
